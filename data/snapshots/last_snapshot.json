@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-04T11:00:10.609001",
+  "timestamp": "2026-12-04 23:58:36 IST",
   "fii_dii": {
-    "timestamp": "2026-12-04T11:00:13.296128",
-    "date": "03-Dec-2026",
+    "timestamp": "2026-12-04T23:58:38.777857",
+    "date": "04-Dec-2026",
     "fii": {
-      "buy": 12994.81,
-      "sell": 14090.89,
-      "net": -1096.08
+      "buy": 12452.48,
+      "sell": 12908.79,
+      "net": -456.31
     },
     "dii": {
-      "buy": 16532.23,
-      "sell": 16514.2,
-      "net": 18.03
+      "buy": 16147.01,
+      "sell": 15403.82,
+      "net": 743.19
     },
-    "total_net": -1078.05,
+    "total_net": 286.88000000000005,
     "signal": "DII Defensive",
     "interpretation": "FII selling, DII buying — DII supporting"
   },
   "indices": {
     "NIFTY 50": {
-      "last": 25773.4,
-      "change": 124.9,
-      "pct": 0.49,
+      "last": 25698.9,
+      "change": 50.4,
+      "pct": 0.2,
       "open": 25677.65,
       "high": 25802.65,
       "low": 25457.15,
       "prev_close": 25648.5,
-      "advances": "21",
-      "declines": "29",
+      "advances": "19",
+      "declines": "31",
       "unchanged": "0"
     },
     "NIFTY NEXT 50": {
-      "last": 73385.75,
-      "change": -25.1,
-      "pct": -0.03,
+      "last": 73433.6,
+      "change": 22.75,
+      "pct": 0.03,
       "open": 73432.4,
-      "high": 73450.5,
+      "high": 73514,
       "low": 72765.1,
       "prev_close": 73410.85,
       "advances": "20",
@@ -43,21 +43,21 @@
       "unchanged": "0"
     },
     "NIFTY BANK": {
-      "last": 64321.2,
-      "change": 1045.5,
-      "pct": 1.65,
+      "last": 64118.75,
+      "change": 843.05,
+      "pct": 1.33,
       "open": 63285.7,
       "high": 64379.7,
       "low": 62616,
       "prev_close": 63275.7,
-      "advances": "12",
-      "declines": "2",
+      "advances": "13",
+      "declines": "1",
       "unchanged": "0"
     },
     "NIFTY FINANCIAL SERVICES": {
-      "last": 28862.9,
-      "change": 249.9,
-      "pct": 0.87,
+      "last": 28733.4,
+      "change": 120.4,
+      "pct": 0.42,
       "open": 28593.75,
       "high": 28923.1,
       "low": 28253.5,
@@ -67,21 +67,21 @@
       "unchanged": "0"
     },
     "NIFTY MIDCAP 50": {
-      "last": 17887.4,
-      "change": -72.5,
-      "pct": -0.4,
+      "last": 17929.35,
+      "change": -30.55,
+      "pct": -0.17,
       "open": 17946.35,
       "high": 17947.4,
       "low": 17730.5,
       "prev_close": 17959.9,
-      "advances": "15",
-      "declines": "35",
+      "advances": "20",
+      "declines": "30",
       "unchanged": "0"
     },
     "INDIA VIX": {
-      "last": 15.42,
-      "change": 0.11,
-      "pct": 0.68,
+      "last": 15.02,
+      "change": -0.29,
+      "pct": -1.92,
       "open": 15.31,
       "high": 16.03,
       "low": 14.34,
@@ -91,45 +91,45 @@
       "unchanged": 0
     },
     "NIFTY SMALLCAP 50": {
-      "last": 10040.75,
-      "change": -19.7,
-      "pct": -0.2,
+      "last": 10030,
+      "change": -30.45,
+      "pct": -0.3,
       "open": 10059.2,
       "high": 10059.4,
       "low": 9953.9,
       "prev_close": 10060.45,
-      "advances": "24",
-      "declines": "26",
+      "advances": "18",
+      "declines": "32",
       "unchanged": "0"
     },
     "NIFTY AUTO": {
-      "last": 27998.75,
-      "change": -130.15,
-      "pct": -0.46,
+      "last": 27954.1,
+      "change": -174.8,
+      "pct": -0.62,
       "open": 28180.1,
       "high": 28186.1,
       "low": 27795.3,
       "prev_close": 28128.9,
-      "advances": "3",
-      "declines": "12",
+      "advances": "2",
+      "declines": "13",
       "unchanged": "0"
     },
     "NIFTY FMCG": {
-      "last": 49259.4,
-      "change": 458.25,
-      "pct": 0.94,
+      "last": 49210.1,
+      "change": 408.95,
+      "pct": 0.84,
       "open": 48886.6,
       "high": 49497.45,
       "low": 48693.35,
       "prev_close": 48801.15,
-      "advances": "12",
-      "declines": "3",
+      "advances": "11",
+      "declines": "4",
       "unchanged": "0"
     },
     "NIFTY IT": {
-      "last": 32782.9,
-      "change": 485.95,
-      "pct": 1.5,
+      "last": 32923.9,
+      "change": 626.95,
+      "pct": 1.94,
       "open": 32553.5,
       "high": 33058.9,
       "low": 32539.15,
@@ -139,35 +139,35 @@
       "unchanged": "0"
     },
     "NIFTY METAL": {
-      "last": 11796.9,
-      "change": -26.9,
-      "pct": -0.23,
+      "last": 11801.2,
+      "change": -22.6,
+      "pct": -0.19,
       "open": 11823.45,
-      "high": 11830.45,
-      "low": 11705.05,
+      "high": 11842.6,
+      "low": 11695.8,
       "prev_close": 11823.8,
       "advances": "4",
       "declines": "11",
       "unchanged": "0"
     },
     "NIFTY PHARMA": {
-      "last": 29926.8,
-      "change": 36,
-      "pct": 0.12,
+      "last": 29840.55,
+      "change": -50.25,
+      "pct": -0.17,
       "open": 29934.55,
       "high": 30042.9,
-      "low": 29774.45,
+      "low": 29699.05,
       "prev_close": 29890.8,
-      "advances": "9",
-      "declines": "11",
+      "advances": "8",
+      "declines": "12",
       "unchanged": "0"
     },
     "NIFTY PSU BANK": {
-      "last": 9619.25,
-      "change": 205.45,
-      "pct": 2.18,
+      "last": 9596.7,
+      "change": 182.9,
+      "pct": 1.94,
       "open": 9414.25,
-      "high": 9626.45,
+      "high": 9627.35,
       "low": 9331.85,
       "prev_close": 9413.8,
       "advances": "12",
@@ -175,23 +175,23 @@
       "unchanged": "0"
     },
     "NIFTY REALTY": {
-      "last": 944.35,
-      "change": -9.5,
-      "pct": -1,
+      "last": 954.85,
+      "change": 1,
+      "pct": 0.1,
       "open": 952.1,
-      "high": 952.15,
+      "high": 955,
       "low": 923.9,
       "prev_close": 953.85,
-      "advances": "1",
-      "declines": "9",
+      "advances": "4",
+      "declines": "6",
       "unchanged": "0"
     },
     "NIFTY OIL & GAS": {
-      "last": 11299.75,
-      "change": 41.3,
-      "pct": 0.37,
+      "last": 11315.05,
+      "change": 56.6,
+      "pct": 0.5,
       "open": 11272.05,
-      "high": 11309.35,
+      "high": 11315.35,
       "low": 11205.7,
       "prev_close": 11258.45,
       "advances": "8",
@@ -199,89 +199,89 @@
       "unchanged": "0"
     },
     "NIFTY100 LOW VOLATILITY 30": {
-      "last": 20684.7,
-      "change": 52.8,
-      "pct": 0.26,
+      "last": 20598.8,
+      "change": -33.1,
+      "pct": -0.16,
       "open": 20667.2,
       "high": 20695.8,
       "low": 20492.3,
       "prev_close": 20631.9,
-      "advances": "15",
-      "declines": "15",
+      "advances": "13",
+      "declines": "17",
       "unchanged": "0"
     },
     "NIFTY200 MOMENTUM 30": {
-      "last": 30399.2,
-      "change": -175.15,
-      "pct": -0.57,
+      "last": 30436.2,
+      "change": -138.15,
+      "pct": -0.45,
       "open": 30496.45,
       "high": 30498.6,
       "low": 30138.05,
       "prev_close": 30574.35,
-      "advances": "4",
-      "declines": "26",
+      "advances": "9",
+      "declines": "21",
       "unchanged": "0"
     },
     "NIFTY HIGH BETA 50": {
-      "last": 4341.05,
-      "change": -19.4,
-      "pct": -0.44,
+      "last": 4340.55,
+      "change": -19.9,
+      "pct": -0.46,
       "open": 4362.65,
       "high": 4362.85,
       "low": 4285.4,
       "prev_close": 4360.45,
-      "advances": "15",
-      "declines": "35",
+      "advances": "14",
+      "declines": "36",
       "unchanged": "0"
     },
     "NIFTY COMMODITIES": {
-      "last": 9308.25,
-      "change": -28.15,
-      "pct": -0.3,
+      "last": 9272.35,
+      "change": -64.05,
+      "pct": -0.69,
       "open": 9339.85,
       "high": 9340.65,
-      "low": 9246,
+      "low": 9231.9,
       "prev_close": 9336.4,
       "advances": "7",
       "declines": "23",
       "unchanged": "0"
     },
     "NIFTY ENERGY": {
-      "last": 37075.85,
-      "change": -181.1,
-      "pct": -0.49,
+      "last": 37027.95,
+      "change": -229,
+      "pct": -0.61,
       "open": 37202.5,
       "high": 37213.45,
       "low": 36824.35,
       "prev_close": 37256.95,
-      "advances": "8",
-      "declines": "32",
+      "advances": "11",
+      "declines": "29",
       "unchanged": "0"
     },
     "NIFTY INDIA DEFENCE": {
-      "last": 9731.95,
-      "change": -24.35,
-      "pct": -0.25,
+      "last": 9675.45,
+      "change": -80.85,
+      "pct": -0.83,
       "open": 9774.8,
       "high": 9785.95,
-      "low": 9656,
+      "low": 9632.8,
       "prev_close": 9756.3,
-      "advances": "10",
-      "declines": "12",
+      "advances": "2",
+      "declines": "20",
       "unchanged": "0"
     }
   },
   "market_status": {
     "Capital Market": {
-      "status": "Open",
-      "trade_date": "04-Dec-2026 10:59",
+      "status": "Closed",
+      "trade_date": "04-Dec-2026 15:30",
       "index": "NIFTY 50",
-      "last": 25777.8,
-      "variation": 129.29999999999927,
-      "pct": 0.5
+      "last": 25698.9,
+      "variation": 50.400000000001455,
+      "pct": 0.2
     },
     "Currency": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "04-Dec-2026",
       "index": "",
       "last": "",
@@ -289,7 +289,7 @@
       "pct": ""
     },
     "Commodity": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "04-Dec-2026",
       "index": "",
       "last": "",
@@ -297,7 +297,7 @@
       "pct": ""
     },
     "Debt": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "04-Dec-2026",
       "index": "",
       "last": "",
@@ -308,15 +308,15 @@
       "status": "",
       "trade_date": "",
       "index": "NIFTY50 USD",
-      "last": 9618.85,
+      "last": 9576.65,
       "variation": 0,
-      "pct": 0.62
+      "pct": 0.18
     },
     "currencyfuture": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "04-Dec-2026",
       "index": "",
-      "last": "93.1350",
+      "last": "93.2900",
       "variation": "",
       "pct": ""
     }
@@ -332,74 +332,74 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3689.5,
-      "pct": 0.65
+      "last": 3781.7,
+      "pct": 3.16
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.684,
-      "pct": 8.9
+      "last": 3.558,
+      "pct": 5.17
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 44.23,
-      "pct": 3.06
+      "last": 46.105,
+      "pct": 7.43
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 83.49,
-      "pct": 1.32
+      "last": 82.85,
+      "pct": 0.55
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7405.98,
-      "pct": 3.11
+      "last": 7300.69,
+      "pct": 0.04
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24773.02,
-      "pct": 5.03
+      "last": 24204.09,
+      "pct": 0.31
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 51156.87,
-      "pct": 1.94
+      "last": 50883.99,
+      "pct": 0.21
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 60226.79,
-      "pct": 0.26
+      "last": 61609.9,
+      "pct": 2.56
     },
     "HANG SENG": {
       "symbol": "^HSI",
-      "last": 22332.6,
-      "pct": -1.6
+      "last": 22536.62,
+      "pct": -0.7
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10926.5,
-      "pct": 2.99
+      "last": 10976.26,
+      "pct": 2.59
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 47.11,
-      "rating": "neutral",
+      "score": 40.2,
+      "rating": "fear",
       "previous_close": 47.1142857142857,
-      "timestamp": "2026-12-04T01:00:00+00:00"
+      "timestamp": "2026-12-04T18:27:09+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 105.082,
-        "pct": 0.66
+        "last": 104.929,
+        "pct": 0.52
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 89.31,
-        "pct": -6.64
+        "last": 91.42,
+        "pct": -4.43
       }
     }
   },
@@ -407,15 +407,211 @@
   "sectors": {},
   "option_chain": {},
   "preopen": null,
-  "corporate_actions": null,
+  "corporate_actions": [
+    {
+      "symbol": "SUKHJITS",
+      "company": "Sukhjit Starch & Chemicals Limited",
+      "subject": "Buy Back",
+      "ex_date": "08-Dec-2026",
+      "record_date": "08-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 188.55,
+      "pct": -0.05
+    },
+    {
+      "symbol": "STEELCITY",
+      "company": "Steel City Securities Limited",
+      "subject": "Interim Dividend - Re 1 Per Share",
+      "ex_date": "09-Dec-2026",
+      "record_date": "09-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 86.29,
+      "pct": -0.08
+    },
+    {
+      "symbol": "KAPSTON",
+      "company": "Kapston Services Limited",
+      "subject": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 632.85,
+      "pct": 5.03
+    },
+    {
+      "symbol": "SPAL",
+      "company": "S. P. Apparels Limited",
+      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 964.7,
+      "pct": -3.3
+    },
+    {
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "subject": "Interim Dividend - Rs 1.25 Per Share",
+      "ex_date": "11-Dec-2026",
+      "record_date": "11-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 393.0,
+      "pct": -1.28
+    },
+    {
+      "symbol": "ALLDIGI",
+      "company": "Alldigi Tech Limited",
+      "subject": "Announcement - Alldigi Tech Limited has informed the Exchange that Record date for the purpose of Buyback  is 10-Dec-2026.",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 836.25,
+      "pct": 0.64
+    },
+    {
+      "symbol": "AYMSYNTEX",
+      "company": "AYM Syntex Limited",
+      "subject": "Announcement - Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex Limited (''Transferee Company'') and their respective s",
+      "ex_date": "18-Dec-2026",
+      "record_date": "18-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 253.9,
+      "pct": -0.78
+    },
+    {
+      "symbol": "AYMSYNTEX",
+      "company": "AYM Syntex Limited",
+      "subject": "Announcement - AYM Syntex Limited has informed the Exchange regarding 'Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex",
+      "ex_date": "18-Dec-2026",
+      "record_date": "18-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 253.9,
+      "pct": -0.78
+    },
+    {
+      "symbol": "SUKHJITS",
+      "company": "Sukhjit Starch & Chemicals Limited",
+      "subject": "Announcement - Sukhjit Starch & Chemicals Limited has informed the Exchange that Record date for the purpose of Buyback  is 08-Dec-2026.",
+      "ex_date": "08-Dec-2026",
+      "record_date": "08-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 188.55,
+      "pct": -0.05
+    },
+    {
+      "symbol": "SUKHJITS",
+      "company": "Sukhjit Starch & Chemicals Limited",
+      "subject": "Announcement - that the Board of Directors at its meeting held today i.e. Wednesday, December 02, 2026 has inter-alia approved the proposal for buyback of up to 18,00,000 (Eighteen Lakhs) fully paid-up equity shares of the Company havi",
+      "ex_date": "08-Dec-2026",
+      "record_date": "08-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 188.55,
+      "pct": -0.05
+    },
+    {
+      "symbol": "STEELCITY",
+      "company": "Steel City Securities Limited",
+      "subject": "Announcement - Steel City Securities Limited has informed the Exchange that Record date for the purpose of Dividend  is 09-Dec-2026.",
+      "ex_date": "09-Dec-2026",
+      "record_date": "09-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 86.29,
+      "pct": -0.08
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "company": "Bosch Limited",
+      "subject": "Announcement - Bosch Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 23-Dec-2026.",
+      "ex_date": "23-Dec-2026",
+      "record_date": "23-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 53995.0,
+      "pct": 1.09
+    },
+    {
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "subject": "Announcement - Patanjali Foods Limited has informed the Exchange that Record date for the purpose of 2nd Interim Dividend for the F.Y. 26-27 is December 11, 2026.",
+      "ex_date": "11-Dec-2026",
+      "record_date": "11-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 393.0,
+      "pct": -1.28
+    },
+    {
+      "symbol": "KAPSTON",
+      "company": "Kapston Services Limited",
+      "subject": "Announcement - Kapston Services Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 10-Dec-2026.",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 632.85,
+      "pct": 5.03
+    },
+    {
+      "symbol": "SPAL",
+      "company": "S. P. Apparels Limited",
+      "subject": "Announcement - S. P. Apparels Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 10-Dec-2026.",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 964.7,
+      "pct": -3.3
+    }
+  ],
   "corporate_sources": {},
   "earnings_calendar": [],
   "feed_health": {
     "MCX_DRV": {
       "status": "ok",
-      "last_attempt": "2026-12-04T11:01:49.750205",
+      "last_attempt": "2026-12-04T23:52:16.195083",
       "last_count": 4,
-      "last_success": "2026-12-04T11:01:49.750205",
+      "last_success": "2026-12-04T23:52:16.195083",
       "message": ""
     },
     "NSE_CA": {
