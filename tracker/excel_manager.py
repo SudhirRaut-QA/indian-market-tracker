@@ -34,6 +34,8 @@ from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 
 from . import config
+from .security import sanitize_cell
+from . import dashboard
 
 logger = logging.getLogger(__name__)
 
@@ -100,7 +102,7 @@ def _write_row(ws, row: int, vals: list, color_cols: dict = None):
     color_cols: dict mapping 1-based column index to 'green_red' rule.
     """
     for i, v in enumerate(vals, 1):
-        cell = ws.cell(row=row, column=i, value=v)
+        cell = ws.cell(row=row, column=i, value=sanitize_cell(v))
         cell.border = THIN_BORDER
         if color_cols and i in color_cols:
             if isinstance(v, (int, float)):
@@ -108,6 +110,13 @@ def _write_row(ws, row: int, vals: list, color_cols: dict = None):
                     cell.fill = GREEN_FILL
                 elif v < 0:
                     cell.fill = RED_FILL
+
+
+def _to_int(v) -> int:
+    try:
+        return int(float(str(v).replace(",", "")))
+    except (TypeError, ValueError):
+        return 0
 
 
 def _classify_action(subject: str) -> str:
@@ -153,9 +162,9 @@ class ExcelManager:
     """Production-grade Excel manager with deduplication and structured sheets."""
 
     SHEET_ORDER = [
-        "Dashboard", "Trading", "TradingReview", "FII_DII", "Indices", "Sectors", "Stocks",
+        "Dashboard", "Targets", "Learning", "Institutions", "Trading", "TradingReview", "RunLog", "FII_DII", "Indices", "Sectors", "Stocks",
         "Commodities", "Forex", "Corporate", "Alerts_52W",
-        "Insider", "Options", "PreOpen", "BulkBlock",
+        "Insider", "Options", "PreOpen", "BulkBlock", "ChartData",
     ]
 
     def __init__(self, path: str = None):
@@ -167,15 +176,27 @@ class ExcelManager:
 
     def log_snapshot(self, snapshot: Dict, delta: Optional[Dict] = None,
                      trading_setups: Optional[Dict] = None,
-                     trading_review: Optional[Dict] = None):
+                     trading_review: Optional[Dict] = None,
+                     run_info: Optional[Dict] = None,
+                     analytics: Optional[Dict] = None):
         """Log all data from snapshot to Excel with deduplication."""
         try:
             wb = _get_wb(self.path)
             ts = datetime.now().strftime("%Y-%m-%d %H:%M")
             date = datetime.now().strftime("%Y-%m-%d")
 
-            # Dashboard: OVERWRITE with latest summary
-            self._update_dashboard(wb, snapshot, ts, trading_setups)
+            # Dashboard: OVERWRITE with latest summary (visual part first)
+            self._update_dashboard(wb, snapshot, ts, trading_setups, analytics, run_info)
+
+            # Audit trail: one row per run, ALWAYS written (even when data was deduped)
+            if run_info:
+                self._log_run(wb, run_info, ts)
+            if analytics and analytics.get("ideas"):
+                self._log_targets(wb, analytics, date, ts)
+            if analytics and (analytics.get("institutions") or {}).get("rows"):
+                self._log_institutions(wb, analytics["institutions"], ts)
+            if analytics and analytics.get("learning"):
+                self._log_learning(wb, analytics["learning"], ts)
 
             # Historical sheets: APPEND with dedup
             self._log_fii_dii(wb, snapshot, ts)
@@ -238,6 +259,16 @@ class ExcelManager:
                     existing_headers.append(val)
             if existing_headers == headers:
                 return ws
+            # Schema UPGRADE: new columns appended at the end -> keep all history,
+            # just add the new header cells (old rows stay blank in new columns).
+            if len(existing_headers) < len(headers) and headers[:len(existing_headers)] == existing_headers:
+                for i in range(len(existing_headers), len(headers)):
+                    cell = ws.cell(row=1, column=i + 1, value=headers[i])
+                    cell.fill, cell.font = HEADER_FILL, HEADER_FONT
+                    cell.alignment, cell.border = Alignment(horizontal="center"), THIN_BORDER
+                logger.info(f"Sheet '{name}': added {len(headers) - len(existing_headers)} new column(s) "
+                            f"({', '.join(headers[len(existing_headers):])}) - history preserved")
+                return ws
             # Headers mismatch — back up and recreate
             old_name = f"{name}_OLD"
             if old_name in wb.sheetnames:
@@ -263,17 +294,25 @@ class ExcelManager:
     # ── Dashboard (OVERWRITE each run) ───────────────────────────────────────
 
     def _update_dashboard(self, wb: Workbook, snapshot: Dict, ts: str,
-                          trading_setups: Optional[Dict] = None):
-        """Overwrite Dashboard with latest market summary."""
+                          trading_setups: Optional[Dict] = None,
+                          analytics: Optional[Dict] = None,
+                          run_info: Optional[Dict] = None):
+        """Overwrite Dashboard: visual summary on top, detailed tables below."""
         name = "Dashboard"
         if name in wb.sheetnames:
             del wb[name]
         ws = wb.create_sheet(name, 0)
 
-        row = 1
-        ws.cell(row=row, column=1, value="INDIAN MARKET TRACKER").font = TITLE_FONT
-        row += 1
-        ws.cell(row=row, column=1, value=f"Last Updated: {ts} IST").font = SUBTITLE_FONT
+        try:
+            row = dashboard.render(ws, wb, snapshot, trading_setups, analytics, run_info, ts)
+        except Exception as e:      # a chart problem must never block data logging
+            logger.error(f"Visual dashboard failed ({e}); falling back to plain layout", exc_info=True)
+            row = 1
+            ws.cell(row=row, column=1, value="INDIAN MARKET TRACKER").font = TITLE_FONT
+            row += 1
+            ws.cell(row=row, column=1, value=f"Last Updated: {ts} IST").font = SUBTITLE_FONT
+            row += 2
+        ws.cell(row=row, column=1, value="DETAILED TABLES").font = TITLE_FONT
         row += 2
 
         # ── Key Indices ──
@@ -289,7 +328,7 @@ class ExcelManager:
             display = idx_name.replace("NIFTY ", "").replace("INDIA ", "")
             vals = [
                 display, data.get("last", 0), data.get("change", 0),
-                data.get("pct", 0), data.get("advances", 0), data.get("declines", 0),
+                data.get("pct", 0), _to_int(data.get("advances")), _to_int(data.get("declines")),
             ]
             _write_row(ws, row, vals, {3: "green_red", 4: "green_red"})
             row += 1
@@ -415,8 +454,6 @@ class ExcelManager:
                     cell.fill = GREEN_FILL if s["direction"] == "LONG" else RED_FILL
                     row += 1
 
-        _auto_width(ws)
-
     # ── FII/DII (Append, dedup by API date + net) ───────────────────────────
 
     def _log_fii_dii(self, wb: Workbook, snapshot: Dict, ts: str):
@@ -464,7 +501,7 @@ class ExcelManager:
         headers = [
             "Timestamp", "Index", "Last", "Change", "% Change",
             "Open", "High", "Low", "Prev Close",
-            "Advances", "Declines", "Breadth Ratio",
+            "Advances", "Declines", "Breadth Ratio", "Source",
         ]
         ws = self._get_or_create_sheet(wb, name, headers)
 
@@ -488,8 +525,8 @@ class ExcelManager:
             breadth = round(adv / dec, 2) if dec > 0 else 0
             vals = [
                 ts, idx_name, data["last"], data["change"], data["pct"],
-                data["open"], data["high"], data["low"], data["prev_close"],
-                adv, dec, breadth,
+                data.get("open", 0), data.get("high", 0), data.get("low", 0), data.get("prev_close", 0),
+                adv, dec, breadth, data.get("source", "NSE"),
             ]
             _write_row(ws, row, vals, {5: "green_red"})
 
@@ -505,6 +542,7 @@ class ExcelManager:
             "Timestamp", "Sector", "Index Last", "Index %",
             "Stocks", "Top Gainer", "G %", "Top Loser", "L %",
             "Near 52H Count", "Near 52L Count", "30d Chg (Avg)", "1Y Chg (Avg)",
+            "Advances", "Declines", "Avg Stock %", "Traded Value (Cr)", "Index Change",
         ]
         ws = self._get_or_create_sheet(wb, name, headers)
 
@@ -543,6 +581,11 @@ class ExcelManager:
                 data.get("count", 0), g.get("symbol", ""), g.get("pct", 0),
                 lo.get("symbol", ""), lo.get("pct", 0),
                 near_52h, near_52l, avg_30d, avg_1y,
+                sum(1 for s in stocks if (s.get("pct") or 0) > 0),
+                sum(1 for s in stocks if (s.get("pct") or 0) < 0),
+                round(sum((s.get("pct") or 0) for s in stocks) / len(stocks), 2) if stocks else 0,
+                round(sum((s.get("value_cr") or 0) for s in stocks), 2),
+                data.get("index_change", 0),
             ]
             _write_row(ws, row, vals)
 
@@ -558,6 +601,7 @@ class ExcelManager:
             "Timestamp", "Sector", "Symbol", "Last", "Change", "% Change",
             "Volume", "Value (Cr)", "52W High", "52W Low",
             "Near 52H %", "Near 52L %", "30d %", "1Y %",
+            "Open", "High", "Low", "Prev Close", "PE", "Delivery %",
         ]
         ws = self._get_or_create_sheet(wb, name, headers)
 
@@ -584,6 +628,8 @@ class ExcelManager:
                     s.get("year_high", 0), s.get("year_low", 0),
                     s.get("near_52h", 0), s.get("near_52l", 0),
                     s.get("chg_30d", 0), s.get("chg_365d", 0),
+                    s.get("open", 0), s.get("high", 0), s.get("low", 0), s.get("prev_close", 0),
+                    s.get("pe", 0), s.get("delivery_pct", 0),
                 ]
                 _write_row(ws, row, vals, {6: "green_red"})
 
@@ -597,7 +643,7 @@ class ExcelManager:
 
         headers = [
             "Timestamp", "Symbol", "Last", "Change", "% Change",
-            "52W High", "52W Low",
+            "52W High", "52W Low", "Open", "High", "Low", "Prev Close", "Source",
         ]
         ws = self._get_or_create_sheet(wb, name, headers)
 
@@ -617,6 +663,8 @@ class ExcelManager:
             vals = [
                 ts, sym, data["last"], data["change"], data["pct"],
                 data.get("week52_high", 0), data.get("week52_low", 0),
+                data.get("open", 0), data.get("high", 0), data.get("low", 0), data.get("prev_close", 0),
+                data.get("source", "NSE"),
             ]
             _write_row(ws, row, vals)
 
@@ -838,6 +886,10 @@ class ExcelManager:
         po = snapshot.get("preopen")
         if not po:
             return
+        # Never log the empty shell NSE serves outside the pre-open window.
+        if not po.get("stocks") and not po.get("gainers")                 and not po.get("advances") and not po.get("declines"):
+            logger.info("PreOpen: skipped (empty payload)")
+            return
 
         headers = [
             "Timestamp", "Index", "Advances", "Declines",
@@ -963,6 +1015,153 @@ class ExcelManager:
         return alerts
 
     # ── Trading Setups (Append with dedup) ───────────────────────────────────
+
+    # ── RunLog (audit trail: one row per run) ────────────────────────────────
+    RUNLOG_HEADERS = [
+        "Run Time (IST)", "Label", "Slot", "Mode", "Duration (s)", "Status",
+        "FII/DII", "Indices", "Sectors", "Stocks", "Commodities", "Options", "Forex",
+        "PreOpen", "Corporate", "Insider", "Deals", "Errors",
+        "Data Notes (stale / fallback)", "Error Details", "Failed Feeds",
+    ]
+
+    def _log_run(self, wb: Workbook, ri: Dict, ts: str):
+        ws = self._get_or_create_sheet(wb, "RunLog", self.RUNLOG_HEADERS)
+        row = ws.max_row + 1
+        vals = [
+            ts, ri.get("label", ""), ri.get("slot", ""), ri.get("mode", ""), ri.get("duration_s", 0),
+            ri.get("status", ""), ri.get("fii_dii", 0), ri.get("indices", 0), ri.get("sectors", 0),
+            ri.get("stocks", 0), ri.get("commodities", 0), ri.get("options", 0), ri.get("forex", 0),
+            ri.get("preopen", 0), ri.get("corporate", 0), ri.get("insider", 0), ri.get("deals", 0),
+            ri.get("errors", 0), ri.get("notes", ""), ri.get("error_text", ""), ri.get("bad_feeds", ""),
+        ]
+        _write_row(ws, row, vals)
+        status_cell = ws.cell(row=row, column=6)
+        status_cell.fill = {"OK": GREEN_FILL, "DEGRADED": YELLOW_FILL}.get(ri.get("status"), RED_FILL)
+        ws.freeze_panes = "A2"
+        for col, w in zip("ABCDEFSTU", (17, 24, 8, 8, 12, 11, 60, 60, 20)):
+            ws.column_dimensions[col].width = w
+
+    # ── Targets (history-based ideas, one row per symbol per day) ───────────
+    TARGET_HEADERS = [
+        "Date", "Symbol", "Type", "Sector", "Verdict", "Score", "Price", "Target 1", "Target 2", "Stop",
+        "Risk:Reward", "Horizon (days)", "Support", "Resistance", "Trend", "RSI", "ATR %",
+        "SMA20", "SMA50", "SMA200", "52W Position %", "5d %", "20d %", "60d %",
+        "Likely Week Low", "Likely Week High", "Past Success %", "Past Cases", "Patterns", "Why (plain English)",
+    ]
+
+    def _log_targets(self, wb: Workbook, analytics: Dict, date: str, ts: str):
+        ws = self._get_or_create_sheet(wb, "Targets", self.TARGET_HEADERS)
+        existing = {(ws.cell(row=r, column=1).value, ws.cell(row=r, column=2).value)
+                    for r in range(max(2, ws.max_row - 400), ws.max_row + 1)}
+        for it in (analytics.get("market") or []) + (analytics.get("ideas") or []):
+            if (date, it["name"]) in existing:
+                continue
+            row = ws.max_row + 1
+            vals = [
+                date, it["name"], it["kind"], it.get("sector", ""), it["verdict"], it["score"], it["price"],
+                it["target1"], it["target2"], it["stop"], it["rr"], it["horizon_days"],
+                it["support"], it["resistance"], it["trend"], it["rsi"], it["atr_pct"],
+                it["sma20"], it["sma50"], it["sma200"], it["pos52"], it["ret5"], it["ret20"], it["ret60"],
+                it["week_low"], it["week_high"], it["hit_rate"], it["samples"],
+                ", ".join(it["patterns"]), it["why"],
+            ]
+            _write_row(ws, row, vals)
+            ws.cell(row=row, column=5).fill = {"UP": GREEN_FILL, "DOWN": RED_FILL}.get(it["direction"], YELLOW_FILL)
+        ws.freeze_panes = "C2"
+        ws.column_dimensions["AD"].width = 90
+
+    def _log_institutions(self, wb: Workbook, inst: Dict, ts: str):
+        """Institutions sheet: FII/DII % holding of the Nifty 50 by quarter + trend + next-quarter estimate."""
+        try:
+            from .institutions import plain_english
+            if "Institutions" in wb.sheetnames:
+                del wb["Institutions"]
+            ws = wb.create_sheet("Institutions")
+            pers = inst.get("persistence") or {}
+            ws.append([f"BIG-MONEY WATCH - Nifty 50 institutional holding, quarter ended {inst.get('quarter')}", None, None,
+                       None, None, None, None, None, f"updated {ts}"])
+            ws["A1"].font = Font(bold=True, size=13)
+            note = []
+            for who, lab in (("fii", "FII"), ("dii", "DII")):
+                p = pers.get(who) or {}
+                if p.get("accuracy") is not None:
+                    note.append(f"{lab}: 'last move repeats' was right {p['accuracy']}% of {p['samples']} past cases; "
+                                f"rise after rise {p.get('p_rise_after_rise')}%, rise after fall {p.get('p_rise_after_fall')}%")
+            ws.append(["History check -> " + " | ".join(note) if note else "Collecting history..."])
+            ws.append([])
+            hdr = ["Symbol", "Quarter", "FII %", "FII chg (pts)", "FII signal", "FII next qtr est %", "FII P(rise) %",
+                   "FII last 6 qtrs", "DII %", "DII chg (pts)", "DII signal", "DII next qtr est %", "DII P(rise) %",
+                   "DII last 6 qtrs", "Mutual funds %", "Insurance %", "Promoter %", "Combined chg (pts)", "Plain English"]
+            ws.append(hdr)
+            for c in range(1, len(hdr) + 1):
+                cell = ws.cell(row=4, column=c)
+                cell.font = Font(bold=True, color="FFFFFF")
+                cell.fill = HEADER_FILL
+            for r in sorted(inst["rows"], key=lambda r: r.get("combined", 0), reverse=True):
+                f, d = r.get("fii") or {}, r.get("dii") or {}
+                trend = lambda x: " > ".join(f"{v:.1f}" for v in x.get("history", [])) if x else ""
+                _write_row(ws, ws.max_row + 1, [
+                    r["symbol"], r["quarter"], f.get("now"), f.get("chg"), f.get("signal"), f.get("next_est"),
+                    f.get("p_rise"), trend(f), d.get("now"), d.get("chg"), d.get("signal"), d.get("next_est"),
+                    d.get("p_rise"), trend(d), r.get("mf"), r.get("ins"), r.get("promoter"), r.get("combined"),
+                    plain_english(r)])
+                row = ws.max_row
+                for col, who in ((5, f), (11, d)):
+                    sig = (who or {}).get("signal", "")
+                    ws.cell(row=row, column=col).fill = (GREEN_FILL if sig in ("Accumulating", "Buying (1 quarter)")
+                                                         else RED_FILL if sig in ("Reducing", "Selling (1 quarter)")
+                                                         else PatternFill())
+            ws.freeze_panes = "B5"
+            for col, w in zip("ABCDEFGHIJKLMNOPQRS", (13, 11, 8, 11, 18, 12, 11, 34, 8, 11, 18, 12, 11, 34, 11, 11, 10, 12, 110)):
+                ws.column_dimensions[col].width = w
+        except Exception as e:
+            logger.warning(f"Institutions sheet failed: {e}")
+
+    def _log_learning(self, wb: Workbook, lr: Dict, ts: str):
+        """Learning sheet: per-logic scorecard + every tracked idea. Rebuilt each run (ledger is the source)."""
+        try:
+            if "Learning" in wb.sheetnames:
+                del wb["Learning"]
+            ws = wb.create_sheet("Learning")
+            ws.append(["SELF-LEARNING SCORECARD - which prediction logic actually hits its target first",
+                       None, None, None, None, None, None, f"updated {ts}"])
+            ws["A1"].font = Font(bold=True, size=13)
+            ws.append([])
+            hdr = ["Logic", "Name", "Wins", "Losses", "Expired", "Tries", "Hit %", "Smoothed", "Avg P&L %",
+                   "Trusted?", "Score nudge"]
+            ws.append(hdr)
+            for c in range(1, len(hdr) + 1):
+                ws.cell(row=3, column=c).font = Font(bold=True)
+                ws.cell(row=3, column=c).fill = HEADER_FILL if "HEADER_FILL" in globals() else ws.cell(row=3, column=c).fill
+            best = (lr.get("best") or {}).get("logic")
+            for sc in lr.get("scorecard") or []:
+                ws.append([sc["logic"], sc["name"] + (" ★ BEST" if sc["logic"] == best else ""), sc["wins"],
+                           sc["losses"], sc["expired"], sc["samples"], sc["hit_rate"], sc["smoothed"],
+                           sc["avg_pnl"], "yes" if sc["reliable"] else "not yet",
+                           (lr.get("weights") or {}).get(sc["logic"], 0)])
+                if sc["logic"] == best:
+                    for c in range(1, len(hdr) + 1):
+                        ws.cell(row=ws.max_row, column=c).fill = GREEN_FILL
+            ws.append([])
+            ws.append(["Win = target hit before stop. Loss = stop hit first (or both same day). Expired = neither within "
+                       "10 trading days. Logics with 8+ tries nudge future scores (max +/-1)."])
+            ws.append([])
+            start = ws.max_row + 1
+            h2 = ["Idea date", "Symbol", "Direction", "Entry", "Target", "Stop", "Logic used", "Status",
+                  "Resolved on", "Days", "P&L %"]
+            ws.append(h2)
+            for c in range(1, len(h2) + 1):
+                ws.cell(row=start, column=c).font = Font(bold=True)
+            for r in reversed(lr.get("ledger_tail") or []):
+                _write_row(ws, ws.max_row + 1, [r["date"], r["name"], r["direction"], r["entry"], r["target"],
+                                                r["stop"], ", ".join(r["logics"]), r["status"], r["resolved"],
+                                                r["bars"], r["pnl_pct"]])
+                ws.cell(row=ws.max_row, column=8).fill = {"WIN": GREEN_FILL, "LOSS": RED_FILL,
+                                                         "EXPIRED": YELLOW_FILL}.get(r["status"], PatternFill())
+            for col, w in zip("ABCDEFGHIJK", (22, 34, 12, 11, 11, 11, 34, 11, 13, 8, 10)):
+                ws.column_dimensions[col].width = w
+        except Exception as e:
+            logger.warning(f"Learning sheet failed: {e}")
 
     def _log_trading(self, wb: Workbook, setups: Dict, ts: str):
         """Log intraday trading setups to the Trading sheet."""

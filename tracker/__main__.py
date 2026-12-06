@@ -45,6 +45,8 @@ from .trade_tracker import (
     format_review_msg, format_trend_report, format_algo_insight_msg,
 )
 from .google_drive_uploader import GoogleDriveUploader
+from .resilience import apply_fallbacks, build_run_info
+from .analytics import run_analysis, format_targets_msg
 
 
 logging.basicConfig(
@@ -52,6 +54,8 @@ logging.basicConfig(
     format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
     datefmt="%H:%M:%S",
 )
+from .security import install_log_redaction
+install_log_redaction()          # mask bot tokens / keys in any log line or traceback
 logger = logging.getLogger("tracker")
 
 
@@ -156,6 +160,20 @@ def run_once(
             include_core=include_core,
         )
 
+    # 1b. Fallbacks: never publish a silently half-empty snapshot
+    try:
+        previous = delta_engine.load_previous()
+    except Exception:
+        previous = None
+    _expected = set()
+    if include_core:
+        _expected |= {"fii_dii", "indices", "forex", "commodities"}
+    if include_sectors:
+        _expected.add("sectors")
+    quality_notes = apply_fallbacks(snapshot, previous, expected=_expected)
+    if quality_notes:
+        logger.warning(f"Data quality: {quality_notes}")
+
     if snapshot.get("errors"):
         logger.warning(f"Errors: {snapshot['errors']}")
 
@@ -206,9 +224,29 @@ def run_once(
             except Exception as _e:
                 logger.warning(f"review_day failed: {_e}")
 
+    # 3c. History-pattern analytics + target prices (never blocks the run)
+    analytics = None
+    if snapshot.get("sectors") or snapshot.get("indices"):
+        try:
+            analytics = run_analysis(snapshot, trading_setups)
+        except Exception as _e:
+            logger.warning(f"Analytics skipped: {_e}")
+    # 3d. FII/DII quarterly holdings of the Nifty 50 (cached; fetches only new filings)
+    if analytics is not None and include_sectors:
+        try:
+            from . import institutions
+            analytics["institutions"] = institutions.run(scraper)
+        except Exception as _e:
+            logger.warning(f"Institutions skipped: {_e}")
+
     # 4. Send Telegram messages
     if send_telegram:
         messages = []
+        if quality_notes:
+            _lines = "\n".join("• " + n for n in quality_notes)
+            _lines = _lines.replace("&", "&amp;").replace("<", "&lt;")
+            messages.append(("⚠️ Data notice",
+                             "<b>⚠️ Data notice</b>\nSome live sources were unavailable this run:\n" + _lines))
         phase2_flow = None
         detector = SignalDetector()
 
@@ -296,6 +334,36 @@ def run_once(
             trading_msg = format_trading_msg(trading_setups)
             if trading_msg:
                 messages.append(("📐 Trading", trading_msg))
+
+        # Text-mode charts
+        if not _market_closed:
+            try:
+                from .visuals import format_visual_msg
+                vmsg = format_visual_msg(snapshot)
+                if vmsg:
+                    messages.append(("📊 Pictures", vmsg))
+            except Exception as _e:
+                logger.warning(f"format_visual_msg failed: {_e}")
+
+        # History-based targets (plain-English, back-tested)
+        if analytics and not _market_closed:
+            try:
+                tmsg = format_targets_msg(analytics)
+                if tmsg:
+                    messages.append(("🎯 Targets", tmsg))
+                inst = analytics.get("institutions") or {}
+                _new_q = (inst.get("meta") or {}).get("new_quarters", 0)
+                if inst.get("rows") and (_new_q or ist_now.weekday() == 0):      # new filings, or Monday recap
+                    from .institutions import format_institutions_msg
+                    imsg = format_institutions_msg(inst)
+                    if imsg:
+                        messages.append(("🏛 Institutions", imsg))
+                from .learning import format_learning_msg
+                lmsg = format_learning_msg(analytics.get("learning"))
+                if lmsg:
+                    messages.append(("🧠 Learning", lmsg))
+            except Exception as _e:
+                logger.warning(f"format_targets_msg failed: {_e}")
 
         # EOD Performance Review + Algo Insight (15:35 slot only)
         if trading_review:
@@ -399,8 +467,11 @@ def run_once(
 
     # 5. Log to Excel
     if save_excel:
+        run_info = build_run_info(snapshot, label, slot_time, use_cache, start_ist,
+                                  time.time() - start_time)
         excel.log_snapshot(snapshot, delta, trading_setups=trading_setups,
-                           trading_review=trading_review)
+                           trading_review=trading_review, run_info=run_info,
+                           analytics=analytics)
 
     # 6. Upload to Google Drive (best-effort, never blocks tracker)
     try:
@@ -414,6 +485,10 @@ def run_once(
         logger.warning("Google Drive upload interrupted")
     except Exception as e:
         logger.warning(f"Google Drive upload skipped: {e}")
+
+    # 7. Housekeeping: delete temp/stale files (full sweep at most once a day)
+    from .cleanup import maybe_cleanup
+    maybe_cleanup()
 
     # Summary
     parts = []
@@ -572,6 +647,10 @@ Examples:
                         help="Comma-separated slot times to schedule (e.g. '09:00,09:15,11:00')")
     parser.add_argument("--catch-up", action="store_true",
                         help="Run one snapshot immediately on late start")
+    parser.add_argument("--max-catchup-hours", type=float, default=0,
+                        help="With --catch-up: skip missed slots older than N hours (0 = no limit)")
+    parser.add_argument("--cleanup", action="store_true", help="Delete temp/stale files now and exit")
+    parser.add_argument("--dry-run", action="store_true", help="With --cleanup: only list what would be deleted")
     parser.add_argument("--setup", action="store_true", help="Verify setup and connections")
 
     # Data flags
@@ -590,6 +669,13 @@ Examples:
 
     args = parser.parse_args()
 
+    if args.cleanup:
+        from .cleanup import run_cleanup
+        rep = run_cleanup(dry_run=args.dry_run)
+        print(f"{'Would remove' if args.dry_run else 'Removed'} {len(rep['removed'])} file(s), "
+              f"{rep['freed_bytes'] / 1024:.0f} KB")
+        return
+
     if args.setup:
         verify_setup()
         return
@@ -603,6 +689,7 @@ Examples:
             run_fn=run_once,
             slots=slots,
             weekend_fn=run_weekend_global_report,
+            max_catchup_hours=args.max_catchup_hours,
         )
         return
 

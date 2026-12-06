@@ -526,4 +526,18 @@ NSE is closed on weekends, Indian public holidays (Diwali, Republic Day, etc.), 
 
 ---
 
+---
+
+## 🧠 Newer terms
+
+| Term | Meaning |
+|------|---------|
+| **ATR** | Average True Range - how far a stock typically moves in a day. Targets/stops are set as multiples of it. |
+| **Target / Stop** | Price where an idea counts as a win / a loss. |
+| **Win / Loss / Expired** | Target hit first / stop hit first / neither within 10 trading days. |
+| **Smoothed hit rate** | Win rate that stays near 50% until there are enough cases, so luck cannot win. |
+| **FII / DII holding %** | Share of a company owned by foreign / Indian institutions at quarter end (NSE filings). |
+| **Accumulating** | An institution raised its holding by 0.15+ points and keeps rising. |
+| **Persistence** | In past data, how often a rise was followed by another rise. 50% = coin flip. |
+
 *📌 Missing a term? It might be in the message. Open an issue or ask `@your_bot /help`.*

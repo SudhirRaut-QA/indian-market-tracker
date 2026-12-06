@@ -168,3 +168,15 @@ This blocks:
 ---
 
 *Last security audit: March 2026 — All clear ✅*
+---
+
+## 🔐 Hardening added (Dec 2026)
+
+| Risk | Control |
+|------|---------|
+| Tampered market data (MITM) | TLS certificate verification is now **on** everywhere (it was disabled on 12 calls). Behind a TLS-inspecting corporate proxy set `TRACKER_INSECURE_SSL=1` - opt-in and logged as a warning. |
+| Secrets in public Actions logs | `tracker/security.py` redacts Telegram bot tokens, API keys and private keys from every log line and traceback (requests errors embed the token-bearing URL). |
+| Spreadsheet formula injection | Scraped text starting with `=`, `+`, `-`, `@` (e.g. corporate announcements) is neutralised before being written to Excel, so opening the workbook cannot execute attacker-supplied formulas. |
+| Data loss / silent corruption | Workflows share one concurrency group and retry `git push` (no more `|| true`); stale/fallback data is flagged in the `RunLog` sheet, Dashboard banner and Telegram. |
+
+Reminder: this repository is public, so `data/excel/market_tracker.xlsx` is public too. It contains market data only - never add personal or account data to the tracker.

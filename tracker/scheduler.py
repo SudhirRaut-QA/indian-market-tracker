@@ -41,9 +41,65 @@ def _now_ist() -> datetime:
     return datetime.now(IST)
 
 
-def is_weekday() -> bool:
-    """Check if today is a weekday in IST."""
-    return _now_ist().weekday() < 5  # Mon=0 to Fri=4
+# GitHub Actions can start a "15:12 IST" run many hours late (observed: up to
+# ~13 h).  A run that starts just after midnight IST is still working on the
+# PREVIOUS trading day's slots, so the calendar date must roll over later.
+ROLLOVER_HOUR = 6
+
+# NSE pre-open data only exists 09:00-09:15 IST; afterwards the API returns an
+# empty payload (advances=0, declines=0, no stocks) which used to be logged.
+PREOPEN_CUTOFF = (9, 20)
+
+
+def _trading_date(now: Optional[datetime] = None):
+    """IST trading date a run belongs to (before 06:00 IST = previous day)."""
+    now = now or _now_ist()
+    d = now.date()
+    if now.hour < ROLLOVER_HOUR:
+        d = d - timedelta(days=1)
+    return d
+
+
+def is_weekday(now: Optional[datetime] = None) -> bool:
+    """True if the current IST *trading date* is Mon-Fri."""
+    return _trading_date(now).weekday() < 5  # Mon=0 to Fri=4
+
+
+def _slot_datetime(trading_date, slot: str) -> datetime:
+    """Absolute IST datetime of an HH:MM slot on the given trading date."""
+    h, m = (int(x) for x in slot.split(":"))
+    return datetime(trading_date.year, trading_date.month, trading_date.day,
+                    h, m, tzinfo=IST)
+
+
+def _preopen_window_open(now: Optional[datetime] = None) -> bool:
+    """True only while NSE still serves pre-open data (same-day, < 09:20 IST)."""
+    now = now or _now_ist()
+    if _trading_date(now) != now.date():
+        return False
+    return (now.hour, now.minute) < PREOPEN_CUTOFF
+
+
+def compute_missed_slots(slots, now: Optional[datetime] = None,
+                         max_age_hours: float = 0):
+    """Split `slots` into (missed_and_runnable, stale, upcoming) for catch-up.
+
+    Compares real datetimes (NOT 'HH:MM' strings, which break after midnight
+    IST): a slot is missed if its time on the current trading date has passed.
+    `stale` = missed but older than `max_age_hours` (0 = no limit) -> skipped.
+    """
+    now = now or _now_ist()
+    tdate = _trading_date(now)
+    missed, stale, upcoming = [], [], []
+    for slot in sorted(slots):
+        dt = _slot_datetime(tdate, slot)
+        if dt > now:
+            upcoming.append(slot)
+        elif max_age_hours and (now - dt) > timedelta(hours=max_age_hours):
+            stale.append(slot)
+        else:
+            missed.append(slot)
+    return missed, stale, upcoming
 
 
 # Time-slot → what data to include
@@ -137,48 +193,58 @@ def _timeout_handler(signum, frame):
 
 
 def _run_job_safe(run_fn: Callable, cfg: dict, label: str, on_complete: Optional[Callable] = None):
-    """Execute a single job with timeout protection and error handling."""
-    if not is_weekday():
-        logger.info(f"Skipping {label} — weekend")
-        return
+    """Execute a single job with timeout protection and error handling.
 
-    now_ist = _now_ist().strftime("%H:%M:%S")
-    logger.info(f"▶ Running: {label} at {now_ist} IST")
-
-    job_start = time.time()
-    job_timeout = 600  # 10 minutes max per job
-
+    on_complete is ALWAYS invoked (also when the job is skipped), otherwise the
+    scheduler's completion counter never reaches its target and the process
+    idles until the Actions time-limit kills it.
+    """
     try:
-        # Set alarm on Unix (GitHub Actions is Linux)
-        if hasattr(signal, 'SIGALRM'):
-            signal.signal(signal.SIGALRM, _timeout_handler)
-            signal.alarm(job_timeout)
+        if not is_weekday():
+            logger.info(f"Skipping {label} — weekend")
+            return
 
-        run_fn(
-            include_preopen=cfg.get("include_preopen", False),
-            include_sectors=cfg.get("include_sectors", True),
-            include_options=cfg.get("include_options", False),
-            include_corporate=cfg.get("include_corporate", False),
-            include_insider=cfg.get("include_insider", False),
-            include_bulk_deals=cfg.get("include_bulk_deals", False),
-            send_telegram=cfg.get("send_telegram", True),
-            save_excel=cfg.get("save_excel", True),
-            save_json=cfg.get("save_json", True),
-            use_cache=cfg.get("use_cache", False),
-            label=label,
-            slot_time=cfg.get("slot_time", None),
-        )
-    except JobTimeout:
-        logger.error(f"✖ Job {label} exceeded {job_timeout}s timeout — terminated")
-    except Exception as e:
-        logger.error(f"✖ Job {label} failed: {e}", exc_info=True)
+        if cfg.get("include_preopen") and not _preopen_window_open():
+            logger.info(f"Skipping {label} — NSE pre-open window (09:00-09:20 IST) is over; "
+                        f"the API only returns empty data now")
+            return
+
+        now_ist = _now_ist().strftime("%H:%M:%S")
+        logger.info(f"▶ Running: {label} at {now_ist} IST")
+
+        job_start = time.time()
+        job_timeout = 600  # 10 minutes max per job
+
+        try:
+            # Set alarm on Unix (GitHub Actions is Linux)
+            if hasattr(signal, 'SIGALRM'):
+                signal.signal(signal.SIGALRM, _timeout_handler)
+                signal.alarm(job_timeout)
+
+            run_fn(
+                include_preopen=cfg.get("include_preopen", False),
+                include_sectors=cfg.get("include_sectors", True),
+                include_options=cfg.get("include_options", False),
+                include_corporate=cfg.get("include_corporate", False),
+                include_insider=cfg.get("include_insider", False),
+                include_bulk_deals=cfg.get("include_bulk_deals", False),
+                send_telegram=cfg.get("send_telegram", True),
+                save_excel=cfg.get("save_excel", True),
+                save_json=cfg.get("save_json", True),
+                use_cache=cfg.get("use_cache", False),
+                label=label,
+                slot_time=cfg.get("slot_time", None),
+            )
+        except JobTimeout:
+            logger.error(f"✖ Job {label} exceeded {job_timeout}s timeout — terminated")
+        except Exception as e:
+            logger.error(f"✖ Job {label} failed: {e}", exc_info=True)
+        finally:
+            if hasattr(signal, 'SIGALRM'):
+                signal.alarm(0)
+            elapsed = time.time() - job_start
+            logger.info(f"✔ Job {label} finished in {elapsed:.1f}s")
     finally:
-        if hasattr(signal, 'SIGALRM'):
-            signal.alarm(0)
-        elapsed = time.time() - job_start
-        logger.info(f"✔ Job {label} finished in {elapsed:.1f}s")
-        
-        # Notify completion
         if on_complete:
             on_complete()
 
@@ -249,6 +315,7 @@ def run_loop(
     run_fn: Optional[Callable] = None,
     slots: Optional[List[str]] = None,
     weekend_fn: Optional[Callable] = None,
+    max_catchup_hours: float = 0,
 ):
     """Run the scheduler loop with proper timeout and late-start handling.
 
@@ -258,6 +325,7 @@ def run_loop(
         run_fn:          The weekday run function to execute for each slot.
         slots:           List of slot times to schedule (if None, schedules all).
         weekend_fn:      Optional callable for Sunday 21:00 global report.
+        max_catchup_hours: Skip catch-up of slots older than this (0 = no limit).
     """
     if run_fn is None:
         logger.error("❌ run_fn is required for scheduler")
@@ -289,31 +357,56 @@ def run_loop(
 
 
     # ── Late-start catch-up: run ALL missed slots immediately ──
+    # GitHub Actions routinely starts these workflows hours late (and
+    # sometimes after midnight IST), so catch-up works on real datetimes of the
+    # current *trading date*, not on 'HH:MM' string comparisons.
     if run_immediately:
         now = _now_ist()
-        now_hm = now.strftime("%H:%M")
-        
-        # Find all scheduled slots that have already passed
-        missed = [s for s in sorted(scheduled_slots) if s <= now_hm]
-        
+        tdate = _trading_date(now)
+
+        if tdate.weekday() >= 5 and not (weekend_fn and now.weekday() == 6):
+            logger.info(f"Trading date {tdate} is a weekend — nothing to do. Exiting.")
+            return
+
+        missed, stale, upcoming = compute_missed_slots(
+            scheduled_slots, now, max_age_hours=max_catchup_hours
+        )
+        logger.info(
+            f"Catch-up check @ {now.strftime('%Y-%m-%d %H:%M')} IST "
+            f"(trading date {tdate}): missed={missed} stale={stale} upcoming={upcoming}"
+        )
+
+        # Never end a late run with zero data: if every slot is stale (and none
+        # upcoming), still run the most recent one once.
+        if not missed and not upcoming and stale:
+            promoted = stale.pop()
+            logger.warning(f"   ↩ All slots stale — running latest slot {promoted} once")
+            missed.append(promoted)
+
+        # Stale slots are deliberately skipped; count them as done so the
+        # scheduler can still exit early instead of idling until the deadline.
+        for slot_time in stale:
+            logger.warning(f"   ⏭ Skipping stale slot {slot_time} "
+                           f"(older than {max_catchup_hours}h)")
+            completion_tracker['completed'] += 1
+            completion_tracker['jobs_to_track'].discard(slot_time)
+
         if missed:
             logger.info(f"🚨 Catch-up mode: {len(missed)} missed slot(s) detected")
             logger.info(f"   Missed: {', '.join(missed)}")
             logger.info(f"   Running all missed slots now...")
-            
+
             for slot_time in missed:
-                if slot_time in SLOT_CONFIG:
-                    cfg = SLOT_CONFIG[slot_time]
-                    label = cfg.get("label", slot_time) + " (catch-up)"
-                    logger.info(f"   ▶ Catching up: {label}")
-                    
-                    def on_complete():
-                        completion_tracker['completed'] += 1
-                        if slot_time in completion_tracker['jobs_to_track']:
-                            completion_tracker['jobs_to_track'].remove(slot_time)
-                    
-                    _run_job_safe(run_fn, cfg, label, on_complete=on_complete)
-            
+                cfg = SLOT_CONFIG.get(slot_time, {})
+                label = cfg.get("label", slot_time) + " (catch-up)"
+                logger.info(f"   ▶ Catching up: {label}")
+
+                def on_complete(t=slot_time):
+                    completion_tracker['completed'] += 1
+                    completion_tracker['jobs_to_track'].discard(t)
+
+                _run_job_safe(run_fn, cfg, label, on_complete=on_complete)
+
             logger.info(f"✅ Catch-up complete. Resuming normal schedule...")
         else:
             logger.info("No missed slots to catch up on.")

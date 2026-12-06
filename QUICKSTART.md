@@ -28,6 +28,11 @@ the code   →   Telegram    →   your .env   →   Test       →   with GitHu
 
 ---
 
+## Maintenance
+
+Old temp/cache files are removed automatically once a day. To preview or run it yourself:
+`python -m tracker --cleanup --dry-run` then `python -m tracker --cleanup`.
+
 ## Step 1 — Download the Code
 
 ```bash

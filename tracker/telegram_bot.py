@@ -1605,23 +1605,40 @@ class TelegramBot:
             logger.warning("Telegram credentials not set")
             print(f"\n{'='*50}\n{text}\n{'='*50}")
             return False
-        try:
-            # Split long messages
-            chunks = self._split(text)
-            for chunk in chunks:
-                resp = requests.post(
-                    f"{self.api_url}/sendMessage",
-                    json={"chat_id": self.chat_id, "text": chunk,
-                          "parse_mode": parse_mode, "disable_web_page_preview": True},
-                    timeout=15,
-                )
-                if resp.status_code != 200:
-                    logger.error(f"Telegram send failed: {resp.text}")
-                    return False
-            return True
-        except Exception as e:
-            logger.error(f"Telegram error: {e}")
-            return False
+        import re as _re
+        import time as _time
+        chunks = self._split(text)
+        for chunk in chunks:
+            if not self._post_chunk(chunk, parse_mode, _re, _time):
+                return False
+        return True
+
+    def _post_chunk(self, chunk: str, parse_mode: str, _re, _time) -> bool:
+        """POST one chunk: retry timeouts / 429 / 5xx; on HTML parse errors resend as plain text."""
+        payload = {"chat_id": self.chat_id, "text": chunk, "parse_mode": parse_mode,
+                   "disable_web_page_preview": True}
+        for attempt in range(1, 4):
+            try:
+                resp = requests.post(f"{self.api_url}/sendMessage", json=payload, timeout=20)
+                if resp.status_code == 200:
+                    return True
+                if resp.status_code == 400 and "parse entities" in resp.text and "parse_mode" in payload:
+                    payload = {k: v for k, v in payload.items() if k != "parse_mode"}
+                    payload["text"] = _re.sub(r"<[^>]+>", "", chunk)
+                    continue
+                if resp.status_code == 429 or resp.status_code >= 500:
+                    try:
+                        wait = int(resp.json().get("parameters", {}).get("retry_after", 2 * attempt))
+                    except Exception:
+                        wait = 2 * attempt
+                    _time.sleep(min(wait, 20))
+                    continue
+                logger.error(f"Telegram send failed: {resp.text}")
+                return False
+            except Exception as e:
+                logger.error(f"Telegram error (attempt {attempt}/3): {e}")
+                _time.sleep(2 * attempt)
+        return False
 
     def _split(self, text: str) -> List[str]:
         if len(text) <= MAX_MSG_LEN:
@@ -2088,9 +2105,9 @@ def format_corporate_msg(snapshot: Dict, data_dir: str = None) -> str:
     cutoff = today + timedelta(days=21)
 
     def _is_upcoming(action):
-        """Return True only if ex_date is today or within next 21 days."""
+        """True only for FUTURE events: after today (today's and past are skipped), within 21 days."""
         ex = _parse_action_date(action.get('ex_date', ''))
-        return ex is not None and today <= ex <= cutoff
+        return ex is not None and today < ex <= cutoff
 
     def _source_badge(action):
         src = action.get('source', 'NSE')
@@ -2610,7 +2627,7 @@ def format_corporate_dividends_table_msg(snapshot: Dict) -> Optional[str]:
         if "dividend" not in subject.lower():
             continue
         exd = _parse_action_date(a.get("ex_date", ""))
-        if not exd or exd < today or exd > cutoff:
+        if not exd or exd <= today or exd > cutoff:     # strictly upcoming
             continue
 
         div_parts = _extract_dividend_amounts(subject)

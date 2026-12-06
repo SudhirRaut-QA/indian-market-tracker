@@ -2,6 +2,12 @@
 
 ## 🐛 Recent Fixes & Improvements
 
+### Dec 2026 - Reliability, learning and institutions
+- **Self-learning loop (`tracker/learning.py`)**: ledger of ideas -> outcomes (WIN / LOSS / EXPIRED after 10 bars; same-day target+stop counts as loss). Per-pattern smoothed hit rate `(wins+1)/(n+2)`; patterns with >= 8 finished ideas adjust idea scores by at most +/-1 (raw score kept). Shadow runs replay ATR distances 1.0 / 1.5 / 2.0 / 3.0 on the same candles; with >= 15 cases the best average P&L distance becomes the new default.
+- **Institutions (`tracker/institutions.py`)**: FII = `InstitutionsForeign`, DII = `InstitutionsDomestic` from NSE shareholding XBRL. Unit auto-detected (fraction vs percent) from the filing total; values outside 0-100 rejected. Persistence = pooled P(next change up | last change up/down) with sign-accuracy reported. A next-quarter figure is a rough damped-slope estimate, not a forecast.
+- **Cleanup (`tracker/cleanup.py`)**: rule table with keep-days / keep-newest-N, a protected-file list, dry-run mode, once-a-day marker.
+- **Corporate actions**: BSE `DefaultData/w`; NSE board-meeting fields `bm_symbol/bm_date/bm_purpose/bm_desc/sm_name`.
+
 ### TBA Dividend Data Integrity (2026-06-30)
 
 **Issue**: The "Pass 2" backfill engine (which parses PDF attachment text from NSE API to resolve missing dividend amounts) had a severe logic flaw:

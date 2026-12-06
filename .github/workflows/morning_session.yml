@@ -17,6 +17,13 @@ on:
 permissions:
   contents: write
 
+# Morning and afternoon runs both rewrite data/excel/market_tracker.xlsx (binary,
+# unmergeable). Without this they overlap whenever GitHub starts a run late, the
+# second `git push` is rejected, and `|| true` silently threw that run's data away.
+concurrency:
+  group: tracker-data
+  cancel-in-progress: false
+
 jobs:
   morning-session:
     runs-on: ubuntu-latest
@@ -51,6 +58,7 @@ jobs:
           python -m tracker --schedule \
             --slots "09:00,09:08,09:15,09:30,11:00" \
             --catch-up \
+            --max-catchup-hours 10 \
             --run-for-minutes ${MINUTES}
 
       - name: Upload artifacts
@@ -63,11 +71,29 @@ jobs:
             data/snapshots/**/*.json
           retention-days: 7
 
+      - name: Housekeeping (delete temp / stale files)
+        if: always()
+        run: python -m tracker --cleanup || true
+
       - name: Commit data
         if: always()
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/ || true
-          git diff --staged --quiet || git commit -m "📊 Morning session $(date -u +'%Y-%m-%d')"
-          git push || true
+          if git diff --staged --quiet; then
+            echo "No data changes to commit"
+            exit 0
+          fi
+          git commit -m "📊 Morning session $(date -u +'%Y-%m-%d')"
+          # Retry the push; on rejection rebase on the remote, keeping OUR data
+          # files (this run's workbook already contains everything it read).
+          for i in 1 2 3 4 5; do
+            if git push; then exit 0; fi
+            echo "push rejected (attempt $i) - rebasing on origin/main"
+            git fetch origin main
+            git rebase -X theirs origin/main || git rebase --abort
+            sleep $((i * 5))
+          done
+          echo "::error::Could not push data after 5 attempts"
+          exit 1

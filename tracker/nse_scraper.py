@@ -39,6 +39,7 @@ except ImportError:
     HAS_CURL_CFFI = False
 
 from . import config
+from .security import SSL_VERIFY
 
 logger = logging.getLogger(__name__)
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -84,6 +85,9 @@ class NSESession:
         "sec-fetch-site": "same-origin",
     }
 
+    # Fingerprints tried in turn if NSE/Akamai starts rejecting one of them.
+    IMPERSONATE_TARGETS = ("chrome", "chrome131", "edge101", "safari17_0")
+
     # Only set User-Agent when NOT using curl_cffi (it sets its own)
     FALLBACK_UA = (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -95,20 +99,48 @@ class NSESession:
         self.session = None
         self._cookies_valid = False
         self._using_cffi = False
+        self._equity_warm = False
+        self._imp_idx = 0            # which browser fingerprint to impersonate
+        self._init_failed_at = 0.0   # time of last total session-init failure
+        self.last_error = ""      # human-readable reason of the last failed api_get
         self._create_session()
 
     def _create_session(self):
         """Create HTTP session with best available client."""
         if HAS_CURL_CFFI:
-            self.session = cffi_requests.Session(impersonate="chrome")
+            target = self.IMPERSONATE_TARGETS[self._imp_idx % len(self.IMPERSONATE_TARGETS)]
+            try:
+                self.session = cffi_requests.Session(impersonate=target)
+            except Exception as e:      # target unknown to this curl_cffi build
+                logger.warning(f"curl_cffi impersonate={target} unsupported ({e}); using 'chrome'")
+                self.session = cffi_requests.Session(impersonate="chrome")
             self._using_cffi = True
-            logger.info("NSE session: curl_cffi (Chrome TLS impersonation)")
+            logger.info(f"NSE session: curl_cffi (TLS impersonation: {target})")
         else:
             self.session = requests.Session()
             self.session.headers.update({"User-Agent": self.FALLBACK_UA})
             self._using_cffi = False
             logger.info("NSE session: plain requests (curl_cffi not available)")
         self._cookies_valid = False
+        self._equity_warm = False
+
+    def warm_equity_page(self) -> None:
+        """Best-effort: load the live-equity page once per session (browser-like
+        cookies before equity-stockIndices / quote-equity XHR calls). Never raises."""
+        if self._equity_warm or not self._ensure_session():
+            return
+        self._equity_warm = True
+        try:
+            kw = {"timeout": 20}
+            if not self._using_cffi:
+                kw["verify"] = SSL_VERIFY
+            r = self.session.get(
+                config.NSE_BASE_URL + "/market-data/live-equity-market",
+                headers={"Referer": config.NSE_BASE_URL + "/"}, **kw)
+            logger.info(f"NSE equity warm-up: HTTP {r.status_code}")
+            time.sleep(1)
+        except Exception as e:
+            logger.warning(f"NSE equity warm-up failed: {e}")
 
     def _init_cookies(self) -> bool:
         """Visit NSE homepage to get session cookies."""
@@ -122,7 +154,7 @@ class NSESession:
             
             req_kwargs = {"timeout": 20}
             if not self._using_cffi:
-                req_kwargs["verify"] = False
+                req_kwargs["verify"] = SSL_VERIFY
 
             resp = self.session.get(config.NSE_BASE_URL, **req_kwargs)
             
@@ -139,6 +171,8 @@ class NSESession:
                     f"NSE homepage returned {resp.status_code} "
                     f"(body starts: '{resp.text[:80].strip()}')"
                 )
+                if self._using_cffi:          # next attempt uses another fingerprint
+                    self._imp_idx += 1
                 return False
         except Exception as e:
             logger.error(f"Cookie init failed: {e}")
@@ -160,16 +194,30 @@ class NSESession:
         return True
 
     def api_get(self, url: str, params: dict = None) -> Optional[Any]:
-        """Make authenticated GET request to NSE API."""
-        if not self._ensure_session():
+        """Make authenticated GET request to NSE API.
+
+        On failure returns None and stores the reason in self.last_error so the
+        caller can surface it (previously failures were silent in the data).
+        """
+        self.last_error = ""
+        # After a total session-init failure (e.g. Akamai 403 on the homepage)
+        # don't repeat the 3x retry ladder for every one of the ~30 API calls
+        # in a run (that cost 12 minutes locally). Retry again after 5 minutes.
+        if self._init_failed_at and time.time() - self._init_failed_at < 300:
+            self.last_error = "session init failed (homepage not reachable)"
             return None
+        if not self._ensure_session():
+            self._init_failed_at = time.time()
+            self.last_error = "session init failed (homepage not reachable)"
+            return None
+        self._init_failed_at = 0.0
 
         for attempt in range(config.NSE_MAX_RETRIES):
             try:
                 resp = self.session.get(
                     url, params=params, timeout=20,
                     headers=self.API_HEADERS,
-                    verify=False if not self._using_cffi else True,
+                    verify=SSL_VERIFY,
                 )
                 if resp.status_code == 200:
                     body = resp.text.strip()
@@ -178,28 +226,38 @@ class NSESession:
                             return resp.json()
                         except ValueError:
                             logger.warning(f"Invalid JSON from {url}")
+                            self.last_error = "invalid JSON"
                             self._cookies_valid = False
                     else:
                         logger.warning(
                             f"Non-JSON response from {url} "
                             f"(len={len(body)}, starts='{body[:80]}')"
                         )
+                        self.last_error = f"HTTP 200 non-JSON body (len={len(body)})"
                         self._cookies_valid = False
                         self._ensure_session()
                 elif resp.status_code in (401, 403):
                     logger.warning(f"Auth error {resp.status_code} for {url} — refreshing session")
+                    self.last_error = f"HTTP {resp.status_code}"
                     self._cookies_valid = False
                     self._ensure_session()
+                elif resp.status_code == 404:
+                    # endpoint removed/renamed - retrying cannot help
+                    logger.warning(f"Status 404 for {url} (endpoint removed or renamed?)")
+                    self.last_error = "HTTP 404"
+                    return None
                 else:
                     logger.warning(f"Status {resp.status_code} for {url}")
+                    self.last_error = f"HTTP {resp.status_code}"
             except Exception as e:
                 logger.error(f"Request failed (attempt {attempt + 1}): {e}")
+                self.last_error = f"exception: {type(e).__name__}: {e}"[:200]
                 self._cookies_valid = False
 
             if attempt < config.NSE_MAX_RETRIES - 1:
                 time.sleep(config.NSE_RETRY_DELAY * (attempt + 1))
-        
-        logger.error(f"All {config.NSE_MAX_RETRIES} retries failed for {url}")
+
+        logger.error(f"All {config.NSE_MAX_RETRIES} retries failed for {url} ({self.last_error})")
         return None
 
 
@@ -489,11 +547,36 @@ class MarketScraper:
 
     # ── 2. Market Indices ────────────────────────────────────────────────────
 
+    # Yahoo symbols for the headline indices (used only when NSE is unreachable)
+    YAHOO_INDEX_FALLBACK = {
+        "NIFTY 50": "^NSEI", "NIFTY BANK": "^NSEBANK", "INDIA VIX": "^INDIAVIX",
+        "NIFTY IT": "^CNXIT", "NIFTY AUTO": "^CNXAUTO", "NIFTY PHARMA": "^CNXPHARMA",
+        "NIFTY METAL": "^CNXMETAL", "NIFTY FMCG": "^CNXFMCG", "NIFTY REALTY": "^CNXREALTY",
+        "NIFTY ENERGY": "^CNXENERGY", "NIFTY PSU BANK": "^CNXPSUBANK",
+        "NIFTY MIDCAP 50": "^NSEMDCP50",
+    }
+
+    def _indices_from_yahoo(self) -> Optional[Dict]:
+        q = self._get_yahoo_spark_quotes(list(self.YAHOO_INDEX_FALLBACK.values()))
+        out = {}
+        for name, ysym in self.YAHOO_INDEX_FALLBACK.items():
+            d = q.get(ysym)
+            if d and d.get("last"):
+                out[name] = {
+                    "last": d["last"], "change": round(d["last"] - d.get("prev", 0), 2),
+                    "pct": d["pct"], "open": 0, "high": 0, "low": 0,
+                    "prev_close": d.get("prev", 0), "advances": 0, "declines": 0,
+                    "unchanged": 0, "source": "yahoo",
+                }
+        if out:
+            logger.warning(f"Indices: NSE unavailable - Yahoo fallback supplied {len(out)} indices")
+        return out or None
+
     def get_indices(self) -> Optional[Dict]:
         raw = self.nse.api_get(self._url("/api/allIndices"))
         if not raw:
             logger.warning("Indices API returned no data (NSE may be blocking or API unavailable)")
-            return None
+            return self._indices_from_yahoo()
         try:
             result = {}
             for idx in raw.get("data", []):
@@ -539,13 +622,91 @@ class MarketScraper:
             logger.error(f"Market status error: {e}")
             return None
 
+    # ── NextApi adapters (NSE replaced the legacy /api/* equity endpoints) ──
+    # equity-stockIndices, quote-equity, option-chain-indices now return 404/403
+    # and market-data-pre-open returns an empty shell. The site itself uses
+    # /api/NextApi/apiClient/...; these helpers return LEGACY-shaped payloads so
+    # all downstream parsing stays unchanged.
+
+    _NEXT = "/api/NextApi/apiClient"
+
+    def _index_symbol_map(self) -> Dict[str, str]:
+        """display name -> API symbol (e.g. 'NIFTY INDIA DEFENCE' -> 'NIFTY IND DEFENCE').
+        NSE's getIndicesData only accepts its own short symbols."""
+        if getattr(self, "_idx_sym_map", None) is not None:
+            return self._idx_sym_map
+        mapping: Dict[str, str] = {}
+        d = self.nse.api_get(self._url(f"{self._NEXT}/marketWatchApi?functionName=getIndexList"))
+        try:
+            for group in ((d or {}).get("data") or {}).values():
+                if isinstance(group, dict):
+                    mapping.update({k: v for k, v in group.items() if isinstance(v, str)})
+        except Exception as e:
+            logger.warning(f"Index symbol map unusable: {e}")
+        if mapping:           # only cache a successful fetch
+            self._idx_sym_map = mapping
+        return mapping
+
+    def _equity_index_raw(self, index_name: str, legacy_encoded: str = "") -> Optional[Dict]:
+        """Index row + constituents as {"data": [index_row, stock...], "timestamp"}."""
+        from urllib.parse import quote
+        api_sym = self._index_symbol_map().get(index_name, index_name)
+        d = self.nse.api_get(self._url(
+            f"{self._NEXT}/marketWatchApi?functionName=getIndicesData"
+            f"&symbol={quote(api_sym, safe='')}"))
+        inner = d.get("data") if isinstance(d, dict) else None
+        rows = inner.get("data") if isinstance(inner, dict) else None
+        if rows:
+            idx = [r for r in rows if r.get("priority") == 1 or not r.get("series")][:1]
+            stocks = [r for r in rows if r.get("priority") != 1 and r.get("series")]
+            if idx and stocks:
+                return {"data": idx + stocks, "timestamp": inner.get("timestamp", "")}
+        if d is None:        # request itself failed (already retried) - don't double the delay
+            return None
+        # legacy endpoint as a fallback (works if NSE restores it)
+        enc = legacy_encoded or quote(index_name, safe="")
+        return self.nse.api_get(self._url(f"/api/equity-stockIndices?index={enc}"))
+
+    def _quote_raw(self, symbol: str) -> Optional[Dict]:
+        """Equity quote in legacy quote-equity shape (priceInfo/metadata/...)."""
+        d = self.nse.api_get(self._url(
+            f"{self._NEXT}/GetQuoteApi?functionName=getSymbolData"
+            f"&marketType=N&series=EQ&symbol={symbol}"))
+        try:
+            e = (d or {}).get("equityResponse", [None])[0]
+            if e:
+                m, pi, ob = e.get("metaData", {}), e.get("priceInfo", {}), e.get("orderBook", {})
+                ti, si = e.get("tradeInfo", {}), e.get("secInfo", {})
+                last = ob.get("lastPrice") or m.get("closePrice") or 0
+                return {
+                    "priceInfo": {
+                        "lastPrice": last, "change": m.get("change", 0),
+                        "pChange": m.get("pChange", 0), "open": m.get("open", 0),
+                        "previousClose": m.get("previousClose", 0),
+                        "intraDayHighLow": {"max": m.get("dayHigh", 0), "min": m.get("dayLow", 0)},
+                        "weekHighLow": {"max": pi.get("yearHigh", 0), "min": pi.get("yearLow", 0)},
+                    },
+                    "metadata": {"pdSymbolPe": si.get("pdSymbolPe"),
+                                 "industry": si.get("basicIndustry", ""),
+                                 "symbol": m.get("symbol", symbol)},
+                    "securityInfo": {"pe": si.get("pdSymbolPe", 0), "faceValue": ti.get("faceValue", 0)},
+                    "securityWiseDP": {"deliveryToTradedQuantity": ti.get("deliveryToTradedQuantity")},
+                    "industryInfo": {"industry": si.get("basicIndustry", "")},
+                }
+        except Exception as ex:
+            logger.warning(f"quote {symbol}: unexpected NextApi payload: {ex}")
+        if d is None:
+            return None
+        # legacy fallback
+        return self.nse.api_get(self._url(f"/api/quote-equity?symbol={symbol}"))
+
     # ── 4. Sector Stocks ─────────────────────────────────────────────────────
 
     def get_sector_stocks(self, sector_name: str) -> Optional[Dict]:
         encoded = config.SECTORS.get(sector_name)
         if not encoded:
             return None
-        raw = self.nse.api_get(self._url(f"/api/equity-stockIndices?index={encoded}"))
+        raw = self._equity_index_raw(sector_name, encoded)
         if not raw:
             return None
         try:
@@ -631,22 +792,29 @@ class MarketScraper:
     # ── 5. Pre-Open ──────────────────────────────────────────────────────────
 
     def get_preopen(self, key: str = "NIFTY") -> Optional[Dict]:
-        raw = self.nse.api_get(self._url(f"/api/market-data-pre-open?key={key}"))
-        if not raw:
+        raw = self.nse.api_get(self._url(
+            f"{self._NEXT}/cmPreOpenApi?functionName=getPreOpenData&category={key}&symbol="))
+        if raw is None:      # legacy endpoint only now returns an empty shell
             return None
         try:
             stocks = []
-            for item in raw.get("data", []):
-                m = item.get("metadata", {})
+            for item in raw.get("data", []) or []:
+                m = item.get("metadata") if isinstance(item.get("metadata"), dict) else item
                 stocks.append({
                     "symbol": m.get("symbol", ""),
                     "iep": m.get("iep", 0),
                     "change": m.get("change", 0),
-                    "pct": m.get("pChange", 0),
+                    "pct": m.get("pChange", m.get("perChange", 0)),
                     "prev_close": m.get("previousClose", 0),
-                    "final_qty": m.get("finalQuantity", 0),
+                    "final_qty": m.get("finalQuantity", m.get("totalTurnover", 0)),
                 })
             by_chg = sorted(stocks, key=lambda x: x["pct"], reverse=True)
+            # Outside the 09:00-09:15 IST window NSE returns an empty shell
+            # (no stocks, advances=declines=0).  Treat that as "no data" so it
+            # is never logged to Excel / sent to Telegram as a real pre-open.
+            if not stocks and not self._num(raw.get("advances")) and not self._num(raw.get("declines")):
+                logger.warning("Pre-open API returned an empty payload (outside pre-open window?)")
+                return None
             return {
                 "key": key, "timestamp": raw.get("timestamp", ""),
                 "advances": raw.get("advances", 0),
@@ -662,12 +830,18 @@ class MarketScraper:
     # ── 6. Option Chain PCR ──────────────────────────────────────────────────
 
     def get_option_pcr(self, symbol: str = "NIFTY") -> Optional[Dict]:
-        raw = self.nse.api_get(self._url(f"/api/option-chain-indices?symbol={symbol}"))
+        base = f"{self._NEXT}/GetQuoteApi?functionName="
+        dd = self.nse.api_get(self._url(f"{base}getOptionChainDropdown&symbol={symbol}"))
+        expiries = (dd or {}).get("expiryDates") or []
+        if not expiries:
+            return None
+        # nearest expiry (the chain the old all-expiry feed was dominated by)
+        raw = self.nse.api_get(self._url(
+            f"{base}getOptionChainData&symbol={symbol}&params=expiryDate={expiries[0]}"))
         if not raw:
             return None
         try:
-            records = raw.get("records", {})
-            data = records.get("data", [])
+            data = raw.get("data", [])
             if not data:
                 return None
             ce_oi = pe_oi = ce_vol = pe_vol = 0
@@ -965,37 +1139,52 @@ class MarketScraper:
             logger.error(f"Corp actions error: {e}")
             return None
 
-    def get_nse_board_meetings(self, days_ahead: int = 21) -> Optional[List[Dict]]:
-        """Fetch NSE board meetings/events and map to corporate-action-like rows."""
+    _BM_ACTION_WORDS = ("dividend", "bonus", "split", "sub-division", "buyback", "buy back", "buy-back",
+                        "rights", "amalgamation", "merger", "demerger", "fund raising", "fund-raising")
+
+    def _board_meetings_raw(self, days_ahead: int = 21) -> List[Dict]:
+        """Normalised NSE board-meeting rows (handles old + new NSE field names)."""
         today = datetime.now()
         from_dt = today.strftime("%d-%m-%Y")
         to_dt = (today + timedelta(days=days_ahead)).strftime("%d-%m-%Y")
-        url = self._url(
-            f"/api/corporate-board-meetings?index=equities&from_date={from_dt}&to_date={to_dt}"
-        )
-        raw = self.nse.api_get(url)
+        raw = self.nse.api_get(self._url(
+            f"/api/corporate-board-meetings?index=equities&from_date={from_dt}&to_date={to_dt}"))
         if not raw or not isinstance(raw, list):
             return []
+        rows = []
+        for item in raw:
+            symbol = str(item.get("bm_symbol") or item.get("symbol") or "").strip().upper()
+            company = str(item.get("sm_name") or item.get("company") or item.get("comp") or "").strip()
+            desc = str(item.get("bm_desc") or "").strip()
+            purpose = str(item.get("bm_purpose") or item.get("bmPurpose") or item.get("purpose") or "").strip()
+            date = str(item.get("bm_date") or item.get("bmDate") or item.get("date") or "").strip()
+            if not (symbol and date):
+                continue
+            # agenda is the useful part: "...to be held on X to consider <agenda>"
+            m = re.search(r"\bto (?:consider|approve|discuss)\b(.*)$", desc, re.I)
+            agenda = (m.group(0) if m else desc or purpose).strip()
+            rows.append({"symbol": symbol, "company": company, "date": date,
+                         "purpose": purpose, "agenda": agenda[:160]})
+        return rows
+
+    def get_nse_board_meetings(self, days_ahead: int = 21) -> Optional[List[Dict]]:
+        """Upcoming board meetings whose agenda is corporate-action related."""
         try:
             actions = []
-            for item in raw:
-                symbol = str(item.get("symbol", "") or "").strip().upper()
-                company = str(item.get("company", "") or item.get("comp", "")).strip()
-                purpose = str(item.get("bmPurpose", "") or item.get("purpose", "")).strip()
-                meeting_date = str(item.get("bmDate", "") or item.get("date", "")).strip()
-                if not symbol or not purpose or not meeting_date:
+            for r in self._board_meetings_raw(days_ahead):
+                text = f"{r['agenda']} {r['purpose']}".lower()
+                if not any(w in text for w in self._BM_ACTION_WORDS):
+                    continue
+                dt = self._parse_action_date(r["date"])
+                if not dt:
                     continue
                 actions.append({
-                    "symbol": symbol,
-                    "company": company,
-                    "subject": f"Board Meeting - {purpose}",
-                    "ex_date": meeting_date,
-                    "record_date": "",
-                    "bc_start": "",
-                    "bc_end": "",
-                    "source": "NSE-BM",
+                    "symbol": r["symbol"], "company": r["company"],
+                    "subject": f"Board Meeting - {r['agenda']}",
+                    "ex_date": dt.strftime("%d-%b-%Y"), "record_date": "",
+                    "bc_start": "", "bc_end": "", "source": "NSE-BM",
                 })
-            logger.info(f"NSE board meetings: {len(actions)}")
+            logger.info(f"NSE board meetings (action-related): {len(actions)}")
             return actions
         except Exception as e:
             logger.warning(f"NSE board meetings error: {e}")
@@ -1155,9 +1344,81 @@ class MarketScraper:
                     "date": dt.strftime("%d-%b-%Y"),
                     "source": "NSE-ER",
                 }
+        if not out:
+            # NSE removed the financial-results endpoints (404). Board-meeting
+            # notices that mention "results" give the same information.
+            try:
+                for r in self._board_meetings_raw(days_ahead):
+                    if "result" not in f"{r['agenda']} {r['purpose']}".lower():
+                        continue
+                    dt = _parse_dt(r["date"])
+                    if not dt or dt.date() < today.date() or dt.date() > cutoff.date():
+                        continue
+                    key = (r["symbol"], dt.strftime("%d-%b-%Y"), "results")
+                    out[key] = {"symbol": r["symbol"], "company": r["company"],
+                                "purpose": "Financial Results (board meeting)",
+                                "date": dt.strftime("%d-%b-%Y"), "source": "NSE-ER"}
+            except Exception as e:
+                logger.warning(f"Earnings via board meetings failed: {e}")
         events = list(out.values())
         logger.info(f"NSE earnings calendar: {len(events)}")
         return events
+
+    @staticmethod
+    def _normalise_bse_subject(purpose: str) -> str:
+        """'Interim Dividend - Rs. - 1.2500' -> 'Interim Dividend - Rs 1.25 Per Share' (NSE style)."""
+        p = re.sub(r"\s+", " ", str(purpose or "")).strip()
+        m = re.search(r"Rs\.?\s*-?\s*([\d.]+)", p, re.I)
+        if m and "dividend" in p.lower():
+            try:
+                return f"{p[:m.start()].rstrip(' -')} - Rs {float(m.group(1)):g} Per Share"
+            except ValueError:
+                pass
+        return p
+
+    def _bse_default_data(self, start: datetime, end: datetime) -> List[Dict]:
+        """BSE 'forthcoming corporate actions' feed (DefaultData/w)."""
+        if not HAS_CURL_CFFI:
+            return []
+        hdr = {"Accept": "application/json, text/plain, */*",
+               "Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com"}
+        sess = cffi_requests.Session(impersonate="chrome")
+        try:
+            sess.get("https://www.bseindia.com/corporates/corporate_act.html",
+                     headers=hdr, timeout=15, verify=SSL_VERIFY)
+        except Exception:
+            pass
+        url = ("https://api.bseindia.com/BseIndiaAPI/api/DefaultData/w"
+               f"?Fdate={start.strftime('%Y%m%d')}&Purposecode=&TDate={end.strftime('%Y%m%d')}"
+               "&ddlcategorys=E&ddlindustrys=&scripcode=&segment=0&strSearch=S")
+        resp = sess.get(url, headers=hdr, timeout=25, verify=SSL_VERIFY)
+        if resp.status_code != 200:
+            logger.warning(f"BSE DefaultData HTTP {resp.status_code}")
+            return []
+        data = resp.json()
+        if isinstance(data, dict):
+            data = data.get("Table") or []
+        out = []
+        for it in data if isinstance(data, list) else []:
+            sym = str(it.get("short_name") or "").strip().upper()
+            subject = self._normalise_bse_subject(it.get("Purpose"))
+            ex = self._parse_action_date(str(it.get("Ex_date") or "").strip())
+            rec = self._parse_action_date(str(it.get("RD_Date") or "").strip())
+            if not (sym and subject and ex):
+                continue
+            if ex.date() < start.date() or ex.date() > end.date():
+                continue
+            out.append({
+                "symbol": sym,
+                "company": str(it.get("long_name") or "").strip().rstrip("-$ ").strip(),
+                "subject": subject,
+                "ex_date": ex.strftime("%d-%b-%Y"),
+                "record_date": rec.strftime("%d-%b-%Y") if rec else "",
+                "bc_start": str(it.get("BCRD_FROM") or ""), "bc_end": str(it.get("BCRD_TO") or ""),
+                "source": "BSE",
+                "offer_price": self._extract_buyback_offer_from_text(subject),
+            })
+        return out
 
     def get_bse_corporate_actions(self, days_ahead: int = 21) -> Optional[List[Dict]]:
         """Fetch BSE corporate actions for upcoming window with live fallback windows.
@@ -1199,7 +1460,7 @@ class MarketScraper:
                         if sess is None:
                             return cffi_requests.get(
                                 target_url, headers=headers, timeout=15,
-                                impersonate="chrome131", verify=False,
+                                impersonate="chrome131", verify=SSL_VERIFY,
                             )
                         return sess.get(
                             target_url, headers=headers, timeout=15,
@@ -1209,7 +1470,7 @@ class MarketScraper:
                         logger.warning(f"curl_cffi BSE get failed: {ce}")
                 # plain requests fallback
                 try:
-                    return requests.get(target_url, headers=headers, timeout=12, verify=False)
+                    return requests.get(target_url, headers=headers, timeout=12, verify=SSL_VERIFY)
                 except Exception:
                     return None
 
@@ -1231,7 +1492,7 @@ class MarketScraper:
                 for warm in ("https://www.bseindia.com/", "https://www.bseindia.com/corporates/"):
                     try:
                         cffi_sess.get(warm, headers=headers, timeout=10,
-                                      impersonate="chrome131", verify=False)
+                                      impersonate="chrome131", verify=SSL_VERIFY)
                     except Exception:
                         pass
                 resp = _bse_get(url, sess=cffi_sess)
@@ -1239,7 +1500,7 @@ class MarketScraper:
                 sess = requests.Session()
                 for warm in ("https://www.bseindia.com/", "https://www.bseindia.com/corporates/"):
                     try:
-                        sess.get(warm, headers=headers, timeout=10, verify=False)
+                        sess.get(warm, headers=headers, timeout=10, verify=SSL_VERIFY)
                     except Exception:
                         pass
                 resp = _bse_get(url, sess=sess)
@@ -1253,6 +1514,17 @@ class MarketScraper:
 
         today = datetime.now()
         cutoff = today + timedelta(days=days_ahead)
+
+        # ── Current BSE endpoint (the old CorporateAction/w now returns "{}") ──
+        try:
+            live = self._bse_default_data(today, cutoff)
+        except Exception as e:
+            logger.warning(f"BSE DefaultData error: {e}")
+            live = []
+        if live:
+            logger.info(f"BSE corporate actions: {len(live)} (DefaultData)")
+            return live
+
         headers = {
             "Accept": "application/json, text/plain, */*",
             "Accept-Language": "en-US,en;q=0.9",
@@ -1455,7 +1727,7 @@ class MarketScraper:
 
     def get_stock_quote(self, symbol: str) -> Optional[Dict]:
         """Fetch a single stock's quote (LTP, PE, 52W, volume, etc.)."""
-        raw = self.nse.api_get(self._url(f"/api/quote-equity?symbol={symbol}"))
+        raw = self._quote_raw(symbol)
         if not raw:
             return None
         try:
@@ -1517,18 +1789,9 @@ class MarketScraper:
         if not self.nse._cookies_valid:
             return None
         try:
-            url = self._url(f"/api/quote-equity?symbol={symbol}")
-            resp = self.nse.session.get(
-                url, timeout=8,
-                headers=self.nse.API_HEADERS,
-                verify=False if not self.nse._using_cffi else True,
-            )
-            if resp.status_code != 200:
-                return None   # skip silently — do NOT re-auth
-            body = resp.text.strip()
-            if not body.startswith(("{", "[")):
+            raw = self._quote_raw(symbol)
+            if not raw:
                 return None
-            raw = resp.json()
             pi   = raw.get("priceInfo", {})
             wk   = pi.get("weekHighLow", {})
             meta = raw.get("metadata", {})
@@ -1709,9 +1972,12 @@ class MarketScraper:
 
     def get_commodity_etfs(self) -> Dict:
         results = {}
+        self.nse.warm_equity_page()
+        consecutive_fail = 0
         for symbol in config.COMMODITY_ETFS:
-            raw = self.nse.api_get(self._url(f"/api/quote-equity?symbol={symbol}"))
+            raw = self._quote_raw(symbol)
             if raw:
+                consecutive_fail = 0
                 try:
                     pi = raw.get("priceInfo", {})
                     wk = pi.get("weekHighLow", {})
@@ -1728,7 +1994,36 @@ class MarketScraper:
                     }
                 except Exception as e:
                     logger.error(f"ETF {symbol} error: {e}")
+            else:
+                consecutive_fail += 1
+                # Circuit breaker: when NSE blocks the equity endpoints every
+                # call burns ~1 min of retries; don't hammer the remaining ETFs.
+                if consecutive_fail >= 2 and not results:
+                    logger.error(f"Commodity ETFs: NSE quote API unavailable "
+                                 f"({self.nse.last_error}) — switching to Yahoo fallback")
+                    break
             time.sleep(1)
+
+        missing = [s for s in config.COMMODITY_ETFS if s not in results]
+        if missing:
+            try:
+                yq = self._get_yahoo_quotes_batch(missing)
+                for sym, q in yq.items():
+                    last, pct = q.get("last", 0), q.get("pct", 0)
+                    prev = last / (1 + pct / 100) if pct > -100 else 0
+                    results[sym] = {
+                        "last": last,
+                        "change": round(last - prev, 4),
+                        "pct": pct,
+                        "open": 0, "high": 0, "low": 0,
+                        "prev_close": round(prev, 4),
+                        "week52_high": 0, "week52_low": 0,
+                        "source": "yahoo",
+                    }
+                if yq:
+                    logger.warning(f"Commodity ETFs via Yahoo fallback: {sorted(yq)}")
+            except Exception as e:
+                logger.error(f"Commodity ETF Yahoo fallback failed: {e}")
         logger.info(f"Commodity ETFs: {len(results)}")
         return results
 
@@ -1794,7 +2089,7 @@ class MarketScraper:
             )
             try:
                 resp = requests.get(
-                    url, timeout=15, verify=False,
+                    url, timeout=15, verify=SSL_VERIFY,
                     headers={"User-Agent": ua, "Accept": "application/json"},
                 )
                 if resp.status_code == 400:
@@ -1807,7 +2102,7 @@ class MarketScraper:
                             "&range=1d&interval=1d&includePrePost=false"
                         )
                         try:
-                            r2 = requests.get(sub_url, timeout=10, verify=False,
+                            r2 = requests.get(sub_url, timeout=10, verify=SSL_VERIFY,
                                               headers={"User-Agent": ua})
                             if r2.status_code == 200:
                                 for yf_sym, item in r2.json().items():
@@ -1869,7 +2164,7 @@ class MarketScraper:
                 "https://query1.finance.yahoo.com/v8/finance/spark"
                 f"?symbols={syms}&range=5d&interval=1d&includePrePost=false"
             )
-            resp = requests.get(url, timeout=12, verify=False, headers=hdr)
+            resp = requests.get(url, timeout=12, verify=SSL_VERIFY, headers=hdr)
             if resp.status_code == 200:
                 raw = resp.json()
                 for sym, item in raw.items():
@@ -1901,7 +2196,7 @@ class MarketScraper:
                 try:
                     r = requests.get(
                         f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d",
-                        headers=hdr, timeout=10, verify=False,
+                        headers=hdr, timeout=10, verify=SSL_VERIFY,
                     )
                     if r.status_code == 200:
                         meta = r.json().get("chart", {}).get("result", [{}])[0].get("meta", {})
@@ -1931,7 +2226,7 @@ class MarketScraper:
             stooq_resp = requests.get(
                 stooq_url,
                 timeout=12,
-                verify=False,
+                verify=SSL_VERIFY,
                 headers={"User-Agent": "Mozilla/5.0", "Accept": "text/csv"},
             )
             if stooq_resp.status_code == 200 and stooq_resp.text.strip():
@@ -1987,7 +2282,7 @@ class MarketScraper:
                 },
                 headers=headers,
                 timeout=12,
-                verify=False,
+                verify=SSL_VERIFY,
             )
             if resp.status_code != 200:
                 logger.warning(f"Yahoo spark quote fetch returned {resp.status_code}")
@@ -2055,7 +2350,7 @@ class MarketScraper:
                 config.CNN_FEAR_GREED_URL,
                 headers=fg_headers,
                 timeout=10,
-                verify=False,
+                verify=SSL_VERIFY,
             )
             if fg_resp.status_code == 200:
                 fg = fg_resp.json() if isinstance(fg_resp.json(), dict) else {}
@@ -2092,28 +2387,45 @@ class MarketScraper:
     # ── 10. USD/INR Forex ────────────────────────────────────────────────────
 
     def get_usdinr(self) -> Optional[Dict]:
+        """USD/INR + majors. Primary: fawazahmed0 currency CDN; fallback: open.er-api.com."""
         try:
-            resp = requests.get(config.FOREX_API_URL, timeout=10)
+            resp = requests.get(config.FOREX_API_URL, timeout=10, verify=SSL_VERIFY)
             if resp.status_code == 200:
                 d = resp.json()
                 rates = d.get("usd", {})
-                return {
-                    "usdinr": round(rates.get("inr", 0), 4),
-                    "usdeur": round(rates.get("eur", 0), 4),
-                    "usdgbp": round(rates.get("gbp", 0), 4),
-                    "usdjpy": round(rates.get("jpy", 0), 4),
-                    "date": d.get("date", ""),
-                }
+                if rates.get("inr"):
+                    return {
+                        "usdinr": round(rates.get("inr", 0), 4),
+                        "usdeur": round(rates.get("eur", 0), 4),
+                        "usdgbp": round(rates.get("gbp", 0), 4),
+                        "usdjpy": round(rates.get("jpy", 0), 4),
+                        "date": d.get("date", ""),
+                    }
         except Exception as e:
             logger.error(f"Forex API error: {e}")
+        try:
+            resp = requests.get("https://open.er-api.com/v6/latest/USD", timeout=10, verify=SSL_VERIFY)
+            if resp.status_code == 200:
+                d = resp.json()
+                rates = d.get("rates", {})
+                if rates.get("INR"):
+                    logger.warning("Forex: primary API failed - using open.er-api.com fallback")
+                    return {
+                        "usdinr": round(rates.get("INR", 0), 4),
+                        "usdeur": round(rates.get("EUR", 0), 4),
+                        "usdgbp": round(rates.get("GBP", 0), 4),
+                        "usdjpy": round(rates.get("JPY", 0), 4),
+                        "date": (d.get("time_last_update_utc", "") or "")[:16],
+                    }
+        except Exception as e:
+            logger.error(f"Forex fallback error: {e}")
         return None
 
     def _get_nifty500_lookup(self) -> Dict[str, Dict]:
         """Fetch NIFTY 500 stocks in a single API call — used as enrichment fallback.
         Returns symbol→{last, pct, week52_high, week52_low} dict.
         """
-        url = self._url("/api/equity-stockIndices?index=NIFTY%20500")
-        raw = self.nse.api_get(url)
+        raw = self._equity_index_raw("NIFTY 500", "NIFTY%20500")
         if not raw or not isinstance(raw, dict):
             logger.warning("NIFTY 500 enrichment lookup failed")
             return {}
@@ -2209,6 +2521,11 @@ class MarketScraper:
             # Commodity ETFs
             try:
                 snapshot["commodities"] = self.get_commodity_etfs()
+                if snapshot["commodities"]:
+                    self._mark_feed_health(feed_health, "NSE_ETF", "ok", len(snapshot["commodities"]))
+                else:
+                    snapshot["errors"].append(f"Commodities: no data ({self.nse.last_error})")
+                    self._mark_feed_health(feed_health, "NSE_ETF", "error", 0, self.nse.last_error)
             except Exception as e:
                 snapshot["errors"].append(f"Commodities: {e}")
             try:
@@ -2238,14 +2555,36 @@ class MarketScraper:
         # Sectors
         if include_sectors:
             priority = sector_list or list(config.SECTORS.keys())
+            self.nse.warm_equity_page()
+            consecutive_fail = 0
             for name in priority:
                 try:
                     d = self.get_sector_stocks(name)
                     if d:
                         snapshot["sectors"][name] = d
+                        consecutive_fail = 0
+                    else:
+                        consecutive_fail += 1
+                        snapshot["errors"].append(
+                            f"Sector {name}: no data ({self.nse.last_error or 'empty response'})")
+                        # Circuit breaker: if nothing has worked after 3 tries,
+                        # NSE is blocking this endpoint — stop wasting ~1 min
+                        # of retries per remaining sector.
+                        if consecutive_fail >= 3 and not snapshot["sectors"]:
+                            snapshot["errors"].append(
+                                "Sectors aborted: NSE equity-stockIndices unreachable "
+                                f"({self.nse.last_error})")
+                            logger.error("Sectors aborted — NSE equity-stockIndices unreachable "
+                                         f"({self.nse.last_error})")
+                            break
                 except Exception as e:
                     snapshot["errors"].append(f"Sector {name}: {e}")
                 time.sleep(1.5)
+            if snapshot["sectors"]:
+                self._mark_feed_health(feed_health, "NSE_SECT", "ok", len(snapshot["sectors"]))
+            else:
+                self._mark_feed_health(feed_health, "NSE_SECT", "error", 0,
+                                       self.nse.last_error or "no data")
 
             # Enrich PE/Delivery% for top liquid symbols (bounded API calls)
             try:

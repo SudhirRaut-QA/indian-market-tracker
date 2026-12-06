@@ -35,3 +35,8 @@ probe_*.py
 create_mock_*.py
 show_ann_*.py
 phase_plan_extract.txt
+
+# Cached daily candles (re-downloaded each run; no need to commit)
+data/history/
+
+data/.last_cleanup

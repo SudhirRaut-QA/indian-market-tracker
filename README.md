@@ -180,6 +180,7 @@ python -m tracker --now --corporate --full         Corporate + full market data
 python -m tracker --now --no-telegram --no-excel   Data only (JSON snapshot)
 python -m tracker --schedule                       8-slot daily scheduler
 python -m tracker --setup                          Verify configuration
+python -m tracker --cleanup [--dry-run]            Delete temp/stale files (preview with --dry-run)
 ```
 
 ---
@@ -250,7 +251,15 @@ indian-market-tracker/
 │   ├── scheduler.py               Runs the 8-slot daily schedule
 │   ├── signal_detector.py         52-week levels, delivery, volume signals
 │   ├── trade_tracker.py           Logs recommendations, EOD review, auto-tunes
-│   └── interactive_bot.py        Telegram command handler (/watchlist, /help)
+│   ├── interactive_bot.py        Telegram command handler (/watchlist, /help)
+│   ├── analytics.py               1-year history patterns, ATR targets, back-tests
+│   ├── learning.py                Self-learning ledger: scores which logic hits target first
+│   ├── institutions.py            FII/DII quarterly holdings of the Nifty 50 + trend analysis
+│   ├── dashboard.py               Graphical Dashboard sheet (dynamic charts)
+│   ├── visuals.py                 Text-mode charts for Telegram
+│   ├── resilience.py              Fallbacks, stale carry-forward, run info
+│   ├── security.py                Log redaction, TLS settings, Excel formula-injection guard
+│   └── cleanup.py                 Housekeeping of temp / stale files
 │
 ├── 📂 .github/workflows/          Automation
 │   ├── morning_session.yml        Runs 09:00–11:00 IST slots
@@ -265,6 +274,8 @@ indian-market-tracker/
 │   ├── excel/rebuild_upcoming_dividends.py   Rebuild dividend Excel from NSE
 │   ├── excel/DIVIDEND_WORKFLOW.md            One-click dividend workflow docs
 │   ├── feed_health.json           Per-source feed status (updated every run)
+│   ├── learning/ledger.json       Every idea + outcome (self-learning memory)
+│   ├── shareholding/holdings.json FII/DII % per quarter (tiny, committed)
 │   └── snapshots/                 JSON snapshots for delta comparison
 │
 ├── .env                           🔒 GITIGNORED — your secrets go here
@@ -314,7 +325,20 @@ This project is **public on GitHub** — here is exactly what is and isn't safe:
 
 ---
 
-## 🆕 Recent Enhancements (Jun 2026)
+## 🆕 Recent Enhancements (Dec 2026)
+
+- **Reliability:** scheduler fixed for late GitHub cron starts (IST trading date, catch-up with max age, weekend/midnight handling); workflows use a `tracker-data` concurrency group and a push-retry loop.
+- **NSE endpoint migration:** quotes, indices, sectors, ETFs, pre-open and option chain use NSE's `NextApi` endpoints through `curl_cffi` browser impersonation, with Yahoo Finance fallbacks (data-quality notes are sent to Telegram when a fallback is used).
+- **Corporate actions:** BSE `DefaultData` feed, new NSE board-meeting parser (earnings dates derived from board meetings), strictly-upcoming filter on Telegram (today's and older ex-dates are hidden).
+- **Dashboard:** layman-friendly charts that read from the `ChartData` sheet (dynamic) with geometry computed so charts never overlap.
+- **Targets:** ATR-based target/stop ideas with 1-year back-tested hit rates (`Targets` sheet, "🎯 Targets" Telegram message).
+- **Self-learning:** each idea is logged in `data/learning/ledger.json` and judged later (target first = win, stop first = loss). The `Learning` sheet ranks every pattern; trusted patterns (8+ finished ideas) nudge future scores by up to ±1, and four ATR target distances are replayed in parallel so the best one (15+ cases) is adopted automatically.
+- **Institutions:** `Institutions` sheet + "🏛 Institutions" message (Mondays or when new filings appear): FII/DII holding of the Nifty 50 for 6 quarters, streaks, next-quarter estimate and pooled persistence/accuracy stats. Data comes from NSE shareholding XBRL filings and is fetched incrementally.
+- **Audit:** `RunLog` sheet records every run (duration, status, per-feed counts, errors, stale data notes).
+- **Housekeeping:** `tracker/cleanup.py` runs daily at the end of a run and before each workflow commit (old snapshots, caches, backups, temp files; protected files are never removed).
+- **Telegram:** retries on timeouts/429/5xx, plain-text fallback if HTML parsing fails, and a "📊 Pictures" message with text charts.
+
+## 🆕 Earlier Enhancements (Jun 2026)
 
 ### Phase 1–4 Signal Intelligence
 
