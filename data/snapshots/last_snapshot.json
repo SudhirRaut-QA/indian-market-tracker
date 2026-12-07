@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-07 21:00:20 IST",
+  "timestamp": "2026-12-08 04:52:41 IST",
   "fii_dii": {
-    "timestamp": "2026-12-07T21:00:23.268694",
+    "timestamp": "2026-12-08T04:52:45.037207",
     "date": "07-Dec-2026",
     "fii": {
       "buy": 12305.21,
@@ -31,8 +31,8 @@
       "unchanged": "0"
     },
     "NIFTY NEXT 50": {
-      "last": 73716.5,
-      "change": 282.9,
+      "last": 73719.55,
+      "change": 285.95,
       "pct": 0.39,
       "open": 73520.55,
       "high": 73716.5,
@@ -79,9 +79,9 @@
       "unchanged": "1"
     },
     "INDIA VIX": {
-      "last": 14.96,
-      "change": -0.1,
-      "pct": -0.66,
+      "last": 14.97,
+      "change": -0.09,
+      "pct": -0.63,
       "open": 15.06,
       "high": 15.72,
       "low": 14,
@@ -115,8 +115,8 @@
       "unchanged": "1"
     },
     "NIFTY FMCG": {
-      "last": 49622.25,
-      "change": 412.15,
+      "last": 49623.45,
+      "change": 413.35,
       "pct": 0.84,
       "open": 49269.6,
       "high": 49622.25,
@@ -289,7 +289,7 @@
       "pct": ""
     },
     "Commodity": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "07-Dec-2026",
       "index": "",
       "last": "",
@@ -322,11 +322,11 @@
     }
   },
   "forex": {
-    "usdinr": 93.1584,
+    "usdinr": 92.8729,
     "usdeur": 0.9233,
-    "usdgbp": 0.7696,
-    "usdjpy": 160.695,
-    "date": "2026-12-06"
+    "usdgbp": 0.7695,
+    "usdjpy": 160.6915,
+    "date": "2026-12-07"
   },
   "commodities": {
     "TATAGOLD": {
@@ -377,40 +377,40 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3796.8,
-      "pct": 3.19
+      "last": 3817.4,
+      "pct": 3.75
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.516,
-      "pct": -1.01
+      "last": 3.501,
+      "pct": -1.44
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 45.26,
-      "pct": 2.31
+      "last": 45.705,
+      "pct": 3.32
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 82.81,
-      "pct": -4.81
+      "last": 81.25,
+      "pct": -6.6
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7246.35,
-      "pct": -1.34
+      "last": 7222.54,
+      "pct": -1.66
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 23906.973,
-      "pct": -2.34
+      "last": 23826.035,
+      "pct": -2.67
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 50654.93,
-      "pct": -0.33
+      "last": 50420.61,
+      "pct": -0.79
     },
     "NIKKEI": {
       "symbol": "^N225",
@@ -419,32 +419,32 @@
     },
     "HANG SENG": {
       "symbol": "^HSI",
-      "last": 22351.86,
-      "pct": -2.4
+      "last": 22272.52,
+      "pct": -2.75
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 11006.32,
-      "pct": 2.91
+      "last": 10976.93,
+      "pct": 2.63
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 33.86,
+      "score": 31.97,
       "rating": "fear",
       "previous_close": 39.8285714285714,
-      "timestamp": "2026-12-07T15:29:21+00:00"
+      "timestamp": "2026-12-07T23:06:39+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 104.697,
-        "pct": -0.14
+        "last": 104.675,
+        "pct": -0.16
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 91.56,
-        "pct": -3.95
+        "last": 89.53,
+        "pct": -6.08
       }
     }
   },
@@ -570,8 +570,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -590,8 +590,8 @@
           "year_low": 980.4,
           "near_52h": 41.42,
           "near_52l": 24.63,
-          "chg_30d": 3.43,
-          "chg_365d": -24.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -610,8 +610,8 @@
           "year_low": 1976.8,
           "near_52h": 25.72,
           "near_52l": 34.79,
-          "chg_30d": 6.65,
-          "chg_365d": -17.71,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -630,8 +630,8 @@
           "year_low": 669.2,
           "near_52h": 16.0,
           "near_52l": 29.86,
-          "chg_30d": 10.24,
-          "chg_365d": -13.39,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -650,8 +650,8 @@
           "year_low": 1187.6,
           "near_52h": 1.99,
           "near_52l": 39.12,
-          "chg_30d": 5.16,
-          "chg_365d": 18.65,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -670,8 +670,8 @@
           "year_low": 652.05,
           "near_52h": 0.1,
           "near_52l": 47.7,
-          "chg_30d": 5.19,
-          "chg_365d": 22.62,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -690,8 +690,8 @@
           "year_low": 1030,
           "near_52h": 17.73,
           "near_52l": 46.8,
-          "chg_30d": 5,
-          "chg_365d": -10.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -710,8 +710,8 @@
           "year_low": 2377.4,
           "near_52h": 9.02,
           "near_52l": 71.57,
-          "chg_30d": 7.34,
-          "chg_365d": 44.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -730,8 +730,8 @@
           "year_low": 933.9,
           "near_52h": 9.28,
           "near_52l": 20.98,
-          "chg_30d": 10.93,
-          "chg_365d": 16.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -750,8 +750,8 @@
           "year_low": 1726.3,
           "near_52h": 5.74,
           "near_52l": 19.04,
-          "chg_30d": -2.48,
-          "chg_365d": -2.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -770,8 +770,8 @@
           "year_low": 345.5,
           "near_52h": 2.8,
           "near_52l": 51.2,
-          "chg_30d": 8.83,
-          "chg_365d": 21.21,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -790,8 +790,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -810,8 +810,8 @@
           "year_low": 787.9,
           "near_52h": 8.13,
           "near_52l": 38.08,
-          "chg_30d": 0.01,
-          "chg_365d": 3.81,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -830,8 +830,8 @@
           "year_low": 1758.2,
           "near_52h": 11.45,
           "near_52l": 26.71,
-          "chg_30d": 11.48,
-          "chg_365d": -4.73,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -850,8 +850,8 @@
           "year_low": 1150.3,
           "near_52h": 0.6,
           "near_52l": 26.4,
-          "chg_30d": 9.91,
-          "chg_365d": 13.37,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -870,8 +870,8 @@
           "year_low": 8624,
           "near_52h": 22.86,
           "near_52l": 17.69,
-          "chg_30d": -6.88,
-          "chg_365d": 11.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -890,8 +890,8 @@
           "year_low": 810.1,
           "near_52h": 28.2,
           "near_52l": 11.09,
-          "chg_30d": -6.37,
-          "chg_365d": 5.27,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -910,8 +910,8 @@
           "year_low": 212.6,
           "near_52h": 0.79,
           "near_52l": 78.27,
-          "chg_30d": 4.36,
-          "chg_365d": 29.62,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -930,8 +930,8 @@
           "year_low": 3288.1,
           "near_52h": 6.99,
           "near_52l": 26.21,
-          "chg_30d": 0.78,
-          "chg_365d": 2.77,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -950,8 +950,8 @@
           "year_low": 1165.7,
           "near_52h": 3.47,
           "near_52l": 27.65,
-          "chg_30d": 5.46,
-          "chg_365d": -2.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -970,8 +970,8 @@
           "year_low": 803.1,
           "near_52h": 27.01,
           "near_52l": 15.29,
-          "chg_30d": -3.39,
-          "chg_365d": 12.47,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -990,8 +990,8 @@
           "year_low": 3751,
           "near_52h": 11.1,
           "near_52l": 24.46,
-          "chg_30d": -6.63,
-          "chg_365d": 22.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1010,8 +1010,8 @@
           "year_low": 2744.3,
           "near_52h": 13.94,
           "near_52l": 22.8,
-          "chg_30d": 2.52,
-          "chg_365d": -9.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1030,8 +1030,8 @@
           "year_low": 1583.7,
           "near_52h": 6.89,
           "near_52l": 20.92,
-          "chg_30d": 2.96,
-          "chg_365d": 6.08,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1050,8 +1050,8 @@
           "year_low": 6442,
           "near_52h": 3.08,
           "near_52l": 25.89,
-          "chg_30d": 5.74,
-          "chg_365d": 12.51,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1070,8 +1070,8 @@
           "year_low": 10985,
           "near_52h": 27.81,
           "near_52l": 23.72,
-          "chg_30d": 6.6,
-          "chg_365d": -16.53,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1090,8 +1090,8 @@
           "year_low": 2502.5,
           "near_52h": 10.93,
           "near_52l": 22.88,
-          "chg_30d": -4.71,
-          "chg_365d": 11.94,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1110,8 +1110,8 @@
           "year_low": 156.7,
           "near_52h": 38.09,
           "near_52l": 3.7,
-          "chg_30d": -12.78,
-          "chg_365d": -2.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1130,8 +1130,8 @@
           "year_low": 373.35,
           "near_52h": 25.8,
           "near_52l": 4.59,
-          "chg_30d": -2.38,
-          "chg_365d": 2.78,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1150,8 +1150,8 @@
           "year_low": 1292,
           "near_52h": 2.94,
           "near_52l": 48.8,
-          "chg_30d": -0.73,
-          "chg_365d": 27.37,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1170,8 +1170,8 @@
           "year_low": 292.05,
           "near_52h": 26.05,
           "near_52l": 12.57,
-          "chg_30d": 1.64,
-          "chg_365d": 1.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1190,8 +1190,8 @@
           "year_low": 1607.7,
           "near_52h": 16.38,
           "near_52l": 13.95,
-          "chg_30d": 2.69,
-          "chg_365d": -9.47,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1210,8 +1210,8 @@
           "year_low": 354.55,
           "near_52h": 12.49,
           "near_52l": 18.71,
-          "chg_30d": 6.29,
-          "chg_365d": 3.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1230,8 +1230,8 @@
           "year_low": 3895.2,
           "near_52h": 3.32,
           "near_52l": 43.25,
-          "chg_30d": 1.9,
-          "chg_365d": 3.9,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1250,8 +1250,8 @@
           "year_low": 1753,
           "near_52h": 24.14,
           "near_52l": 49.11,
-          "chg_30d": -4.8,
-          "chg_365d": 15.38,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1270,8 +1270,8 @@
           "year_low": 1597,
           "near_52h": 17.75,
           "near_52l": 12.66,
-          "chg_30d": -3.51,
-          "chg_365d": -14.18,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1290,8 +1290,8 @@
           "year_low": 252.8,
           "near_52h": 34.48,
           "near_52l": 20.45,
-          "chg_30d": 7.54,
-          "chg_365d": -24.81,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1310,8 +1310,8 @@
           "year_low": 2183.67,
           "near_52h": 4.33,
           "near_52l": 52.09,
-          "chg_30d": 7.86,
-          "chg_365d": 19.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1330,8 +1330,8 @@
           "year_low": 218.53,
           "near_52h": 36.07,
           "near_52l": 3.41,
-          "chg_30d": -2.49,
-          "chg_365d": -6.32,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1350,8 +1350,8 @@
           "year_low": 1073.2,
           "near_52h": 1.72,
           "near_52l": 25.5,
-          "chg_30d": -0.75,
-          "chg_365d": 15.89,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1370,8 +1370,8 @@
           "year_low": 202.51,
           "near_52h": 40.75,
           "near_52l": 7.35,
-          "chg_30d": -5.97,
-          "chg_365d": -28.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1390,8 +1390,8 @@
           "year_low": 242.3,
           "near_52h": 22.48,
           "near_52l": 9.49,
-          "chg_30d": 2.08,
-          "chg_365d": -1.67,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1410,8 +1410,8 @@
           "year_low": 6696.5,
           "near_52h": 0.69,
           "near_52l": 39.6,
-          "chg_30d": 10.68,
-          "chg_365d": 30.02,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1430,8 +1430,8 @@
           "year_low": 251.5,
           "near_52h": 56.53,
           "near_52l": 3.64,
-          "chg_30d": -10.74,
-          "chg_365d": -26.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1450,8 +1450,8 @@
           "year_low": 10325,
           "near_52h": 8.62,
           "near_52l": 16.9,
-          "chg_30d": -3.05,
-          "chg_365d": 4.08,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1470,8 +1470,8 @@
           "year_low": 797,
           "near_52h": 7.27,
           "near_52l": 36.6,
-          "chg_30d": 16.56,
-          "chg_365d": -0.79,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1490,8 +1490,8 @@
           "year_low": 1147.4,
           "near_52h": 18.55,
           "near_52l": 14.17,
-          "chg_30d": 2.18,
-          "chg_365d": 5.06,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1510,8 +1510,8 @@
           "year_low": 2115,
           "near_52h": 16.95,
           "near_52l": 20.71,
-          "chg_30d": 0.27,
-          "chg_365d": -14,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1530,8 +1530,8 @@
           "year_low": 916,
           "near_52h": 12.77,
           "near_52l": 24.17,
-          "chg_30d": 4.7,
-          "chg_365d": -2.19,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1550,8 +1550,8 @@
           "year_low": 508.05,
           "near_52h": 33.45,
           "near_52l": 15.37,
-          "chg_30d": 3.69,
-          "chg_365d": -23.71,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -1572,8 +1572,8 @@
           "year_low": 652.05,
           "near_52h": 0.1,
           "near_52l": 47.7,
-          "chg_30d": 5.19,
-          "chg_365d": 22.62,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1592,8 +1592,8 @@
           "year_low": 1030,
           "near_52h": 17.73,
           "near_52l": 46.8,
-          "chg_30d": 5,
-          "chg_365d": -10.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1612,8 +1612,8 @@
           "year_low": 1976.8,
           "near_52h": 25.72,
           "near_52l": 34.79,
-          "chg_30d": 6.65,
-          "chg_365d": -17.71,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1632,8 +1632,8 @@
           "year_low": 980.4,
           "near_52h": 41.42,
           "near_52l": 24.63,
-          "chg_30d": 3.43,
-          "chg_365d": -24.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1652,8 +1652,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -1674,8 +1674,8 @@
           "year_low": 345.5,
           "near_52h": 2.8,
           "near_52l": 51.2,
-          "chg_30d": 8.83,
-          "chg_365d": 21.21,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1694,8 +1694,8 @@
           "year_low": 2377.4,
           "near_52h": 9.02,
           "near_52l": 71.57,
-          "chg_30d": 7.34,
-          "chg_365d": 44.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1714,8 +1714,8 @@
           "year_low": 2183.67,
           "near_52h": 4.33,
           "near_52l": 52.09,
-          "chg_30d": 7.86,
-          "chg_365d": 19.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1734,8 +1734,8 @@
           "year_low": 2115,
           "near_52h": 16.95,
           "near_52l": 20.71,
-          "chg_30d": 0.27,
-          "chg_365d": -14,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1754,8 +1754,8 @@
           "year_low": 1187.6,
           "near_52h": 1.99,
           "near_52l": 39.12,
-          "chg_30d": 5.16,
-          "chg_365d": 18.65,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -1776,8 +1776,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1796,8 +1796,8 @@
           "year_low": 980.4,
           "near_52h": 41.42,
           "near_52l": 24.63,
-          "chg_30d": 3.43,
-          "chg_365d": -24.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1816,8 +1816,8 @@
           "year_low": 1976.8,
           "near_52h": 25.72,
           "near_52l": 34.79,
-          "chg_30d": 6.65,
-          "chg_365d": -17.71,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1836,8 +1836,8 @@
           "year_low": 669.2,
           "near_52h": 16.0,
           "near_52l": 29.86,
-          "chg_30d": 10.24,
-          "chg_365d": -13.39,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1856,8 +1856,8 @@
           "year_low": 1187.6,
           "near_52h": 1.99,
           "near_52l": 39.12,
-          "chg_30d": 5.16,
-          "chg_365d": 18.65,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -1878,8 +1878,8 @@
           "year_low": 156.7,
           "near_52h": 38.09,
           "near_52l": 3.7,
-          "chg_30d": -12.78,
-          "chg_365d": -2.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1898,8 +1898,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1918,8 +1918,8 @@
           "year_low": 669.2,
           "near_52h": 16.0,
           "near_52l": 29.86,
-          "chg_30d": 10.24,
-          "chg_365d": -13.39,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1938,8 +1938,8 @@
           "year_low": 980.4,
           "near_52h": 41.42,
           "near_52l": 24.63,
-          "chg_30d": 3.43,
-          "chg_365d": -24.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -1958,8 +1958,8 @@
           "year_low": 345.5,
           "near_52h": 2.8,
           "near_52l": 51.2,
-          "chg_30d": 8.83,
-          "chg_365d": 21.21,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -3304,8 +3304,8 @@
           "year_low": 4671.5,
           "near_52h": 17.98,
           "near_52l": 15.92,
-          "chg_30d": -1.78,
-          "chg_365d": -14.73,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3324,8 +3324,8 @@
           "year_low": 28610,
           "near_52h": 0.78,
           "near_52l": 96.78,
-          "chg_30d": 11.05,
-          "chg_365d": 52.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3344,8 +3344,8 @@
           "year_low": 8624,
           "near_52h": 22.86,
           "near_52l": 17.69,
-          "chg_30d": -6.88,
-          "chg_365d": 11.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3364,8 +3364,8 @@
           "year_low": 138.03,
           "near_52h": 43.42,
           "near_52l": 8.82,
-          "chg_30d": -12.72,
-          "chg_365d": -6.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3384,8 +3384,8 @@
           "year_low": 2744.3,
           "near_52h": 13.94,
           "near_52l": 22.8,
-          "chg_30d": 2.52,
-          "chg_365d": -9.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3404,8 +3404,8 @@
           "year_low": 6442,
           "near_52h": 3.08,
           "near_52l": 25.89,
-          "chg_30d": 5.74,
-          "chg_365d": 12.51,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3424,8 +3424,8 @@
           "year_low": 10985,
           "near_52h": 27.81,
           "near_52l": 23.72,
-          "chg_30d": 6.6,
-          "chg_365d": -16.53,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3444,8 +3444,8 @@
           "year_low": 3228,
           "near_52h": 6.21,
           "near_52l": 35.22,
-          "chg_30d": -2.82,
-          "chg_365d": 19.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3464,8 +3464,8 @@
           "year_low": 437.7,
           "near_52h": 1.53,
           "near_52l": 123.67,
-          "chg_30d": 8.78,
-          "chg_365d": 98.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3484,8 +3484,8 @@
           "year_low": 1323.8,
           "near_52h": 24.59,
           "near_52l": 39.14,
-          "chg_30d": 5.86,
-          "chg_365d": 31.01,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3504,8 +3504,8 @@
           "year_low": 102.82,
           "near_52h": 3.75,
           "near_52l": 62.42,
-          "chg_30d": 5.33,
-          "chg_365d": 42.67,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3524,8 +3524,8 @@
           "year_low": 251.5,
           "near_52h": 56.53,
           "near_52l": 3.64,
-          "chg_30d": -10.74,
-          "chg_365d": -26.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3544,8 +3544,8 @@
           "year_low": 994,
           "near_52h": 1.86,
           "near_52l": 42.85,
-          "chg_30d": 7.08,
-          "chg_365d": 11.59,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3564,8 +3564,8 @@
           "year_low": 1658,
           "near_52h": 24.45,
           "near_52l": 16.41,
-          "chg_30d": -9.39,
-          "chg_365d": -16.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3584,8 +3584,8 @@
           "year_low": 2005.2,
           "near_52h": 48.25,
           "near_52l": 12.19,
-          "chg_30d": 3.67,
-          "chg_365d": -15.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -3606,8 +3606,8 @@
           "year_low": 28610,
           "near_52h": 0.78,
           "near_52l": 96.78,
-          "chg_30d": 11.05,
-          "chg_365d": 52.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3626,8 +3626,8 @@
           "year_low": 102.82,
           "near_52h": 3.75,
           "near_52l": 62.42,
-          "chg_30d": 5.33,
-          "chg_365d": 42.67,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3646,8 +3646,8 @@
           "year_low": 437.7,
           "near_52h": 1.53,
           "near_52l": 123.67,
-          "chg_30d": 8.78,
-          "chg_365d": 98.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3666,8 +3666,8 @@
           "year_low": 1323.8,
           "near_52h": 24.59,
           "near_52l": 39.14,
-          "chg_30d": 5.86,
-          "chg_365d": 31.01,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3686,8 +3686,8 @@
           "year_low": 8624,
           "near_52h": 22.86,
           "near_52l": 17.69,
-          "chg_30d": -6.88,
-          "chg_365d": 11.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -3708,8 +3708,8 @@
           "year_low": 2744.3,
           "near_52h": 13.94,
           "near_52l": 22.8,
-          "chg_30d": 2.52,
-          "chg_365d": -9.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3728,8 +3728,8 @@
           "year_low": 3228,
           "near_52h": 6.21,
           "near_52l": 35.22,
-          "chg_30d": -2.82,
-          "chg_365d": 19.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3748,8 +3748,8 @@
           "year_low": 2005.2,
           "near_52h": 48.25,
           "near_52l": 12.19,
-          "chg_30d": 3.67,
-          "chg_365d": -15.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3768,8 +3768,8 @@
           "year_low": 1658,
           "near_52h": 24.45,
           "near_52l": 16.41,
-          "chg_30d": -9.39,
-          "chg_365d": -16.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3788,8 +3788,8 @@
           "year_low": 4671.5,
           "near_52h": 17.98,
           "near_52l": 15.92,
-          "chg_30d": -1.78,
-          "chg_365d": -14.73,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -3810,8 +3810,8 @@
           "year_low": 4671.5,
           "near_52h": 17.98,
           "near_52l": 15.92,
-          "chg_30d": -1.78,
-          "chg_365d": -14.73,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3830,8 +3830,8 @@
           "year_low": 28610,
           "near_52h": 0.78,
           "near_52l": 96.78,
-          "chg_30d": 11.05,
-          "chg_365d": 52.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3850,8 +3850,8 @@
           "year_low": 8624,
           "near_52h": 22.86,
           "near_52l": 17.69,
-          "chg_30d": -6.88,
-          "chg_365d": 11.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3870,8 +3870,8 @@
           "year_low": 138.03,
           "near_52h": 43.42,
           "near_52l": 8.82,
-          "chg_30d": -12.72,
-          "chg_365d": -6.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3890,8 +3890,8 @@
           "year_low": 2744.3,
           "near_52h": 13.94,
           "near_52l": 22.8,
-          "chg_30d": 2.52,
-          "chg_365d": -9.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -3912,8 +3912,8 @@
           "year_low": 138.03,
           "near_52h": 43.42,
           "near_52l": 8.82,
-          "chg_30d": -12.72,
-          "chg_365d": -6.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3932,8 +3932,8 @@
           "year_low": 102.82,
           "near_52h": 3.75,
           "near_52l": 62.42,
-          "chg_30d": 5.33,
-          "chg_365d": 42.67,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3952,8 +3952,8 @@
           "year_low": 251.5,
           "near_52h": 56.53,
           "near_52l": 3.64,
-          "chg_30d": -10.74,
-          "chg_365d": -26.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3972,8 +3972,8 @@
           "year_low": 437.7,
           "near_52h": 1.53,
           "near_52l": 123.67,
-          "chg_30d": 8.78,
-          "chg_365d": 98.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -3992,8 +3992,8 @@
           "year_low": 1323.8,
           "near_52h": 24.59,
           "near_52l": 39.14,
-          "chg_30d": 5.86,
-          "chg_365d": 31.01,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4022,8 +4022,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4042,8 +4042,8 @@
           "year_low": 917.95,
           "near_52h": 0.47,
           "near_52l": 199.8,
-          "chg_30d": 17.61,
-          "chg_365d": 168.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4062,8 +4062,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4082,8 +4082,8 @@
           "year_low": 5647.5,
           "near_52h": 0.4,
           "near_52l": 127.98,
-          "chg_30d": 24.75,
-          "chg_365d": 98.89,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4102,8 +4102,8 @@
           "year_low": 1165.7,
           "near_52h": 3.47,
           "near_52l": 27.65,
-          "chg_30d": 5.46,
-          "chg_365d": -2.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4122,8 +4122,8 @@
           "year_low": 783.85,
           "near_52h": 0.55,
           "near_52l": 153.12,
-          "chg_30d": 11.15,
-          "chg_365d": 126.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4142,8 +4142,8 @@
           "year_low": 1583.7,
           "near_52h": 6.89,
           "near_52l": 20.92,
-          "chg_30d": 2.96,
-          "chg_365d": 6.08,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4162,8 +4162,8 @@
           "year_low": 1842,
           "near_52h": 2.17,
           "near_52l": 61.62,
-          "chg_30d": 14.94,
-          "chg_365d": 51.25,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4182,8 +4182,8 @@
           "year_low": 835.5,
           "near_52h": 5.11,
           "near_52l": 44.23,
-          "chg_30d": 0.59,
-          "chg_365d": 29.37,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4202,8 +4202,8 @@
           "year_low": 1106,
           "near_52h": 0,
           "near_52l": 73.15,
-          "chg_30d": 6.39,
-          "chg_365d": 57.28,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4222,8 +4222,8 @@
           "year_low": 318.4,
           "near_52h": 17.64,
           "near_52l": 19.38,
-          "chg_30d": 4.11,
-          "chg_365d": -3.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4242,8 +4242,8 @@
           "year_low": 132.3,
           "near_52h": 0.67,
           "near_52l": 92.89,
-          "chg_30d": 6.64,
-          "chg_365d": 41.9,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4262,8 +4262,8 @@
           "year_low": 1892.9,
           "near_52h": 20.45,
           "near_52l": 10.95,
-          "chg_30d": 5.63,
-          "chg_365d": 0.06,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4282,8 +4282,8 @@
           "year_low": 1573.6,
           "near_52h": 2.54,
           "near_52l": 119.01,
-          "chg_30d": 8.74,
-          "chg_365d": 96.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4302,8 +4302,8 @@
           "year_low": 3695,
           "near_52h": 4.97,
           "near_52l": 35.36,
-          "chg_30d": 5.29,
-          "chg_365d": 32.11,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4322,8 +4322,8 @@
           "year_low": 1909.7,
           "near_52h": 0.97,
           "near_52l": 44.0,
-          "chg_30d": 8.27,
-          "chg_365d": 24.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4342,8 +4342,8 @@
           "year_low": 4811,
           "near_52h": 16.74,
           "near_52l": 5.64,
-          "chg_30d": -4.05,
-          "chg_365d": -10.45,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4362,8 +4362,8 @@
           "year_low": 1361.7,
           "near_52h": 13.03,
           "near_52l": 32.41,
-          "chg_30d": -7.15,
-          "chg_365d": 23.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4382,8 +4382,8 @@
           "year_low": 2545.8,
           "near_52h": 15.45,
           "near_52l": 29.15,
-          "chg_30d": -0.6,
-          "chg_365d": 24.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4402,8 +4402,8 @@
           "year_low": 24650,
           "near_52h": 6.06,
           "near_52l": 11.89,
-          "chg_30d": 4.69,
-          "chg_365d": -4.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4424,8 +4424,8 @@
           "year_low": 783.85,
           "near_52h": 0.55,
           "near_52l": 153.12,
-          "chg_30d": 11.15,
-          "chg_365d": 126.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4444,8 +4444,8 @@
           "year_low": 917.95,
           "near_52h": 0.47,
           "near_52l": 199.8,
-          "chg_30d": 17.61,
-          "chg_365d": 168.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4464,8 +4464,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4484,8 +4484,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4504,8 +4504,8 @@
           "year_low": 132.3,
           "near_52h": 0.67,
           "near_52l": 92.89,
-          "chg_30d": 6.64,
-          "chg_365d": 41.9,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4526,8 +4526,8 @@
           "year_low": 1842,
           "near_52h": 2.17,
           "near_52l": 61.62,
-          "chg_30d": 14.94,
-          "chg_365d": 51.25,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4546,8 +4546,8 @@
           "year_low": 4811,
           "near_52h": 16.74,
           "near_52l": 5.64,
-          "chg_30d": -4.05,
-          "chg_365d": -10.45,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4566,8 +4566,8 @@
           "year_low": 24650,
           "near_52h": 6.06,
           "near_52l": 11.89,
-          "chg_30d": 4.69,
-          "chg_365d": -4.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4586,8 +4586,8 @@
           "year_low": 2545.8,
           "near_52h": 15.45,
           "near_52l": 29.15,
-          "chg_30d": -0.6,
-          "chg_365d": 24.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4606,8 +4606,8 @@
           "year_low": 1361.7,
           "near_52h": 13.03,
           "near_52l": 32.41,
-          "chg_30d": -7.15,
-          "chg_365d": 23.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4628,8 +4628,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4648,8 +4648,8 @@
           "year_low": 917.95,
           "near_52h": 0.47,
           "near_52l": 199.8,
-          "chg_30d": 17.61,
-          "chg_365d": 168.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4668,8 +4668,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4688,8 +4688,8 @@
           "year_low": 5647.5,
           "near_52h": 0.4,
           "near_52l": 127.98,
-          "chg_30d": 24.75,
-          "chg_365d": 98.89,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4708,8 +4708,8 @@
           "year_low": 1165.7,
           "near_52h": 3.47,
           "near_52l": 27.65,
-          "chg_30d": 5.46,
-          "chg_365d": -2.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4730,8 +4730,8 @@
           "year_low": 1101,
           "near_52h": 0.33,
           "near_52l": 30.52,
-          "chg_30d": 4.66,
-          "chg_365d": 12.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4750,8 +4750,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4770,8 +4770,8 @@
           "year_low": 132.3,
           "near_52h": 0.67,
           "near_52l": 92.89,
-          "chg_30d": 6.64,
-          "chg_365d": 41.9,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4790,8 +4790,8 @@
           "year_low": 917.95,
           "near_52h": 0.47,
           "near_52l": 199.8,
-          "chg_30d": 17.61,
-          "chg_365d": 168.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4810,8 +4810,8 @@
           "year_low": 318.4,
           "near_52h": 17.64,
           "near_52l": 19.38,
-          "chg_30d": 4.11,
-          "chg_365d": -3.2,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -4840,8 +4840,8 @@
           "year_low": 803.1,
           "near_52h": 27.01,
           "near_52l": 15.29,
-          "chg_30d": -3.39,
-          "chg_365d": 12.47,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4860,8 +4860,8 @@
           "year_low": 1342.2,
           "near_52h": 48.22,
           "near_52l": 16.23,
-          "chg_30d": -28.61,
-          "chg_365d": -11.91,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4880,8 +4880,8 @@
           "year_low": 156.7,
           "near_52h": 38.09,
           "near_52l": 3.7,
-          "chg_30d": -12.78,
-          "chg_365d": -2.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4900,8 +4900,8 @@
           "year_low": 1753,
           "near_52h": 24.14,
           "near_52l": 49.11,
-          "chg_30d": -4.8,
-          "chg_365d": 15.38,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4920,7 +4920,7 @@
           "year_low": 334,
           "near_52h": 30.04,
           "near_52l": 23.64,
-          "chg_30d": 9.81,
+          "chg_30d": 0,
           "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
@@ -4940,8 +4940,8 @@
           "year_low": 221.6,
           "near_52h": 223.17,
           "near_52l": 11.01,
-          "chg_30d": -6.02,
-          "chg_365d": -53.1,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4960,8 +4960,8 @@
           "year_low": 1073.2,
           "near_52h": 1.72,
           "near_52l": 25.5,
-          "chg_30d": -0.75,
-          "chg_365d": 15.89,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -4980,8 +4980,8 @@
           "year_low": 482,
           "near_52h": 32.6,
           "near_52l": 14.69,
-          "chg_30d": -2.69,
-          "chg_365d": 10.98,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5000,8 +5000,8 @@
           "year_low": 259.3,
           "near_52h": 45.55,
           "near_52l": 17.95,
-          "chg_30d": -6.11,
-          "chg_365d": 11.97,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5020,8 +5020,8 @@
           "year_low": 977.1,
           "near_52h": 17.68,
           "near_52l": 13.6,
-          "chg_30d": -4.72,
-          "chg_365d": 10.25,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5040,8 +5040,8 @@
           "year_low": 124,
           "near_52h": 29.05,
           "near_52l": 31.05,
-          "chg_30d": -5.3,
-          "chg_365d": 22.6,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5060,8 +5060,8 @@
           "year_low": 1042.9,
           "near_52h": 40.7,
           "near_52l": 44.82,
-          "chg_30d": -15.41,
-          "chg_365d": 23.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5080,8 +5080,8 @@
           "year_low": 342,
           "near_52h": 87.0,
           "near_52l": 18.85,
-          "chg_30d": -3.49,
-          "chg_365d": 9.3,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5100,8 +5100,8 @@
           "year_low": 65.15,
           "near_52h": 43.79,
           "near_52l": 4.07,
-          "chg_30d": -3.69,
-          "chg_365d": -11.33,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5120,8 +5120,8 @@
           "year_low": 652.25,
           "near_52h": 25.08,
           "near_52l": 8.36,
-          "chg_30d": 1.14,
-          "chg_365d": -6.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -5142,8 +5142,8 @@
           "year_low": 221.6,
           "near_52h": 223.17,
           "near_52l": 11.01,
-          "chg_30d": -6.02,
-          "chg_365d": -53.1,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5162,8 +5162,8 @@
           "year_low": 1073.2,
           "near_52h": 1.72,
           "near_52l": 25.5,
-          "chg_30d": -0.75,
-          "chg_365d": 15.89,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5182,8 +5182,8 @@
           "year_low": 482,
           "near_52h": 32.6,
           "near_52l": 14.69,
-          "chg_30d": -2.69,
-          "chg_365d": 10.98,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5202,7 +5202,7 @@
           "year_low": 334,
           "near_52h": 30.04,
           "near_52l": 23.64,
-          "chg_30d": 9.81,
+          "chg_30d": 0,
           "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
@@ -5222,8 +5222,8 @@
           "year_low": 124,
           "near_52h": 29.05,
           "near_52l": 31.05,
-          "chg_30d": -5.3,
-          "chg_365d": 22.6,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -5244,8 +5244,8 @@
           "year_low": 1342.2,
           "near_52h": 48.22,
           "near_52l": 16.23,
-          "chg_30d": -28.61,
-          "chg_365d": -11.91,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5264,8 +5264,8 @@
           "year_low": 652.25,
           "near_52h": 25.08,
           "near_52l": 8.36,
-          "chg_30d": 1.14,
-          "chg_365d": -6.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5284,8 +5284,8 @@
           "year_low": 1042.9,
           "near_52h": 40.7,
           "near_52l": 44.82,
-          "chg_30d": -15.41,
-          "chg_365d": 23.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5304,8 +5304,8 @@
           "year_low": 1753,
           "near_52h": 24.14,
           "near_52l": 49.11,
-          "chg_30d": -4.8,
-          "chg_365d": 15.38,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5324,8 +5324,8 @@
           "year_low": 342,
           "near_52h": 87.0,
           "near_52l": 18.85,
-          "chg_30d": -3.49,
-          "chg_365d": 9.3,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -5346,8 +5346,8 @@
           "year_low": 803.1,
           "near_52h": 27.01,
           "near_52l": 15.29,
-          "chg_30d": -3.39,
-          "chg_365d": 12.47,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5366,8 +5366,8 @@
           "year_low": 1342.2,
           "near_52h": 48.22,
           "near_52l": 16.23,
-          "chg_30d": -28.61,
-          "chg_365d": -11.91,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5386,8 +5386,8 @@
           "year_low": 156.7,
           "near_52h": 38.09,
           "near_52l": 3.7,
-          "chg_30d": -12.78,
-          "chg_365d": -2.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5406,8 +5406,8 @@
           "year_low": 1753,
           "near_52h": 24.14,
           "near_52l": 49.11,
-          "chg_30d": -4.8,
-          "chg_365d": 15.38,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5426,7 +5426,7 @@
           "year_low": 334,
           "near_52h": 30.04,
           "near_52l": 23.64,
-          "chg_30d": 9.81,
+          "chg_30d": 0,
           "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
@@ -5448,8 +5448,8 @@
           "year_low": 156.7,
           "near_52h": 38.09,
           "near_52l": 3.7,
-          "chg_30d": -12.78,
-          "chg_365d": -2.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5468,8 +5468,8 @@
           "year_low": 65.15,
           "near_52h": 43.79,
           "near_52l": 4.07,
-          "chg_30d": -3.69,
-          "chg_365d": -11.33,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5488,8 +5488,8 @@
           "year_low": 221.6,
           "near_52h": 223.17,
           "near_52l": 11.01,
-          "chg_30d": -6.02,
-          "chg_365d": -53.1,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5508,8 +5508,8 @@
           "year_low": 124,
           "near_52h": 29.05,
           "near_52l": 31.05,
-          "chg_30d": -5.3,
-          "chg_365d": 22.6,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5528,7 +5528,7 @@
           "year_low": 334,
           "near_52h": 30.04,
           "near_52l": 23.64,
-          "chg_30d": 9.81,
+          "chg_30d": 0,
           "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
@@ -5558,8 +5558,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5578,8 +5578,8 @@
           "year_low": 134.36,
           "near_52h": 1.06,
           "near_52l": 46.18,
-          "chg_30d": 5.72,
-          "chg_365d": 15.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5598,8 +5598,8 @@
           "year_low": 16111,
           "near_52h": 24.11,
           "near_52l": 93.97,
-          "chg_30d": 12.41,
-          "chg_365d": 61.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5618,8 +5618,8 @@
           "year_low": 373.35,
           "near_52h": 25.8,
           "near_52l": 4.59,
-          "chg_30d": -2.38,
-          "chg_365d": 2.78,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5638,8 +5638,8 @@
           "year_low": 765,
           "near_52h": 35.39,
           "near_52l": 57.52,
-          "chg_30d": -15.39,
-          "chg_365d": 18.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5658,8 +5658,8 @@
           "year_low": 292.05,
           "near_52h": 26.05,
           "near_52l": 12.57,
-          "chg_30d": 1.64,
-          "chg_365d": 1.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5678,8 +5678,8 @@
           "year_low": 2523.2,
           "near_52h": 36.31,
           "near_52l": 64.28,
-          "chg_30d": 3.16,
-          "chg_365d": 49.7,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5698,8 +5698,8 @@
           "year_low": 239.17,
           "near_52h": 6.92,
           "near_52l": 81.44,
-          "chg_30d": 3.62,
-          "chg_365d": 56.24,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5718,8 +5718,8 @@
           "year_low": 124.92,
           "near_52h": 30.32,
           "near_52l": 16.07,
-          "chg_30d": -0.85,
-          "chg_365d": -11.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5738,8 +5738,8 @@
           "year_low": 218.53,
           "near_52h": 36.07,
           "near_52l": 3.41,
-          "chg_30d": -2.49,
-          "chg_365d": -6.32,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5758,8 +5758,8 @@
           "year_low": 525.5,
           "near_52h": 21.1,
           "near_52l": 54.14,
-          "chg_30d": 4.79,
-          "chg_365d": 22.48,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5778,8 +5778,8 @@
           "year_low": 235.35,
           "near_52h": 2.4,
           "near_52l": 43.15,
-          "chg_30d": 6.28,
-          "chg_365d": 22.6,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5798,8 +5798,8 @@
           "year_low": 301.2,
           "near_52h": 25.29,
           "near_52l": 126.86,
-          "chg_30d": 18.53,
-          "chg_365d": 96.15,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5818,8 +5818,8 @@
           "year_low": 128.1,
           "near_52h": 28.54,
           "near_52l": 54.38,
-          "chg_30d": -3.2,
-          "chg_365d": 37.54,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5838,8 +5838,8 @@
           "year_low": 242.3,
           "near_52h": 22.48,
           "near_52l": 9.49,
-          "chg_30d": 2.08,
-          "chg_365d": -1.67,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5858,8 +5858,8 @@
           "year_low": 319.1,
           "near_52h": 41.31,
           "near_52l": 3.1,
-          "chg_30d": -6.67,
-          "chg_365d": -14.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5878,8 +5878,8 @@
           "year_low": 33.15,
           "near_52h": 73.46,
           "near_52l": 5.13,
-          "chg_30d": -10.18,
-          "chg_365d": -32.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5898,8 +5898,8 @@
           "year_low": 2115,
           "near_52h": 20.79,
           "near_52l": 55.32,
-          "chg_30d": 16.95,
-          "chg_365d": 6.03,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5918,8 +5918,8 @@
           "year_low": 803.1,
           "near_52h": 34.01,
           "near_52l": 66.23,
-          "chg_30d": -8.4,
-          "chg_365d": 36.38,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5938,8 +5938,8 @@
           "year_low": 4637.5,
           "near_52h": 6.58,
           "near_52l": 60.32,
-          "chg_30d": 9.76,
-          "chg_365d": 43.71,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5958,8 +5958,8 @@
           "year_low": 576.1,
           "near_52h": 8.63,
           "near_52l": 144.28,
-          "chg_30d": 23.33,
-          "chg_365d": 89.93,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5978,8 +5978,8 @@
           "year_low": 427.75,
           "near_52h": 25.99,
           "near_52l": 14.55,
-          "chg_30d": -6.66,
-          "chg_365d": 6.07,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -5998,8 +5998,8 @@
           "year_low": 266.6,
           "near_52h": 33.4,
           "near_52l": 10.13,
-          "chg_30d": -8.22,
-          "chg_365d": -18.51,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6018,8 +6018,8 @@
           "year_low": 316.2,
           "near_52h": 33.28,
           "near_52l": 20.65,
-          "chg_30d": -1.46,
-          "chg_365d": -15.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6038,8 +6038,8 @@
           "year_low": 50.8,
           "near_52h": 156.79,
           "near_52l": 0.81,
-          "chg_30d": -20.97,
-          "chg_365d": -60.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6058,8 +6058,8 @@
           "year_low": 2648,
           "near_52h": 91.92,
           "near_52l": 3.85,
-          "chg_30d": 0.13,
-          "chg_365d": -3.36,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6078,8 +6078,8 @@
           "year_low": 395.6,
           "near_52h": 22.45,
           "near_52l": 9.62,
-          "chg_30d": -2.31,
-          "chg_365d": 5.27,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6098,8 +6098,8 @@
           "year_low": 2826,
           "near_52h": 13.0,
           "near_52l": 29.94,
-          "chg_30d": 3.15,
-          "chg_365d": 10.41,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6118,8 +6118,8 @@
           "year_low": 68.79,
           "near_52h": 9.93,
           "near_52l": 14.83,
-          "chg_30d": -3.76,
-          "chg_365d": 2.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6138,8 +6138,8 @@
           "year_low": 170.1,
           "near_52h": 6.28,
           "near_52l": 12.52,
-          "chg_30d": 0.05,
-          "chg_365d": 0.08,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6158,8 +6158,8 @@
           "year_low": 12.5,
           "near_52h": 88.75,
           "near_52l": 3.84,
-          "chg_30d": -6.35,
-          "chg_365d": -31.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6178,8 +6178,8 @@
           "year_low": 125.63,
           "near_52h": 36.36,
           "near_52l": 16.28,
-          "chg_30d": 2.89,
-          "chg_365d": -23.84,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6198,8 +6198,8 @@
           "year_low": 122.05,
           "near_52h": 62.3,
           "near_52l": 3.24,
-          "chg_30d": -0.2,
-          "chg_365d": -27.59,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6218,8 +6218,8 @@
           "year_low": 15.98,
           "near_52h": 126.38,
           "near_52l": 8.89,
-          "chg_30d": -5.59,
-          "chg_365d": -53.82,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6238,8 +6238,8 @@
           "year_low": 222.3,
           "near_52h": 70.44,
           "near_52l": 2.35,
-          "chg_30d": -4.24,
-          "chg_365d": -4.96,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6258,8 +6258,8 @@
           "year_low": 1147.5,
           "near_52h": 55.96,
           "near_52l": 1.93,
-          "chg_30d": -7.99,
-          "chg_365d": -9.33,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6278,8 +6278,8 @@
           "year_low": 462.8,
           "near_52h": 57.19,
           "near_52l": 18.19,
-          "chg_30d": -4.94,
-          "chg_365d": -7.78,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6298,8 +6298,8 @@
           "year_low": 900,
           "near_52h": 17.17,
           "near_52l": 18.72,
-          "chg_30d": -5.41,
-          "chg_365d": -8.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6318,8 +6318,8 @@
           "year_low": 79,
           "near_52h": 47.78,
           "near_52l": 2.75,
-          "chg_30d": -1.77,
-          "chg_365d": -11.01,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6338,8 +6338,8 @@
           "year_low": 456,
           "near_52h": 38.46,
           "near_52l": 17.11,
-          "chg_30d": 0.92,
-          "chg_365d": 1.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -6360,8 +6360,8 @@
           "year_low": 134.36,
           "near_52h": 1.06,
           "near_52l": 46.18,
-          "chg_30d": 5.72,
-          "chg_365d": 15.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6380,8 +6380,8 @@
           "year_low": 292.05,
           "near_52h": 26.05,
           "near_52l": 12.57,
-          "chg_30d": 1.64,
-          "chg_365d": 1.69,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6400,8 +6400,8 @@
           "year_low": 395.6,
           "near_52h": 22.45,
           "near_52l": 9.62,
-          "chg_30d": -2.31,
-          "chg_365d": 5.27,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6420,8 +6420,8 @@
           "year_low": 319.1,
           "near_52h": 41.31,
           "near_52l": 3.1,
-          "chg_30d": -6.67,
-          "chg_365d": -14.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6440,8 +6440,8 @@
           "year_low": 218.53,
           "near_52h": 36.07,
           "near_52l": 3.41,
-          "chg_30d": -2.49,
-          "chg_365d": -6.32,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -6462,8 +6462,8 @@
           "year_low": 16111,
           "near_52h": 24.11,
           "near_52l": 93.97,
-          "chg_30d": 12.41,
-          "chg_365d": 61.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6482,8 +6482,8 @@
           "year_low": 2523.2,
           "near_52h": 36.31,
           "near_52l": 64.28,
-          "chg_30d": 3.16,
-          "chg_365d": 49.7,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6502,8 +6502,8 @@
           "year_low": 235.35,
           "near_52h": 2.4,
           "near_52l": 43.15,
-          "chg_30d": 6.28,
-          "chg_365d": 22.6,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6522,8 +6522,8 @@
           "year_low": 2115,
           "near_52h": 20.79,
           "near_52l": 55.32,
-          "chg_30d": 16.95,
-          "chg_365d": 6.03,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6542,8 +6542,8 @@
           "year_low": 456,
           "near_52h": 38.46,
           "near_52l": 17.11,
-          "chg_30d": 0.92,
-          "chg_365d": 1.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -6564,8 +6564,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6584,8 +6584,8 @@
           "year_low": 134.36,
           "near_52h": 1.06,
           "near_52l": 46.18,
-          "chg_30d": 5.72,
-          "chg_365d": 15.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6604,8 +6604,8 @@
           "year_low": 16111,
           "near_52h": 24.11,
           "near_52l": 93.97,
-          "chg_30d": 12.41,
-          "chg_365d": 61.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6624,8 +6624,8 @@
           "year_low": 373.35,
           "near_52h": 25.8,
           "near_52l": 4.59,
-          "chg_30d": -2.38,
-          "chg_365d": 2.78,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6644,8 +6644,8 @@
           "year_low": 765,
           "near_52h": 35.39,
           "near_52l": 57.52,
-          "chg_30d": -15.39,
-          "chg_365d": 18.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -6666,8 +6666,8 @@
           "year_low": 33.15,
           "near_52h": 73.46,
           "near_52l": 5.13,
-          "chg_30d": -10.18,
-          "chg_365d": -32.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6686,8 +6686,8 @@
           "year_low": 134.36,
           "near_52h": 1.06,
           "near_52l": 46.18,
-          "chg_30d": 5.72,
-          "chg_365d": 15.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6706,8 +6706,8 @@
           "year_low": 1152.2,
           "near_52h": 20.37,
           "near_52l": 16.21,
-          "chg_30d": 1.44,
-          "chg_365d": -13.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6726,8 +6726,8 @@
           "year_low": 12.5,
           "near_52h": 88.75,
           "near_52l": 3.84,
-          "chg_30d": -6.35,
-          "chg_365d": -31.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -6746,8 +6746,8 @@
           "year_low": 124.92,
           "near_52h": 30.32,
           "near_52l": 16.07,
-          "chg_30d": -0.85,
-          "chg_365d": -11.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -8930,8 +8930,8 @@
           "year_low": 933.9,
           "near_52h": 9.28,
           "near_52l": 20.98,
-          "chg_30d": 10.93,
-          "chg_365d": 16.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -8950,8 +8950,8 @@
           "year_low": 145.87,
           "near_52h": 3.54,
           "near_52l": 45.47,
-          "chg_30d": 13.48,
-          "chg_365d": 38.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -8970,8 +8970,8 @@
           "year_low": 123.64,
           "near_52h": 1.75,
           "near_52l": 41.77,
-          "chg_30d": 26.5,
-          "chg_365d": 22.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -8990,8 +8990,8 @@
           "year_low": 98.5,
           "near_52h": 3.09,
           "near_52l": 54.11,
-          "chg_30d": 19.95,
-          "chg_365d": 24.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9010,8 +9010,8 @@
           "year_low": 114.63,
           "near_52h": 21.56,
           "near_52l": 16.9,
-          "chg_30d": 9.01,
-          "chg_365d": -9.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9030,8 +9030,8 @@
           "year_low": 223.82,
           "near_52h": 11.34,
           "near_52l": 30.62,
-          "chg_30d": 16.8,
-          "chg_365d": -0.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9050,8 +9050,8 @@
           "year_low": 55.51,
           "near_52h": 2.55,
           "near_52l": 78.17,
-          "chg_30d": 13.8,
-          "chg_365d": 73.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9070,8 +9070,8 @@
           "year_low": 764.05,
           "near_52h": 7.94,
           "near_52l": 21.37,
-          "chg_30d": 2.8,
-          "chg_365d": 14.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9090,8 +9090,8 @@
           "year_low": 28.26,
           "near_52h": 23.07,
           "near_52l": 17.66,
-          "chg_30d": 8.55,
-          "chg_365d": -9.87,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9110,8 +9110,8 @@
           "year_low": 28.32,
           "near_52h": 27.58,
           "near_52l": 5.61,
-          "chg_30d": -2.13,
-          "chg_365d": -20.83,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9130,8 +9130,8 @@
           "year_low": 21.34,
           "near_52h": 30.26,
           "near_52l": 12.42,
-          "chg_30d": 0.63,
-          "chg_365d": -18.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9150,8 +9150,8 @@
           "year_low": 18,
           "near_52h": 41.52,
           "near_52l": 16.94,
-          "chg_30d": 4.21,
-          "chg_365d": -25.62,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -9172,8 +9172,8 @@
           "year_low": 123.64,
           "near_52h": 1.75,
           "near_52l": 41.77,
-          "chg_30d": 26.5,
-          "chg_365d": 22.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9192,8 +9192,8 @@
           "year_low": 114.63,
           "near_52h": 21.56,
           "near_52l": 16.9,
-          "chg_30d": 9.01,
-          "chg_365d": -9.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9212,8 +9212,8 @@
           "year_low": 98.5,
           "near_52h": 3.09,
           "near_52l": 54.11,
-          "chg_30d": 19.95,
-          "chg_365d": 24.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9232,8 +9232,8 @@
           "year_low": 145.87,
           "near_52h": 3.54,
           "near_52l": 45.47,
-          "chg_30d": 13.48,
-          "chg_365d": 38.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9252,8 +9252,8 @@
           "year_low": 764.05,
           "near_52h": 7.94,
           "near_52l": 21.37,
-          "chg_30d": 2.8,
-          "chg_365d": 14.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -9274,8 +9274,8 @@
           "year_low": 55.51,
           "near_52h": 2.55,
           "near_52l": 78.17,
-          "chg_30d": 13.8,
-          "chg_365d": 73.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9294,8 +9294,8 @@
           "year_low": 21.34,
           "near_52h": 30.26,
           "near_52l": 12.42,
-          "chg_30d": 0.63,
-          "chg_365d": -18.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9314,8 +9314,8 @@
           "year_low": 28.32,
           "near_52h": 27.58,
           "near_52l": 5.61,
-          "chg_30d": -2.13,
-          "chg_365d": -20.83,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9334,8 +9334,8 @@
           "year_low": 18,
           "near_52h": 41.52,
           "near_52l": 16.94,
-          "chg_30d": 4.21,
-          "chg_365d": -25.62,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9354,8 +9354,8 @@
           "year_low": 933.9,
           "near_52h": 9.28,
           "near_52l": 20.98,
-          "chg_30d": 10.93,
-          "chg_365d": 16.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -9376,8 +9376,8 @@
           "year_low": 933.9,
           "near_52h": 9.28,
           "near_52l": 20.98,
-          "chg_30d": 10.93,
-          "chg_365d": 16.29,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9396,8 +9396,8 @@
           "year_low": 145.87,
           "near_52h": 3.54,
           "near_52l": 45.47,
-          "chg_30d": 13.48,
-          "chg_365d": 38.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9416,8 +9416,8 @@
           "year_low": 123.64,
           "near_52h": 1.75,
           "near_52l": 41.77,
-          "chg_30d": 26.5,
-          "chg_365d": 22.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9436,8 +9436,8 @@
           "year_low": 98.5,
           "near_52h": 3.09,
           "near_52l": 54.11,
-          "chg_30d": 19.95,
-          "chg_365d": 24.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9456,8 +9456,8 @@
           "year_low": 114.63,
           "near_52h": 21.56,
           "near_52l": 16.9,
-          "chg_30d": 9.01,
-          "chg_365d": -9.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -9478,8 +9478,8 @@
           "year_low": 98.5,
           "near_52h": 3.09,
           "near_52l": 54.11,
-          "chg_30d": 19.95,
-          "chg_365d": 24.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9498,8 +9498,8 @@
           "year_low": 114.63,
           "near_52h": 21.56,
           "near_52l": 16.9,
-          "chg_30d": 9.01,
-          "chg_365d": -9.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9518,8 +9518,8 @@
           "year_low": 123.64,
           "near_52h": 1.75,
           "near_52l": 41.77,
-          "chg_30d": 26.5,
-          "chg_365d": 22.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9538,8 +9538,8 @@
           "year_low": 145.87,
           "near_52h": 3.54,
           "near_52l": 45.47,
-          "chg_30d": 13.48,
-          "chg_365d": 38.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -9558,8 +9558,8 @@
           "year_low": 55.51,
           "near_52h": 2.55,
           "near_52l": 78.17,
-          "chg_30d": 13.8,
-          "chg_365d": 73.57,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -13600,8 +13600,8 @@
           "year_low": 2996,
           "near_52h": 46.16,
           "near_52l": 35.88,
-          "chg_30d": 5.6,
-          "chg_365d": -21.97,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13620,8 +13620,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13640,8 +13640,8 @@
           "year_low": 470.1,
           "near_52h": 134.51,
           "near_52l": 16.55,
-          "chg_30d": 1.38,
-          "chg_365d": -56.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13660,8 +13660,8 @@
           "year_low": 191.31,
           "near_52h": 29.62,
           "near_52l": 69.18,
-          "chg_30d": -1.18,
-          "chg_365d": 20.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13680,8 +13680,8 @@
           "year_low": 245.15,
           "near_52h": 41.92,
           "near_52l": 9.67,
-          "chg_30d": -17.38,
-          "chg_365d": -3.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13700,8 +13700,8 @@
           "year_low": 1570,
           "near_52h": 0.51,
           "near_52l": 176.24,
-          "chg_30d": 14.54,
-          "chg_365d": 153.98,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13720,8 +13720,8 @@
           "year_low": 208.63,
           "near_52h": 3.24,
           "near_52l": 84.3,
-          "chg_30d": 16.16,
-          "chg_365d": 45.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13740,8 +13740,8 @@
           "year_low": 783.85,
           "near_52h": 0.55,
           "near_52l": 153.12,
-          "chg_30d": 11.15,
-          "chg_365d": 126.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13760,8 +13760,8 @@
           "year_low": 287.2,
           "near_52h": 3.07,
           "near_52l": 45.13,
-          "chg_30d": 9.97,
-          "chg_365d": 36.3,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13780,8 +13780,8 @@
           "year_low": 236.63,
           "near_52h": 14.32,
           "near_52l": 47.07,
-          "chg_30d": -5.96,
-          "chg_365d": 40.24,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13800,8 +13800,8 @@
           "year_low": 2672.4,
           "near_52h": 94.9,
           "near_52l": 1.89,
-          "chg_30d": -15.77,
-          "chg_365d": -37.45,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13820,8 +13820,8 @@
           "year_low": 437.7,
           "near_52h": 1.53,
           "near_52l": 123.67,
-          "chg_30d": 8.78,
-          "chg_365d": 98.64,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13840,8 +13840,8 @@
           "year_low": 11500,
           "near_52h": 9.1,
           "near_52l": 93.09,
-          "chg_30d": 12.72,
-          "chg_365d": 31.49,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13860,8 +13860,8 @@
           "year_low": 1116.3,
           "near_52h": 10.59,
           "near_52l": 26.85,
-          "chg_30d": 6.35,
-          "chg_365d": -8.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13880,8 +13880,8 @@
           "year_low": 421,
           "near_52h": 45.34,
           "near_52l": 33.93,
-          "chg_30d": -0.76,
-          "chg_365d": 18.27,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13900,8 +13900,8 @@
           "year_low": 301.2,
           "near_52h": 25.29,
           "near_52l": 126.86,
-          "chg_30d": 18.53,
-          "chg_365d": 96.15,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13920,8 +13920,8 @@
           "year_low": 1057,
           "near_52h": 33.18,
           "near_52l": 36.23,
-          "chg_30d": -9.99,
-          "chg_365d": -14.58,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13940,8 +13940,8 @@
           "year_low": 2238.2,
           "near_52h": 24.31,
           "near_52l": 213.2,
-          "chg_30d": 28.66,
-          "chg_365d": 194.06,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13960,8 +13960,8 @@
           "year_low": 589,
           "near_52h": 4.38,
           "near_52l": 228.81,
-          "chg_30d": 6.31,
-          "chg_365d": 186.83,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -13980,8 +13980,8 @@
           "year_low": 409.1,
           "near_52h": 30.12,
           "near_52l": 32.44,
-          "chg_30d": -13.42,
-          "chg_365d": -4.84,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14000,8 +14000,8 @@
           "year_low": 132.3,
           "near_52h": 0.67,
           "near_52l": 92.89,
-          "chg_30d": 6.64,
-          "chg_365d": 41.9,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14020,8 +14020,8 @@
           "year_low": 5400.5,
           "near_52h": 31.31,
           "near_52l": 26.54,
-          "chg_30d": 6.73,
-          "chg_365d": 4.14,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14040,8 +14040,8 @@
           "year_low": 169.84,
           "near_52h": 15.98,
           "near_52l": 28.94,
-          "chg_30d": -0.23,
-          "chg_365d": 7.41,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14060,8 +14060,8 @@
           "year_low": 570.05,
           "near_52h": 23.18,
           "near_52l": 21.74,
-          "chg_30d": 14.25,
-          "chg_365d": -10.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14080,8 +14080,8 @@
           "year_low": 134.25,
           "near_52h": 38.93,
           "near_52l": 18.36,
-          "chg_30d": -3.7,
-          "chg_365d": 13.44,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14100,8 +14100,8 @@
           "year_low": 507.4,
           "near_52h": 26.56,
           "near_52l": 38.75,
-          "chg_30d": 5.76,
-          "chg_365d": 5.63,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14120,8 +14120,8 @@
           "year_low": 5440,
           "near_52h": 0,
           "near_52l": 103.11,
-          "chg_30d": 22.63,
-          "chg_365d": 91.42,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14140,8 +14140,8 @@
           "year_low": 364.65,
           "near_52h": 12.96,
           "near_52l": 27.22,
-          "chg_30d": 8.39,
-          "chg_365d": 14.66,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14160,8 +14160,8 @@
           "year_low": 710,
           "near_52h": 21.26,
           "near_52l": 236.83,
-          "chg_30d": 8.46,
-          "chg_365d": 189.32,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14180,8 +14180,8 @@
           "year_low": 344.45,
           "near_52h": 45.54,
           "near_52l": 35.43,
-          "chg_30d": 11.79,
-          "chg_365d": -27.09,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14200,8 +14200,8 @@
           "year_low": 1057.1,
           "near_52h": 4.35,
           "near_52l": 62.99,
-          "chg_30d": 20.6,
-          "chg_365d": 57.93,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14220,8 +14220,8 @@
           "year_low": 576.1,
           "near_52h": 8.63,
           "near_52l": 144.28,
-          "chg_30d": 23.33,
-          "chg_365d": 89.93,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14240,8 +14240,8 @@
           "year_low": 784,
           "near_52h": 14.79,
           "near_52l": 23.98,
-          "chg_30d": 6.14,
-          "chg_365d": -8.85,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14260,8 +14260,8 @@
           "year_low": 189.3,
           "near_52h": 58.57,
           "near_52l": 3.44,
-          "chg_30d": -9.2,
-          "chg_365d": -24.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14280,8 +14280,8 @@
           "year_low": 1272.6,
           "near_52h": 3.02,
           "near_52l": 58.57,
-          "chg_30d": 2.44,
-          "chg_365d": 33.22,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14300,8 +14300,8 @@
           "year_low": 1573.6,
           "near_52h": 2.54,
           "near_52l": 119.01,
-          "chg_30d": 8.74,
-          "chg_365d": 96.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14320,8 +14320,8 @@
           "year_low": 1353.85,
           "near_52h": 1.57,
           "near_52l": 80.23,
-          "chg_30d": 2.8,
-          "chg_365d": 68.4,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14340,8 +14340,8 @@
           "year_low": 50.8,
           "near_52h": 156.79,
           "near_52l": 0.81,
-          "chg_30d": -20.97,
-          "chg_365d": -60.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14360,8 +14360,8 @@
           "year_low": 361.2,
           "near_52h": 4.99,
           "near_52l": 40.37,
-          "chg_30d": 6.98,
-          "chg_365d": 7.72,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14380,8 +14380,8 @@
           "year_low": 436.55,
           "near_52h": 14.32,
           "near_52l": 29.13,
-          "chg_30d": 3.21,
-          "chg_365d": 1.77,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14400,8 +14400,8 @@
           "year_low": 1058.5,
           "near_52h": 58.6,
           "near_52l": 62.02,
-          "chg_30d": 8.37,
-          "chg_365d": 51.66,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14420,8 +14420,8 @@
           "year_low": 611.4,
           "near_52h": 16.09,
           "near_52l": 19.04,
-          "chg_30d": 2.22,
-          "chg_365d": -6.18,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14440,8 +14440,8 @@
           "year_low": 729.6,
           "near_52h": 6.74,
           "near_52l": 57.47,
-          "chg_30d": 4.43,
-          "chg_365d": 27.11,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14460,8 +14460,8 @@
           "year_low": 67.02,
           "near_52h": 70.53,
           "near_52l": 10.12,
-          "chg_30d": -5.38,
-          "chg_365d": -34.14,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14480,8 +14480,8 @@
           "year_low": 773.6,
           "near_52h": 49.06,
           "near_52l": 5.34,
-          "chg_30d": 0.98,
-          "chg_365d": -11.84,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14500,8 +14500,8 @@
           "year_low": 125.63,
           "near_52h": 36.36,
           "near_52l": 16.28,
-          "chg_30d": 2.89,
-          "chg_365d": -23.84,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14520,8 +14520,8 @@
           "year_low": 670,
           "near_52h": 41.88,
           "near_52l": 7.01,
-          "chg_30d": -1.54,
-          "chg_365d": -24.18,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14540,8 +14540,8 @@
           "year_low": 1251.3,
           "near_52h": 12.19,
           "near_52l": 30.3,
-          "chg_30d": 3.19,
-          "chg_365d": -0.15,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14560,8 +14560,8 @@
           "year_low": 365.3,
           "near_52h": 29.68,
           "near_52l": 13.82,
-          "chg_30d": -0.04,
-          "chg_365d": -20.26,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -14582,8 +14582,8 @@
           "year_low": 470.1,
           "near_52h": 134.51,
           "near_52l": 16.55,
-          "chg_30d": 1.38,
-          "chg_365d": -56.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14602,8 +14602,8 @@
           "year_low": 2996,
           "near_52h": 46.16,
           "near_52l": 35.88,
-          "chg_30d": 5.6,
-          "chg_365d": -21.97,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14622,8 +14622,8 @@
           "year_low": 783.85,
           "near_52h": 0.55,
           "near_52l": 153.12,
-          "chg_30d": 11.15,
-          "chg_365d": 126.52,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14642,8 +14642,8 @@
           "year_low": 236.63,
           "near_52h": 14.32,
           "near_52l": 47.07,
-          "chg_30d": -5.96,
-          "chg_365d": 40.24,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14662,8 +14662,8 @@
           "year_low": 421,
           "near_52h": 45.34,
           "near_52l": 33.93,
-          "chg_30d": -0.76,
-          "chg_365d": 18.27,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -14684,8 +14684,8 @@
           "year_low": 1058.5,
           "near_52h": 58.6,
           "near_52l": 62.02,
-          "chg_30d": 8.37,
-          "chg_365d": 51.66,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14704,8 +14704,8 @@
           "year_low": 570.05,
           "near_52h": 23.18,
           "near_52l": 21.74,
-          "chg_30d": 14.25,
-          "chg_365d": -10.34,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14724,8 +14724,8 @@
           "year_low": 50.8,
           "near_52h": 156.79,
           "near_52l": 0.81,
-          "chg_30d": -20.97,
-          "chg_365d": -60.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14744,8 +14744,8 @@
           "year_low": 208.63,
           "near_52h": 3.24,
           "near_52l": 84.3,
-          "chg_30d": 16.16,
-          "chg_365d": 45.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14764,8 +14764,8 @@
           "year_low": 1116.3,
           "near_52h": 10.59,
           "near_52l": 26.85,
-          "chg_30d": 6.35,
-          "chg_365d": -8.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -14786,8 +14786,8 @@
           "year_low": 2996,
           "near_52h": 46.16,
           "near_52l": 35.88,
-          "chg_30d": 5.6,
-          "chg_365d": -21.97,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14806,8 +14806,8 @@
           "year_low": 1086.7,
           "near_52h": 4.22,
           "near_52l": 129.23,
-          "chg_30d": 27.94,
-          "chg_365d": 83.16,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14826,8 +14826,8 @@
           "year_low": 470.1,
           "near_52h": 134.51,
           "near_52l": 16.55,
-          "chg_30d": 1.38,
-          "chg_365d": -56.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14846,8 +14846,8 @@
           "year_low": 191.31,
           "near_52h": 29.62,
           "near_52l": 69.18,
-          "chg_30d": -1.18,
-          "chg_365d": 20.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14866,8 +14866,8 @@
           "year_low": 245.15,
           "near_52h": 41.92,
           "near_52l": 9.67,
-          "chg_30d": -17.38,
-          "chg_365d": -3.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -14888,8 +14888,8 @@
           "year_low": 245.15,
           "near_52h": 41.92,
           "near_52l": 9.67,
-          "chg_30d": -17.38,
-          "chg_365d": -3.88,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14908,8 +14908,8 @@
           "year_low": 191.31,
           "near_52h": 29.62,
           "near_52l": 69.18,
-          "chg_30d": -1.18,
-          "chg_365d": 20.43,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14928,8 +14928,8 @@
           "year_low": 50.8,
           "near_52h": 156.79,
           "near_52l": 0.81,
-          "chg_30d": -20.97,
-          "chg_365d": -60.68,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14948,8 +14948,8 @@
           "year_low": 470.1,
           "near_52h": 134.51,
           "near_52l": 16.55,
-          "chg_30d": 1.38,
-          "chg_365d": -56.76,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         },
@@ -14968,8 +14968,8 @@
           "year_low": 208.63,
           "near_52h": 3.24,
           "near_52l": 84.3,
-          "chg_30d": 16.16,
-          "chg_365d": 45.55,
+          "chg_30d": 0,
+          "chg_365d": 0,
           "pe": 0,
           "delivery_pct": 0
         }
@@ -14979,127 +14979,127 @@
   "option_chain": {
     "NIFTY": {
       "symbol": "NIFTY",
-      "pcr_oi": 1.2815,
+      "pcr_oi": 1.2917,
       "pcr_vol": 1.0495,
       "signal": "Bullish",
       "max_pain": 25800,
-      "ce_oi_total": 2599459,
-      "pe_oi_total": 3331236,
+      "ce_oi_total": 2555076,
+      "pe_oi_total": 3300319,
       "top_ce": [
         {
           "strike": 26000,
-          "oi": 213689,
-          "chg_oi": 4065
+          "oi": 205463,
+          "chg_oi": -4161
         },
         {
           "strike": 26200,
-          "oi": 175045,
-          "chg_oi": 42212
-        },
-        {
-          "strike": 27000,
-          "oi": 158777,
-          "chg_oi": -87049
+          "oi": 174604,
+          "chg_oi": 41771
         },
         {
           "strike": 26500,
-          "oi": 150290,
-          "chg_oi": -28159
+          "oi": 147665,
+          "chg_oi": -30784
+        },
+        {
+          "strike": 27000,
+          "oi": 147587,
+          "chg_oi": -98239
         },
         {
           "strike": 26300,
-          "oi": 136020,
-          "chg_oi": 25963
+          "oi": 135251,
+          "chg_oi": 25194
         }
       ],
       "top_pe": [
         {
           "strike": 25700,
-          "oi": 243565,
-          "chg_oi": 116156
+          "oi": 239983,
+          "chg_oi": 112574
         },
         {
           "strike": 25000,
-          "oi": 212008,
-          "chg_oi": 25903
+          "oi": 212009,
+          "chg_oi": 25904
         },
         {
           "strike": 25500,
-          "oi": 193833,
-          "chg_oi": 51528
+          "oi": 192430,
+          "chg_oi": 50125
         },
         {
           "strike": 25800,
-          "oi": 183939,
-          "chg_oi": 115826
+          "oi": 182363,
+          "chg_oi": 114250
         },
         {
           "strike": 24500,
-          "oi": 177342,
-          "chg_oi": 28672
+          "oi": 174543,
+          "chg_oi": 25873
         }
       ]
     },
     "BANKNIFTY": {
       "symbol": "BANKNIFTY",
-      "pcr_oi": 0.9289,
+      "pcr_oi": 0.9297,
       "pcr_vol": 0.9583,
       "signal": "Neutral",
       "max_pain": 66000,
-      "ce_oi_total": 504853,
-      "pe_oi_total": 468957,
+      "ce_oi_total": 502738,
+      "pe_oi_total": 467386,
       "top_ce": [
         {
           "strike": 66000,
-          "oi": 57543,
-          "chg_oi": -292
+          "oi": 57410,
+          "chg_oi": -425
         },
         {
           "strike": 65000,
-          "oi": 40462,
-          "chg_oi": 139
+          "oi": 39738,
+          "chg_oi": -585
         },
         {
           "strike": 70000,
-          "oi": 38419,
-          "chg_oi": 72
+          "oi": 38431,
+          "chg_oi": 84
         },
         {
           "strike": 64000,
-          "oi": 28636,
-          "chg_oi": 1438
+          "oi": 28450,
+          "chg_oi": 1252
         },
         {
           "strike": 68000,
-          "oi": 24830,
-          "chg_oi": 2434
+          "oi": 24849,
+          "chg_oi": 2453
         }
       ],
       "top_pe": [
         {
           "strike": 65000,
-          "oi": 30500,
-          "chg_oi": -729
+          "oi": 30519,
+          "chg_oi": -710
         },
         {
           "strike": 60000,
-          "oi": 29098,
-          "chg_oi": -1039
+          "oi": 29016,
+          "chg_oi": -1121
         },
         {
           "strike": 66000,
-          "oi": 27815,
-          "chg_oi": -422
+          "oi": 27818,
+          "chg_oi": -419
         },
         {
           "strike": 64000,
-          "oi": 27749,
-          "chg_oi": -68
+          "oi": 27482,
+          "chg_oi": -335
         },
         {
           "strike": 62000,
-          "oi": 24513,
-          "chg_oi": 439
+          "oi": 24514,
+          "chg_oi": 440
         }
       ]
     }
@@ -15187,689 +15187,6 @@
       "week52_low": 328.2
     },
     {
-      "symbol": "CUBEINVIT",
-      "company": "Cube Highways Trust",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "14-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM"
-    },
-    {
-      "symbol": "SHAH",
-      "company": "Shah Metacorp Limited",
-      "subject": "Board Meeting - To consider Consolidation of equity shares and other business matters",
-      "ex_date": "14-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 2.55,
-      "pct": -1.92,
-      "pe": 15.81,
-      "week52_high": 5.82,
-      "week52_low": 2.2
-    },
-    {
-      "symbol": "BANKINDIA",
-      "company": "Bank of India",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "11-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 175.29,
-      "pct": 3.97,
-      "pe": 6.13,
-      "week52_high": 178.36,
-      "week52_low": 123.64
-    },
-    {
-      "symbol": "BANKINDIA",
-      "company": "Bank of India",
-      "subject": "Board Meeting - To consider Fund Raising",
-      "ex_date": "11-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 175.29,
-      "pct": 3.97,
-      "pe": 6.13,
-      "week52_high": 178.36,
-      "week52_low": 123.64
-    },
-    {
-      "symbol": "RMC",
-      "company": "RMC Switchgears Limited",
-      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
-      "ex_date": "11-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 188.27,
-      "pct": -2.95
-    },
-    {
-      "symbol": "RMC",
-      "company": "RMC Switchgears Limited",
-      "subject": "Board Meeting - To consider Fund Raising and other business matters",
-      "ex_date": "11-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 188.27,
-      "pct": -2.95
-    },
-    {
-      "symbol": "AFSL",
-      "company": "Abans Financial Services Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 201.02,
-      "pct": 0.01
-    },
-    {
-      "symbol": "AFSL",
-      "company": "Abans Financial Services Limited",
-      "subject": "Board Meeting - To consider Fund Raising",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 201.02,
-      "pct": 0.01
-    },
-    {
-      "symbol": "GALAXYSURF",
-      "company": "Galaxy Surfactants Limited",
-      "subject": "Board Meeting - to consider Stock split.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 2274.3,
-      "pct": 1.8
-    },
-    {
-      "symbol": "GALAXYSURF",
-      "company": "Galaxy Surfactants Limited",
-      "subject": "Board Meeting - To consider stock split of equity shares",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 2274.3,
-      "pct": 1.8
-    },
-    {
-      "symbol": "HDBFS",
-      "company": "HDB Financial Services Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 502.0,
-      "pct": -1.85
-    },
-    {
-      "symbol": "ORICONENT",
-      "company": "Oricon Enterprises Limited",
-      "subject": "Board Meeting - to consider Buyback.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 58.99,
-      "pct": 5.28
-    },
-    {
-      "symbol": "ORICONENT",
-      "company": "Oricon Enterprises Limited",
-      "subject": "Board Meeting - To consider buyback for equity shares",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 58.99,
-      "pct": 5.28
-    },
-    {
-      "symbol": "PARIN",
-      "company": "Parin Enterprises Limited",
-      "subject": "Board Meeting - to consider Bonus.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 660.1,
-      "pct": 2.45
-    },
-    {
-      "symbol": "PARIN",
-      "company": "Parin Enterprises Limited",
-      "subject": "Board Meeting - To consider bonus",
-      "ex_date": "10-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 660.1,
-      "pct": 2.45
-    },
-    {
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 3.22,
-      "pct": 1.9
-    },
-    {
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limited",
-      "subject": "Board Meeting - To consider Fund Raising",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 3.22,
-      "pct": 1.9
-    },
-    {
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 219.11,
-      "pct": 4.02
-    },
-    {
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "subject": "Board Meeting - To consider and if thought fit, to approve the proposal for raising of funds by way of issue of eligible Securities of the Bank",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 219.11,
-      "pct": 4.02
-    },
-    {
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 27.82,
-      "pct": 0.72
-    },
-    {
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "subject": "Board Meeting - To consider Fund Raising and other business matters",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 27.82,
-      "pct": 0.72
-    },
-    {
-      "symbol": "UPL",
-      "company": "UPL Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "08-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 556.1,
-      "pct": 0.02
-    },
-    {
-      "symbol": "UPL",
-      "company": "UPL Limited",
-      "subject": "Board Meeting - Board Meeting Intimation for UPL Limited to be held on, Tuesday, December 8, 2026 for issuance of equity shares or any other eligible securities of the Company,",
-      "ex_date": "08-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 556.1,
-      "pct": 0.02
-    },
-    {
-      "symbol": "CAMLINFINE",
-      "company": "Camlin Fine Sciences Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 72.24,
-      "pct": 1.78
-    },
-    {
-      "symbol": "CAMLINFINE",
-      "company": "Camlin Fine Sciences Limited",
-      "subject": "Board Meeting - To consider Fund Raising by way of issue of any debt securities of the Company subject to regulatory/ statutory and other approvals, as may be required.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 72.24,
-      "pct": 1.78
-    },
-    {
-      "symbol": "FORTIS",
-      "company": "Fortis Healthcare Limited",
-      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 871.0,
-      "pct": 1.22
-    },
-    {
-      "symbol": "FORTIS",
-      "company": "Fortis Healthcare Limited",
-      "subject": "Board Meeting - To consider and approve the Proposal(s) for raising of funds and Issuance of Postal Ballot Notice.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 871.0,
-      "pct": 1.22
-    },
-    {
-      "symbol": "HILTON",
-      "company": "Hilton Metal Forging Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 19.04,
-      "pct": 12.07
-    },
-    {
-      "symbol": "HILTON",
-      "company": "Hilton Metal Forging Limited",
-      "subject": "Board Meeting - To consider Fund Raising",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 19.04,
-      "pct": 12.07
-    },
-    {
-      "symbol": "MUFIN",
-      "company": "Mufin Green Finance Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 128.24,
-      "pct": -0.95
-    },
-    {
-      "symbol": "MUFIN",
-      "company": "Mufin Green Finance Limited",
-      "subject": "Board Meeting - To consider Fund Raising by issuance of listed, secured/unsecured, non-convertible debentures on private placement basis or any other eligible instruments throu",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 128.24,
-      "pct": -0.95
-    },
-    {
-      "symbol": "PRAXIS",
-      "company": "Praxis Home Retail Limited",
-      "subject": "Announcement - Praxis Home Retail Limited has informed the Exchange regarding outcome of Committee of Directors meeting held on December 07, 2026 to approve allotment of shares pursuant to Rights Issue.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 4.98,
-      "pct": 0.61
-    },
-    {
-      "symbol": "EXCELSOFT",
-      "company": "Excelsoft Technologies Limited",
-      "subject": "Announcement - Excelsoft Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 76.88,
-      "pct": 2.53
-    },
-    {
-      "symbol": "HILTON",
-      "company": "Hilton Metal Forging Limited",
-      "subject": "Announcement - Hilton Metal Forging Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 19.04,
-      "pct": 12.07
-    },
-    {
-      "symbol": "CAMLINFINE",
-      "company": "Camlin Fine Sciences Limited",
-      "subject": "Announcement - Camlin Fine Sciences Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 72.24,
-      "pct": 1.78
-    },
-    {
-      "symbol": "AUBANK",
-      "company": "AU Small Finance Bank Limited",
-      "subject": "Announcement - We wish to inform that pursuant to the approval accorded by the Board of Directors of the Bank (the  Board ), at its meeting held on April 27, 2026 and the special resolution passed by the Shareholders of the Bank on Sep",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 992.25,
-      "ltp": 971.8,
-      "pct": 0.91
-    },
-    {
-      "symbol": "MAHESHWARI",
-      "company": "Maheshwari Logistics Limited",
-      "subject": "Announcement - Maheshwari Logistics Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 73.99,
-      "pct": -0.31
-    },
-    {
-      "symbol": "CHEMPLASTS",
-      "company": "Chemplast Sanmar Limited",
-      "subject": "Announcement - Chemplast Sanmar Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026 - Acquisition",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 299.6,
-      "pct": 9.82
-    },
-    {
-      "symbol": "CHEMPLASTS",
-      "company": "Chemplast Sanmar Limited",
-      "subject": "Announcement - Chemplast Sanmar Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026 -Slump Sale.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 299.6,
-      "pct": 9.82
-    },
-    {
-      "symbol": "FORTIS",
-      "company": "Fortis Healthcare Limited",
-      "subject": "Announcement - Fortis Healthcare Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 871.0,
-      "pct": 1.22
-    },
-    {
-      "symbol": "TAKE",
-      "company": "TAKE Limited",
-      "subject": "Announcement - TAKE Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 13.42,
-      "pct": -4.82
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "company": "Zydus Lifesciences Limited",
-      "subject": "Announcement - Zydus Lifesciences Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Zydus to acquire global rights to Richter's romiplostim biosimilar, strengthening its global biosimilars por",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 1205.0,
-      "pct": 1.43
-    },
-    {
-      "symbol": "PGHH",
-      "company": "Procter & Gamble Hygiene and Health Care Limited",
-      "subject": "Announcement - Procter & Gamble Hygiene and Health Care Limited has informed the Exchange regarding Outcome of Board Meeting held on December 07, 2026.",
-      "ex_date": "07-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 7060.5,
-      "pct": -0.68
-    },
-    {
-      "symbol": "ALLDIGI",
-      "company": "Alldigi Tech Limited",
-      "subject": "Announcement - Alldigi Tech Limited has informed the Exchange that Record date for the purpose of Buyback  is 10-Dec-2026.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "10-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 869.8,
-      "pct": 4.01
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "company": "AYM Syntex Limited",
-      "subject": "Announcement - Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex Limited (''Transferee Company'') and their respective s",
-      "ex_date": "18-Dec-2026",
-      "record_date": "18-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 249.7,
-      "pct": -1.65
-    },
-    {
-      "symbol": "AYMSYNTEX",
-      "company": "AYM Syntex Limited",
-      "subject": "Announcement - AYM Syntex Limited has informed the Exchange regarding 'Record Date fixed for Friday, December 18, 2026 pertaining to the Scheme of Amalgamation of Mandawewala Enterprises Limited (''Transferor Company'') with AYM Syntex",
-      "ex_date": "18-Dec-2026",
-      "record_date": "18-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 249.7,
-      "pct": -1.65
-    },
-    {
-      "symbol": "SUKHJITS",
-      "company": "Sukhjit Starch & Chemicals Limited",
-      "subject": "Announcement - Sukhjit Starch & Chemicals Limited has informed the Exchange that Record date for the purpose of Buyback  is 08-Dec-2026.",
-      "ex_date": "08-Dec-2026",
-      "record_date": "08-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 191,
-      "pct": 1.3,
-      "pe": 13.05,
-      "week52_high": 231.1,
-      "week52_low": 135.8
-    },
-    {
-      "symbol": "SUKHJITS",
-      "company": "Sukhjit Starch & Chemicals Limited",
-      "subject": "Announcement - that the Board of Directors at its meeting held today i.e. Wednesday, December 02, 2026 has inter-alia approved the proposal for buyback of up to 18,00,000 (Eighteen Lakhs) fully paid-up equity shares of the Company havi",
-      "ex_date": "08-Dec-2026",
-      "record_date": "08-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 191,
-      "pct": 1.3,
-      "pe": 13.05,
-      "week52_high": 231.1,
-      "week52_low": 135.8
-    },
-    {
-      "symbol": "STEELCITY",
-      "company": "Steel City Securities Limited",
-      "subject": "Announcement - Steel City Securities Limited has informed the Exchange that Record date for the purpose of Dividend  is 09-Dec-2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "09-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 88.3,
-      "pct": 2.33,
-      "pe": 7.19,
-      "week52_high": 101.85,
-      "week52_low": 71.26
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "company": "Bosch Limited",
-      "subject": "Announcement - Bosch Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 23-Dec-2026.",
-      "ex_date": "23-Dec-2026",
-      "record_date": "23-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 56300.0,
-      "pct": 4.27
-    },
-    {
-      "symbol": "PATANJALI",
-      "company": "Patanjali Foods Limited",
-      "subject": "Announcement - Patanjali Foods Limited has informed the Exchange that Record date for the purpose of 2nd Interim Dividend for the F.Y. 26-27 is December 11, 2026.",
-      "ex_date": "11-Dec-2026",
-      "record_date": "11-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 400.8,
-      "pct": 1.98,
-      "pe": 21.71,
-      "week52_high": 582.35,
-      "week52_low": 328.2
-    },
-    {
-      "symbol": "KAPSTON",
-      "company": "Kapston Services Limited",
-      "subject": "Announcement - Kapston Services Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 10-Dec-2026.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "10-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 697,
-      "pct": 10.14,
-      "pe": 60.48,
-      "week52_high": 713.35,
-      "week52_low": 172
-    },
-    {
-      "symbol": "SPAL",
-      "company": "S. P. Apparels Limited",
-      "subject": "Announcement - S. P. Apparels Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 10-Dec-2026.",
-      "ex_date": "10-Dec-2026",
-      "record_date": "10-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 995,
-      "pct": 3.14,
-      "pe": 22.56,
-      "week52_high": 1221.9,
-      "week52_low": 600
-    },
-    {
       "symbol": "SUKHJITS",
       "company": "Sukhjit Starch & Chemicals Ltd",
       "subject": "Buy Back of Shares",
@@ -15906,8 +15223,11 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "ltp": 869.8,
-      "pct": 4.01
+      "ltp": 869.95,
+      "pct": 4.03,
+      "pe": 13.5,
+      "week52_high": 1000,
+      "week52_low": 700
     },
     {
       "symbol": "SPAL",
@@ -15946,8 +15266,11 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "ltp": 185.16,
-      "pct": 4.71
+      "ltp": 184.1,
+      "pct": 4.11,
+      "pe": 0.0,
+      "week52_high": 314.9,
+      "week52_low": 149.8
     },
     {
       "symbol": "HINDWAREAP",
@@ -15959,8 +15282,11 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "ltp": 185.16,
-      "pct": 4.71
+      "ltp": 184.1,
+      "pct": 4.11,
+      "pe": 0.0,
+      "week52_high": 314.9,
+      "week52_low": 149.8
     },
     {
       "symbol": "JOJO",
@@ -16032,65 +15358,65 @@
   "feed_health": {
     "MCX_DRV": {
       "status": "ok",
-      "last_attempt": "2026-12-07T17:42:45.333776",
+      "last_attempt": "2026-12-08T04:46:17.038369",
       "last_count": 4,
-      "last_success": "2026-12-07T17:42:45.333776",
+      "last_success": "2026-12-08T04:46:17.038369",
       "message": ""
     },
     "NSE_CA": {
       "status": "ok",
-      "last_attempt": "2026-12-06T20:15:34.372619",
+      "last_attempt": "2026-12-07T21:00:36.756013",
       "last_count": 5,
-      "last_success": "2026-12-06T20:15:34.372619",
+      "last_success": "2026-12-07T21:00:36.756013",
       "message": ""
     },
     "NSE_BM": {
       "status": "ok",
-      "last_attempt": "2026-12-06T20:15:35.528499",
-      "last_count": 23,
-      "last_success": "2026-12-06T20:15:35.528499",
+      "last_attempt": "2026-12-07T21:00:37.353808",
+      "last_count": 33,
+      "last_success": "2026-12-07T21:00:37.353808",
       "message": ""
     },
     "NSE_ANN": {
       "status": "ok",
-      "last_attempt": "2026-12-06T20:16:06.143828",
-      "last_count": 10,
-      "last_success": "2026-12-06T20:16:06.143828",
+      "last_attempt": "2026-12-07T21:00:49.239225",
+      "last_count": 22,
+      "last_success": "2026-12-07T21:00:49.239225",
       "message": ""
     },
     "NSE_ER": {
       "status": "ok",
-      "last_attempt": "2026-12-06T20:16:16.860005",
-      "last_count": 1,
-      "last_success": "2026-12-06T20:16:16.860005",
+      "last_attempt": "2026-12-07T21:00:50.567760",
+      "last_count": 2,
+      "last_success": "2026-12-07T21:00:50.567760",
       "message": ""
     },
     "BSE_CA": {
       "status": "ok",
-      "last_attempt": "2026-12-06T20:16:21.313657",
-      "last_count": 11,
-      "last_success": "2026-12-06T20:16:21.313657",
+      "last_attempt": "2026-12-07T21:00:52.993379",
+      "last_count": 13,
+      "last_success": "2026-12-07T21:00:52.993379",
       "message": ""
     },
     "DIV_CSV": {
       "status": "no-data",
-      "last_attempt": "2026-12-06T20:16:21.313657",
+      "last_attempt": "2026-12-07T21:00:52.993943",
       "last_count": 0,
       "last_success": "",
       "message": ""
     },
     "NSE_ETF": {
       "status": "ok",
-      "last_attempt": "2026-12-07T17:42:45.224225",
+      "last_attempt": "2026-12-08T04:46:16.988266",
       "last_count": 4,
-      "last_success": "2026-12-07T17:42:45.224225",
+      "last_success": "2026-12-08T04:46:16.988266",
       "message": ""
     },
     "NSE_SECT": {
       "status": "ok",
-      "last_attempt": "2026-12-07T17:43:25.516033",
+      "last_attempt": "2026-12-08T04:46:48.722929",
       "last_count": 16,
-      "last_success": "2026-12-07T17:43:25.516033",
+      "last_success": "2026-12-08T04:46:48.722929",
       "message": ""
     }
   },
