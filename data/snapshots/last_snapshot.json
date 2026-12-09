@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-09 21:00:20 IST",
+  "timestamp": "2026-12-09T21:03:00.348778",
   "fii_dii": {
-    "timestamp": "2026-12-09T21:00:23.372136",
+    "timestamp": "2026-12-09T21:03:02.624782",
     "date": "09-Dec-2026",
     "fii": {
       "buy": 21051.96,
@@ -377,40 +377,40 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3831.6,
-      "pct": 1.28
+      "last": 3830.3,
+      "pct": 1.24
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.647,
-      "pct": 1.76
+      "last": 3.643,
+      "pct": 1.65
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 46.375,
-      "pct": 1.51
+      "last": 46.29,
+      "pct": 1.33
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 83.04,
-      "pct": -0.13
+      "last": 83.01,
+      "pct": -0.17
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7254.36,
-      "pct": -1.98
+      "last": 7249.63,
+      "pct": -2.05
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24031.18,
-      "pct": -2.66
+      "last": 24008.252,
+      "pct": -2.76
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 50733.6,
-      "pct": -1.02
+      "last": 50695.84,
+      "pct": -1.1
     },
     "NIKKEI": {
       "symbol": "^N225",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 11014.43,
-      "pct": 0.83
+      "last": 11017.16,
+      "pct": 0.85
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 31.66,
+      "score": 31.4,
       "rating": "fear",
       "previous_close": 30.6857142857143,
-      "timestamp": "2026-12-09T15:26:47+00:00"
+      "timestamp": "2026-12-09T15:31:53+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 104.601,
+        "last": 104.598,
         "pct": -0.29
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.84,
-        "pct": -3.04
+        "last": 88.87,
+        "pct": -3.01
       }
     }
   },
@@ -15920,9 +15920,9 @@
   "feed_health": {
     "MCX_DRV": {
       "status": "ok",
-      "last_attempt": "2026-12-09T20:18:48.897752",
+      "last_attempt": "2026-12-09T21:03:13.972491",
       "last_count": 4,
-      "last_success": "2026-12-09T20:18:48.897752",
+      "last_success": "2026-12-09T21:03:13.972491",
       "message": ""
     },
     "NSE_CA": {
@@ -15969,16 +15969,16 @@
     },
     "NSE_ETF": {
       "status": "ok",
-      "last_attempt": "2026-12-09T20:18:48.794446",
+      "last_attempt": "2026-12-09T21:03:13.680081",
       "last_count": 4,
-      "last_success": "2026-12-09T20:18:48.794446",
+      "last_success": "2026-12-09T21:03:13.680081",
       "message": ""
     },
     "NSE_SECT": {
       "status": "ok",
-      "last_attempt": "2026-12-09T20:19:21.818449",
+      "last_attempt": "2026-12-09T21:03:46.749144",
       "last_count": 16,
-      "last_success": "2026-12-09T20:19:21.818449",
+      "last_success": "2026-12-09T21:03:46.749144",
       "message": ""
     }
   },
