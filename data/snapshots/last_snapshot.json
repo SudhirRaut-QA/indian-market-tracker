@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-09T21:03:00.348778",
+  "timestamp": "2026-12-10 05:52:13 IST",
   "fii_dii": {
-    "timestamp": "2026-12-09T21:03:02.624782",
+    "timestamp": "2026-12-10T05:52:16.364380",
     "date": "09-Dec-2026",
     "fii": {
       "buy": 21051.96,
@@ -31,8 +31,8 @@
       "unchanged": "0"
     },
     "NIFTY NEXT 50": {
-      "last": 73689.55,
-      "change": -83.7,
+      "last": 73678.75,
+      "change": -94.5,
       "pct": -0.11,
       "open": 73722.3,
       "high": 73891.8,
@@ -79,8 +79,8 @@
       "unchanged": "2"
     },
     "INDIA VIX": {
-      "last": 14.44,
-      "change": 0.01,
+      "last": 14.45,
+      "change": 0.02,
       "pct": 0.06,
       "open": 14.43,
       "high": 14.78,
@@ -91,8 +91,8 @@
       "unchanged": 0
     },
     "NIFTY SMALLCAP 50": {
-      "last": 10246.15,
-      "change": 69.45,
+      "last": 10243.7,
+      "change": 67,
       "pct": 0.68,
       "open": 10197.55,
       "high": 10289.9,
@@ -115,8 +115,8 @@
       "unchanged": "0"
     },
     "NIFTY FMCG": {
-      "last": 49262.65,
-      "change": -412.95,
+      "last": 49261.8,
+      "change": -413.8,
       "pct": -0.83,
       "open": 49672.8,
       "high": 49684.5,
@@ -139,8 +139,8 @@
       "unchanged": "1"
     },
     "NIFTY METAL": {
-      "last": 11939.25,
-      "change": -59.95,
+      "last": 11938.5,
+      "change": -60.7,
       "pct": -0.5,
       "open": 11990.5,
       "high": 12040.2,
@@ -151,8 +151,8 @@
       "unchanged": "0"
     },
     "NIFTY PHARMA": {
-      "last": 30390.9,
-      "change": 85.95,
+      "last": 30392.1,
+      "change": 87.15,
       "pct": 0.28,
       "open": 30350.85,
       "high": 30403.85,
@@ -163,8 +163,8 @@
       "unchanged": "0"
     },
     "NIFTY PSU BANK": {
-      "last": 9798.75,
-      "change": 131.25,
+      "last": 9798.65,
+      "change": 131.15,
       "pct": 1.36,
       "open": 9681.35,
       "high": 9865.55,
@@ -175,8 +175,8 @@
       "unchanged": "0"
     },
     "NIFTY REALTY": {
-      "last": 942.15,
-      "change": -11.8,
+      "last": 942.05,
+      "change": -11.9,
       "pct": -1.24,
       "open": 951.75,
       "high": 957.7,
@@ -187,8 +187,8 @@
       "unchanged": "0"
     },
     "NIFTY OIL & GAS": {
-      "last": 11371.9,
-      "change": -29.2,
+      "last": 11366.9,
+      "change": -34.2,
       "pct": -0.26,
       "open": 11377.65,
       "high": 11400.9,
@@ -223,8 +223,8 @@
       "unchanged": "0"
     },
     "NIFTY HIGH BETA 50": {
-      "last": 4365.1,
-      "change": -2.55,
+      "last": 4365,
+      "change": -2.65,
       "pct": -0.26,
       "open": 4367.7,
       "high": 4402.55,
@@ -235,8 +235,8 @@
       "unchanged": "0"
     },
     "NIFTY COMMODITIES": {
-      "last": 9329.8,
-      "change": -59.55,
+      "last": 9328.8,
+      "change": -60.55,
       "pct": -0.63,
       "open": 9383.5,
       "high": 9392.95,
@@ -247,8 +247,8 @@
       "unchanged": "0"
     },
     "NIFTY ENERGY": {
-      "last": 36955.85,
-      "change": -212.15,
+      "last": 36945,
+      "change": -223,
       "pct": -0.57,
       "open": 37093.05,
       "high": 37263.2,
@@ -259,8 +259,8 @@
       "unchanged": "0"
     },
     "NIFTY INDIA DEFENCE": {
-      "last": 9741.8,
-      "change": -42.25,
+      "last": 9739.1,
+      "change": -44.95,
       "pct": -0.43,
       "open": 9777.85,
       "high": 9926.25,
@@ -273,7 +273,7 @@
   },
   "market_status": {
     "Capital Market": {
-      "status": "Closed",
+      "status": "Open",
       "trade_date": "09-Dec-2026 15:40",
       "index": "NIFTY 50",
       "last": 25963.35,
@@ -281,8 +281,8 @@
       "pct": 0.11
     },
     "Currency": {
-      "status": "Closed",
-      "trade_date": "09-Dec-2026",
+      "status": "Open",
+      "trade_date": "10-Dec-2026",
       "index": "",
       "last": "",
       "variation": "",
@@ -290,15 +290,15 @@
     },
     "Commodity": {
       "status": "Open",
-      "trade_date": "09-Dec-2026",
+      "trade_date": "10-Dec-2026",
       "index": "",
       "last": "",
       "variation": "",
       "pct": ""
     },
     "Debt": {
-      "status": "Closed",
-      "trade_date": "09-Dec-2026",
+      "status": "Open",
+      "trade_date": "10-Dec-2026",
       "index": "",
       "last": "",
       "variation": "",
@@ -308,13 +308,13 @@
       "status": "",
       "trade_date": "",
       "index": "NIFTY50 USD",
-      "last": 9721,
+      "last": 9721.14,
       "variation": 0,
       "pct": 0.11
     },
     "currencyfuture": {
-      "status": "Closed",
-      "trade_date": "09-Dec-2026",
+      "status": "Open",
+      "trade_date": "10-Dec-2026",
       "index": "",
       "last": "92.8150",
       "variation": "",
@@ -377,74 +377,74 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3830.3,
-      "pct": 1.24
+      "last": 3848.4,
+      "pct": 1.72
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.643,
-      "pct": 1.65
+      "last": 3.691,
+      "pct": 2.99
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 46.29,
-      "pct": 1.33
+      "last": 47.03,
+      "pct": 2.95
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 83.01,
-      "pct": -0.17
+      "last": 82.28,
+      "pct": -1.05
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7249.63,
-      "pct": -2.05
+      "last": 7258.07,
+      "pct": -1.93
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24008.252,
-      "pct": -2.76
+      "last": 24063.383,
+      "pct": -2.53
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 50695.84,
-      "pct": -1.1
+      "last": 50735.17,
+      "pct": -1.02
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 60012.33,
-      "pct": -2.59
+      "last": 60241.93,
+      "pct": 0.5
     },
     "HANG SENG": {
       "symbol": "^HSI",
-      "last": 22443.29,
-      "pct": -0.97
+      "last": 22552.78,
+      "pct": -0.49
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 11017.16,
-      "pct": 0.85
+      "last": 10951.7,
+      "pct": 0.25
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 31.4,
+      "score": 28.83,
       "rating": "fear",
       "previous_close": 30.6857142857143,
-      "timestamp": "2026-12-09T15:31:53+00:00"
+      "timestamp": "2026-12-09T23:59:43+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 104.598,
-        "pct": -0.29
+        "last": 104.583,
+        "pct": -0.3
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.87,
-        "pct": -3.01
+        "last": 88.2,
+        "pct": -3.74
       }
     }
   },
@@ -15127,20 +15127,36 @@
   "preopen": null,
   "corporate_actions": [
     {
-      "symbol": "STEELCITY",
-      "company": "Steel City Securities Limited",
-      "subject": "Interim Dividend - Re 1 Per Share",
-      "ex_date": "09-Dec-2026",
-      "record_date": "09-Dec-2026",
+      "symbol": "SPAL",
+      "company": "S. P. Apparels Limited",
+      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
       "bc_start": "-",
       "bc_end": "-",
       "source": "NSE",
       "offer_price": 0.0,
-      "ltp": 84.82,
-      "pct": -1.15,
-      "pe": 7.24,
-      "week52_high": 101.85,
-      "week52_low": 71.26
+      "ltp": 990,
+      "pct": -0.7,
+      "pe": 23.31,
+      "week52_high": 244.38,
+      "week52_low": 120
+    },
+    {
+      "symbol": "KAPSTON",
+      "company": "Kapston Services Limited",
+      "subject": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
+      "ex_date": "10-Dec-2026",
+      "record_date": "10-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 689.5,
+      "pct": 2.79,
+      "pe": 64.11,
+      "week52_high": 142.67,
+      "week52_low": 34.4
     },
     {
       "symbol": "ALLDIGI",
@@ -15159,36 +15175,20 @@
       "week52_low": 700
     },
     {
-      "symbol": "SPAL",
-      "company": "S. P. Apparels Limited",
-      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
-      "ex_date": "10-Dec-2026",
-      "record_date": "10-Dec-2026",
+      "symbol": "MLKFOOD",
+      "company": "Milkfood Limited",
+      "subject": "Interim Dividend - Rs 1.25 Per Share",
+      "ex_date": "11-Dec-2026",
+      "record_date": "11-Dec-2026",
       "bc_start": "-",
       "bc_end": "-",
-      "source": "NSE",
+      "source": "BSE+NSE",
       "offer_price": 0.0,
-      "ltp": 990,
-      "pct": -0.7,
-      "pe": 23.31,
-      "week52_high": 1221.9,
-      "week52_low": 600
-    },
-    {
-      "symbol": "KAPSTON",
-      "company": "Kapston Services Limited",
-      "subject": "Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share",
-      "ex_date": "10-Dec-2026",
-      "record_date": "10-Dec-2026",
-      "bc_start": "-",
-      "bc_end": "-",
-      "source": "NSE",
-      "offer_price": 0.0,
-      "ltp": 689.5,
-      "pct": 2.79,
-      "pe": 64.11,
-      "week52_high": 713.35,
-      "week52_low": 172
+      "ltp": 130,
+      "pct": 2.57,
+      "pe": 0.0,
+      "week52_high": 135.53,
+      "week52_low": 71.02
     },
     {
       "symbol": "PATANJALI",
@@ -15207,6 +15207,17 @@
       "week52_low": 328.2
     },
     {
+      "symbol": "883GS2041",
+      "company": "GOVERNMENT OF INDIA",
+      "subject": "Interest Payment",
+      "ex_date": "11-Dec-2026",
+      "record_date": "11-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0
+    },
+    {
       "symbol": "HINDWAREAP",
       "company": "Hindware Home Innovation Limited",
       "subject": "Merger / Demerger",
@@ -15219,35 +15230,8 @@
       "ltp": 189.75,
       "pct": 0.66,
       "pe": 0.0,
-      "week52_high": 301.4,
+      "week52_high": 293.8,
       "week52_low": 149.8
-    },
-    {
-      "symbol": "MLKFOOD",
-      "company": "Milkfood Limited",
-      "subject": "Interim Dividend - Rs 1.25 Per Share",
-      "ex_date": "11-Dec-2026",
-      "record_date": "11-Dec-2026",
-      "bc_start": "-",
-      "bc_end": "-",
-      "source": "BSE+NSE",
-      "offer_price": 0.0,
-      "ltp": 130,
-      "pct": 2.57,
-      "pe": 0.0,
-      "week52_high": 135.53,
-      "week52_low": 71.02
-    },
-    {
-      "symbol": "883GS2041",
-      "company": "GOVERNMENT OF INDIA",
-      "subject": "Interest Payment",
-      "ex_date": "11-Dec-2026",
-      "record_date": "11-Dec-2026",
-      "bc_start": "-",
-      "bc_end": "-",
-      "source": "NSE",
-      "offer_price": 0.0
     },
     {
       "symbol": "CUBEINVIT",
@@ -15273,6 +15257,30 @@
       "pe": 15.75,
       "week52_high": 5.82,
       "week52_low": 2.2
+    },
+    {
+      "symbol": "PFOCUS",
+      "company": "Prime Focus Limited",
+      "subject": "Board Meeting - to consider and approve Increase in authorised capital/Bonus.",
+      "ex_date": "12-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 235.07,
+      "pct": -4.37
+    },
+    {
+      "symbol": "PFOCUS",
+      "company": "Prime Focus Limited",
+      "subject": "Board Meeting - Board Meeting Intimation for Notice of Board Meeting to be held on December 12, 2026",
+      "ex_date": "12-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 235.07,
+      "pct": -4.37
     },
     {
       "symbol": "BANKINDIA",
@@ -15477,180 +15485,6 @@
       "pct": -0.14
     },
     {
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 3.34,
-      "pct": 1.83
-    },
-    {
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limited",
-      "subject": "Board Meeting - To consider Fund Raising",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 3.34,
-      "pct": 1.83
-    },
-    {
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "subject": "Board Meeting - to consider Fund raising.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 218.53,
-      "pct": 1.29
-    },
-    {
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "subject": "Board Meeting - To consider and if thought fit, to approve the proposal for raising of funds by way of issue of eligible Securities of the Bank",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 218.53,
-      "pct": 1.29
-    },
-    {
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 28.17,
-      "pct": 1.22
-    },
-    {
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "subject": "Board Meeting - To consider Fund Raising and other business matters",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-BM",
-      "ltp": 28.17,
-      "pct": 1.22
-    },
-    {
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "subject": "Announcement - DCB Bank Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 218.53,
-      "pct": 1.29
-    },
-    {
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "subject": "Announcement - Le Merite Exports Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 28.17,
-      "pct": 1.22
-    },
-    {
-      "symbol": "KRISHNADEF",
-      "company": "Krishna Defence and Allied Industries Limited",
-      "subject": "Announcement - Krishna Defence And Allied Industries Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 1523.0,
-      "pct": -0.7
-    },
-    {
-      "symbol": "TALWALKARS",
-      "company": "Talwalkars Better Value Fitness Limited",
-      "subject": "Announcement - Talwalkars Better Value Fitness Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0
-    },
-    {
-      "symbol": "HFCL",
-      "company": "HFCL Limited",
-      "subject": "Announcement - HFCL Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026 on Scheme of Arrangement between HFCL Limited and HFCL Connectivity Systems Limited, a wholly owned subsidiary of the Co",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 181.34,
-      "pct": 5.0
-    },
-    {
-      "symbol": "HFCL",
-      "company": "HFCL Limited",
-      "subject": "Announcement - HFCL Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"HFCL Board Approves Demerger of EPC and System Integration Business into HFCL Connectivity Systems Limited, Creating Two F",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 181.34,
-      "pct": 5.0
-    },
-    {
-      "symbol": "SONATSOFTW",
-      "company": "Sonata Software Limited",
-      "subject": "Announcement - Sonata Software Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 240.28,
-      "pct": 4.99
-    },
-    {
-      "symbol": "CPPLUS",
-      "company": "Aditya Infotech Limited",
-      "subject": "Announcement - Aditya Infotech Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "NSE-ANN",
-      "offer_price": 0.0,
-      "ltp": 4528.5,
-      "pct": 0.09
-    },
-    {
       "symbol": "ALLDIGI",
       "company": "Alldigi Tech Limited",
       "subject": "Announcement - Alldigi Tech Limited has informed the Exchange that Record date for the purpose of Buyback  is 10-Dec-2026.",
@@ -15693,20 +15527,17 @@
       "pct": 1.96
     },
     {
-      "symbol": "STEELCITY",
-      "company": "Steel City Securities Limited",
-      "subject": "Announcement - Steel City Securities Limited has informed the Exchange that Record date for the purpose of Dividend  is 09-Dec-2026.",
-      "ex_date": "09-Dec-2026",
-      "record_date": "09-Dec-2026",
+      "symbol": "VESUVIUS",
+      "company": "Vesuvius India Limited",
+      "subject": "Announcement - Vesuvius India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 04, 2026. regarding resignation of Mr. Mohinder Rajput (DIN 10608199) from the position of Managing Director and Direct",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
       "bc_start": "",
       "bc_end": "",
       "source": "NSE-ANN",
       "offer_price": 0.0,
-      "ltp": 84.82,
-      "pct": -1.15,
-      "pe": 7.24,
-      "week52_high": 101.85,
-      "week52_low": 71.26
+      "ltp": 361.05,
+      "pct": 0.32
     },
     {
       "symbol": "BOSCHLTD",
@@ -15750,8 +15581,24 @@
       "ltp": 689.5,
       "pct": 2.79,
       "pe": 64.11,
-      "week52_high": 713.35,
-      "week52_low": 172
+      "week52_high": 142.67,
+      "week52_low": 34.4
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 162.99,
+      "pct": -1.14,
+      "pe": 7.11,
+      "week52_high": 252,
+      "week52_low": 99.9
     },
     {
       "symbol": "SPAL",
@@ -15766,19 +15613,8 @@
       "ltp": 990,
       "pct": -0.7,
       "pe": 23.31,
-      "week52_high": 1221.9,
-      "week52_low": 600
-    },
-    {
-      "symbol": "BLUECHIPT",
-      "company": "Bluechip Tex Industries Ltd",
-      "subject": "Buy Back of Shares",
-      "ex_date": "09-Dec-2026",
-      "record_date": "09-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "BSE",
-      "offer_price": 0.0
+      "week52_high": 244.38,
+      "week52_low": 120
     },
     {
       "symbol": "ALLDIGI",
@@ -15809,8 +15645,8 @@
       "ltp": 990,
       "pct": -0.7,
       "pe": 23.31,
-      "week52_high": 1221.9,
-      "week52_low": 600
+      "week52_high": 244.38,
+      "week52_low": 120
     },
     {
       "symbol": "AVENIQUE",
@@ -15826,22 +15662,6 @@
     {
       "symbol": "HINDWAREAP",
       "company": "Hindware Home Innovation Ltd",
-      "subject": "Spin Off",
-      "ex_date": "11-Dec-2026",
-      "record_date": "11-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "BSE",
-      "offer_price": 0.0,
-      "ltp": 189.75,
-      "pct": 0.66,
-      "pe": 0.0,
-      "week52_high": 301.4,
-      "week52_low": 149.8
-    },
-    {
-      "symbol": "HINDWAREAP",
-      "company": "Hindware Home Innovation Ltd",
       "subject": "Amalgamation",
       "ex_date": "11-Dec-2026",
       "record_date": "11-Dec-2026",
@@ -15852,7 +15672,23 @@
       "ltp": 189.75,
       "pct": 0.66,
       "pe": 0.0,
-      "week52_high": 301.4,
+      "week52_high": 293.8,
+      "week52_low": 149.8
+    },
+    {
+      "symbol": "HINDWAREAP",
+      "company": "Hindware Home Innovation Ltd",
+      "subject": "Spin Off",
+      "ex_date": "11-Dec-2026",
+      "record_date": "11-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 189.75,
+      "pct": 0.66,
+      "pe": 0.0,
+      "week52_high": 293.8,
       "week52_low": 149.8
     },
     {
@@ -15891,7 +15727,7 @@
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Ltd",
-      "subject": "Stock Split From Rs.10/- to Rs.2/-",
+      "subject": "Bonus issue 3:1",
       "ex_date": "23-Dec-2026",
       "record_date": "23-Dec-2026",
       "bc_start": "",
@@ -15904,7 +15740,7 @@
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Ltd",
-      "subject": "Bonus issue 3:1",
+      "subject": "Stock Split From Rs.10/- to Rs.2/-",
       "ex_date": "23-Dec-2026",
       "record_date": "23-Dec-2026",
       "bc_start": "",
@@ -15913,6 +15749,22 @@
       "offer_price": 0.0,
       "ltp": 56900.0,
       "pct": 0.75
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 162.99,
+      "pct": -1.14,
+      "pe": 7.11,
+      "week52_high": 252,
+      "week52_low": 99.9
     }
   ],
   "corporate_sources": {},
