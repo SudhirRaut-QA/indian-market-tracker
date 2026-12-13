@@ -14,6 +14,7 @@ Picks are stored in data/watchlist/YYYY-MM-DD.json (committed, so every CI sessi
 import html
 import json
 import logging
+import math
 import os
 from datetime import datetime
 from pathlib import Path
@@ -65,6 +66,15 @@ def _nifty_pct(snapshot: Dict) -> float:
         return float(((snapshot.get("indices") or {}).get("NIFTY 50") or {}).get("pct", 0) or 0)
     except Exception:
         return 0.0
+
+
+def market_closed(snapshot: Optional[Dict]) -> bool:
+    """True when NSE reports the capital market as closed (weekend/holiday/after hours)."""
+    try:
+        st = str(((snapshot or {}).get("market_status") or {}).get("Capital Market", {}).get("status", ""))
+        return "close" in st.lower()
+    except Exception:
+        return False
 
 
 def pick_source(current: Dict, previous: Optional[Dict], today: str) -> Tuple[Optional[Dict], str]:
@@ -123,9 +133,16 @@ def ensure_today(date: str, current: Dict, previous: Optional[Dict], ideas: Opti
     existing = load(date)
     if existing:
         return existing, False
+    try:
+        if datetime.strptime(date, "%Y-%m-%d").weekday() >= 5:
+            return [], False                          # no trading on weekends -> no picks
+    except ValueError:
+        return [], False
     src, kind = pick_source(current, previous, date)
     if not src:
         return [], False
+    if kind == "live" and market_closed(current):
+        return [], False                              # "live" data of a closed market is stale (holiday / after hours)
     picks = build(src, kind, ideas)
     picks = [p for p in picks if p.get("entry_ltp")]
     if picks:
@@ -139,7 +156,7 @@ def ensure_today(date: str, current: Dict, previous: Optional[Dict], ideas: Opti
 def _verdict(p: Dict, s: Dict, nifty: float) -> Dict:
     ref = float(p["entry_ltp"])
     last = float(s.get("last") or 0)
-    pct = (last / ref - 1) * 100 if ref and last else 0.0
+    pct = (last / ref - 1) * 100 if ref and last and math.isfinite(ref) and math.isfinite(last) else 0.0
     up = p.get("direction", "UP") == "UP"
     signed = pct if up else -pct
     edge = signed - (nifty if up else -nifty)                 # edge over the market in the expected direction
@@ -175,6 +192,12 @@ def check(picks: List[Dict], snapshot: Dict, stage: str) -> Dict:
     idx = stock_index(snapshot)
     nifty = _nifty_pct(snapshot)
     right = total = 0
+    # Holiday safety: market still closed at 11:00 means no trading today -> these picks are void
+    if stage == "mid" and market_closed(snapshot):
+        for p in picks:
+            p["holiday"] = True
+    if any(p.get("holiday") for p in picks):
+        return {"right": 0, "total": 0, "nifty": nifty, "rate": None}
     for p in picks:
         s = idx.get(p["symbol"])
         if not s or not s.get("last"):

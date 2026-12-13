@@ -541,3 +541,64 @@ NSE is closed on weekends, Indian public holidays (Diwali, Republic Day, etc.), 
 | **Persistence** | In past data, how often a rise was followed by another rise. 50% = coin flip. |
 
 *📌 Missing a term? It might be in the message. Open an issue or ask `@your_bot /help`.*
+
+---
+
+## 🔎 Telegram symbols & abbreviations (quick reference)
+
+### Colours and arrows
+| Symbol | Meaning |
+|--------|---------|
+| 🟢🟢 / 🟢 / ⚪ / 🔴 / 🔴🔴 | Day move: **+2% or more / +0.5% to +2% / flat (-0.5% to +0.5%) / -0.5% to -2% / -2% or worse** |
+| ▲ / ▼ | Pick is expected to **rise** / **fall** |
+| ▓▓▓ / ░░░ | Bar charts: ▓ = positive, ░ = negative; longer = bigger move |
+| 🟩 / 🟥 | Nifty-50 stocks that are up / down (10 boxes = all 50) |
+| ● on `calm ──●── scared` | Where today's VIX sits between calm and scared |
+
+### Company size
+| Tag | Meaning |
+|-----|---------|
+| 🔵L | **Large cap** - top 100 companies (Nifty 50 + Next 50) |
+| 🟡M | **Mid cap** - Nifty Midcap 50 |
+| 🟠S | **Small cap** - Nifty Smallcap 50 (moves faster, riskier) |
+
+### Trade setup labels
+| Label | Meaning |
+|-------|---------|
+| 🌟 Premium / ⚡ Good / 💡 Low / ❌ Weak | Confidence score **70+ / 50-69 / 35-49 / below 35** |
+| Entry / Target / SL | Buy (or sell) price / planned exit for profit / **S**top **L**oss, the exit if wrong |
+| R:R | Reward-to-risk. 2.0 = you can gain 2 for every 1 you risk |
+| Full / Half / Quarter position | Suggested size so that a stop-out loses **2% / 1% / 0.5%** of capital |
+| CPR | Central Pivot Range. Narrow = trending day likely; wide = sideways |
+| 🔥 / 💡 on Support/Resistance | 🔥 strong level (touched often), 💡 weaker level |
+| RS +x% | **Relative strength**: how much better (+) or worse (-) a stock did than its sector |
+| 52W | 52-week high/low. "Near high" = possible breakout; "near low" = possible reversal |
+| Δ in options | Change in open interest since the previous check |
+
+### Self-learning messages
+| Term | Meaning |
+|------|---------|
+| ★ / ? in the logic table | ★ = best logic so far; ? = too few tries (under 8) to trust |
+| Win% / Tries | Share of finished ideas that hit target first / how many finished |
+| ATR x | Target/stop distance as a multiple of ATR (see above) |
+| Logic names | *Breakout with big volume*, *Buy the dip in an uptrend*, *Oversold bounce*, *Overbought (cool-off)*, *Golden cross* (50-day average above 200-day), *Death cross* (50-day below 200-day), *Plain trend* |
+
+### Daily picks (🌅 morning, 🕐 11:00, 🏁 close)
+| Term | Meaning |
+|------|---------|
+| 🌅 Today's Picks | Made at the **first run of the day**, from yesterday's close + 1-year history. Reference price = that close |
+| Momentum / History | Where the pick came from: strong, liquid mover vs. chart-pattern idea (has target/stop) |
+| 📈 Expected to do well / 📉 Expected to be weak | Calls "up" and calls "down" - both are scored |
+| ✅ / ❌ | **Right** = moved the expected way **and** beat the Nifty. Otherwise wrong |
+| edge | Pick's move minus the Nifty's move, in the expected direction. Positive = we added value over just holding the index |
+| 🎯 / 🛑 | The idea's target / stop was touched during the day |
+| Why a pick missed | *market moved against it* (Nifty fell/rose hard), *gapped then faded* (opened strong, gave it back - chasing), *lagged the Nifty*, *stock-specific* |
+| 📒 Report card | Success rate of daily picks, the 1/3/5-day watchlist check, intraday setups and swing ideas, with "what we noticed" |
+| Fix applied | When the report card finds a clear pattern (e.g. picks already up 5%+ do worse), the picker ranks them lower next time |
+
+### Freshness labels
+| Label | Meaning |
+|-------|---------|
+| (10 Dec - latest published) | FII/DII figures are from an earlier day because NSE has not published today's yet |
+| (closing data) | Run after midnight: data belongs to the previous trading day |
+| "Since last check" | Only shown when the previous snapshot is from the **same** trading day |

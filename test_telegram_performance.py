@@ -157,6 +157,96 @@ def test_picks_feed_report_card():
             P.WL_DIR = old
 
 
+# ── edge cases ──
+def test_no_picks_on_weekend_or_closed_market():
+    prev = _snap([_stock(f"S{i}", 100 + i, 1.0) for i in range(8)])
+    old = K.WL_DIR
+    with tempfile.TemporaryDirectory() as d:
+        K.WL_DIR = Path(d)
+        try:
+            assert K.ensure_today("2026-12-13", prev, prev, []) == ([], False)          # Sunday
+            live_closed = _snap([_stock("A", 100, 1)], ts="2026-12-14T11:00:00")
+            live_closed["market_status"] = {"Capital Market": {"status": "Close"}}
+            assert K.ensure_today("2026-12-14", live_closed, None, []) == ([], False)    # stale 'live' data
+            assert K.ensure_today("not-a-date", prev, prev, []) == ([], False)
+            assert not list(Path(d).iterdir())
+        finally:
+            K.WL_DIR = old
+
+
+def test_holiday_voids_picks_at_midday():
+    picks = [{"symbol": "A", "direction": "UP", "entry_ltp": 100}]
+    snap = _snap([_stock("A", 101, 1)])
+    snap["market_status"] = {"Capital Market": {"status": "Closed"}}
+    assert K.check(picks, snap, "mid")["total"] == 0
+    assert picks[0]["holiday"] and "mid" not in picks[0]
+    snap["market_status"] = {"Capital Market": {"status": "Open"}}
+    assert K.check(picks, snap, "close")["total"] == 0           # stays void for the rest of the day
+    assert K.format_check_msg(picks, "close", {"total": 0}) is None
+
+
+def test_check_survives_bad_data():
+    picks = [{"symbol": "GONE", "direction": "UP", "entry_ltp": 100},
+             {"symbol": "ZERO", "direction": "UP", "entry_ltp": 0},
+             {"symbol": "NAN", "direction": "DOWN", "entry_ltp": float("nan")},
+             {"symbol": "OK", "direction": "UP", "entry_ltp": 100}]
+    snap = _snap([_stock("ZERO", 5, 1), _stock("NAN", 5, 1), _stock("OK", 101, 1)], nifty=None)
+    s = K.check(picks, snap, "close")                            # nifty None must not crash
+    assert s["total"] == 3 and "close" not in picks[0]
+    assert K.format_check_msg(picks, "close", s)
+
+
+def test_picks_without_any_data():
+    assert K.ensure_today("2026-12-14", {"indices": {}}, None, None) == ([], False)
+    assert K.format_morning_msg([], "live") is None
+
+
+def test_corrupt_pick_file_is_ignored():
+    old = K.WL_DIR
+    with tempfile.TemporaryDirectory() as d:
+        K.WL_DIR = Path(d)
+        (Path(d) / "2026-12-14.json").write_text("{not json", encoding="utf-8")
+        try:
+            assert K.load("2026-12-14") == []
+        finally:
+            K.WL_DIR = old
+
+
+def test_split_edge_cases():
+    b = _bot()
+    one = "x" * 9000                                               # single line, no newline at all
+    ch = b._split(one)
+    assert all(len(c) <= T.MAX_MSG_LEN for c in ch) and "".join(ch) == one
+    pre_only = "<pre>\n" + "\n".join("r" * 50 for _ in range(200)) + "\n</pre>"
+    assert all(c.count("<pre>") == c.count("</pre>") and len(c) <= T.MAX_MSG_LEN + 10 for c in b._split(pre_only))
+    assert b._split("") == [""]
+
+
+def test_first_today_gate_and_corrupt_state():
+    from tracker import __main__ as M
+    old = M.config.DATA_DIR
+    with tempfile.TemporaryDirectory() as d:
+        M.config.DATA_DIR = Path(d)
+        try:
+            (Path(d) / "sent_once.json").write_text("garbage", encoding="utf-8")
+            assert M._first_today("x") is True and M._first_today("x") is False and M._first_today("y") is True
+        finally:
+            M.config.DATA_DIR = old
+
+
+def test_old_format_watchlist_files_do_not_break_report():
+    old = P.WL_DIR
+    with tempfile.TemporaryDirectory() as d:
+        P.WL_DIR = Path(d)
+        (Path(d) / "2026-12-06.json").write_text(json.dumps([{"symbol": "PARAS", "entry_ltp": 1535, "entry_pct": 7.2}]))
+        (Path(d) / "2026-12-07.json").write_text("not json")
+        try:
+            assert P.picks_rows() == []
+            assert P.picks_summary([]) == {}
+        finally:
+            P.WL_DIR = old
+
+
 if __name__ == "__main__":
     import sys, traceback
     bad = 0
