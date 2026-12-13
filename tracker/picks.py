@@ -215,7 +215,9 @@ def _row(p: Dict) -> str:
     base = f"<b>{sym}</b> ₹{float(p['entry_ltp']):,.1f}"
     if p.get("target") and p.get("stop"):
         base += f" → target ₹{p['target']:,} / stop ₹{p['stop']:,}"
-    return f"{base}\n   <i>{html.escape(p.get('why', ''))}</i>"
+    lv = p.get("levels")
+    key = (f"\n   Volume POC ₹{lv['poc']:,.1f} (value area ₹{lv['val']:,.1f}-{lv['vah']:,.1f})" if lv else "")
+    return f"{base}\n   <i>{html.escape(p.get('why', ''))}</i>{key}"
 
 
 def format_morning_msg(picks: List[Dict], kind: str) -> Optional[str]:
@@ -254,6 +256,14 @@ def format_check_msg(picks: List[Dict], stage: str, summary: Dict) -> Optional[s
         out.append(f"{mark}{arrow} {p['symbol'][:11]:<11} {r['pct']:>+6.2f}%  edge {r['edge']:>+5.2f}%{lvl}")
     out.append("</pre>")
     out.append(f"<b>Score: {summary['right']} of {summary['total']} right ({summary['rate']}%)</b>")
+    try:
+        from .flow import flow_lines
+        fl = flow_lines(picks, stage)
+    except Exception:
+        fl = []
+    if fl:
+        out += ["", "<b>Flow check</b> <i>(5-min candles; ✓ supports the pick, ✗ opposes, · unclear)</i>",
+                "<pre>" + html.escape("\n".join(fl)) + "</pre>"]
     if final:
         wrong = [p for p in picks if p.get("close") and not p["close"]["ok"]]
         if wrong:

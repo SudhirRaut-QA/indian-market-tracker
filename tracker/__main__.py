@@ -336,6 +336,12 @@ def run_once(
             _ideas = (analytics or {}).get("ideas") or []
             day_picks, created = picks_mod.ensure_today(_tdate, snapshot, previous, _ideas)
             if created:
+                try:
+                    from . import flow as flow_mod
+                    flow_mod.attach_levels(day_picks, _tdate)
+                    picks_mod.save(_tdate, day_picks)
+                except Exception as _fe:
+                    logger.warning(f"Volume-profile levels skipped: {_fe}")
                 _src, _kind = picks_mod.pick_source(snapshot, previous, _tdate)
                 pm = picks_mod.format_morning_msg(day_picks, _kind)
                 if pm:
@@ -343,6 +349,12 @@ def run_once(
             _stage = picks_mod.stage_for(slot_time, ist_now)
             if day_picks and _stage and snapshot.get("sectors") and not created:
                 summ = picks_mod.check(day_picks, snapshot, _stage)
+                try:
+                    from . import flow as flow_mod
+                    if summ.get("total"):
+                        flow_mod.attach(day_picks, _stage, _tdate)
+                except Exception as _fe:
+                    logger.warning(f"Flow check skipped: {_fe}")
                 picks_mod.save(_tdate, day_picks)
                 cm = picks_mod.format_check_msg(day_picks, _stage, summ)
                 if cm:

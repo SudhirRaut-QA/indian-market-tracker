@@ -209,7 +209,8 @@ def picks_rows() -> List[Dict]:
             sign = -1 if pick.get("direction") == "DOWN" else 1
             rows.append({"date": p.stem, "symbol": pick.get("symbol"), "entry_pct": float(pick.get("entry_pct") or 0),
                          "cap": pick.get("cap", ""), "mkt_pct": c.get("mkt", 0), "r0": sign * c["pct"],
-                         "ok": bool(c.get("ok")), "code": c.get("code"), "dir": pick.get("direction", "UP"),
+                         "ok": bool(c.get("ok")), "code": c.get("code"),
+                         "flow_ok": (pick.get("mid") or {}).get("flow_ok"), "dir": pick.get("direction", "UP"),
                          "source": pick.get("source", "")})
     return rows
 
@@ -223,6 +224,11 @@ def picks_summary(rows: List[Dict]) -> Dict:
     for src in {r["source"] for r in rows}:
         sub = [r for r in rows if r["source"] == src]
         out["by_source"][src or "?"] = {"n": len(sub), "right": round(sum(r["ok"] for r in sub) / len(sub) * 100)}
+    known = [r for r in rows if r.get("flow_ok") is not None]
+    ag, dis = [r for r in known if r["flow_ok"]], [r for r in known if not r["flow_ok"]]
+    rate = lambda x: round(sum(r["ok"] for r in x) / len(x) * 100) if x else None
+    out["flow"] = {"known": len(known), "agree_n": len(ag), "agree_right": rate(ag),
+                   "oppose_n": len(dis), "oppose_right": rate(dis)}
     for r in rows:
         if not r["ok"] and r.get("code"):
             out["why"][r["code"]] = out["why"].get(r["code"], 0) + 1
@@ -293,6 +299,15 @@ def format_report_card(perf: Dict, learning: Optional[Dict]) -> Optional[str]:
         verdict = "did worse" if ls["worse"] else "did better"
         notes.append(f"• {ls['a']} {verdict}: {ls['a_hit']}% vs {ls['b_hit']}% for {ls['b']} "
                      f"({ls['a_n']}/{ls['b_n']} picks).")
+    fl = pk.get("flow") or {}
+    if fl.get("known"):
+        if fl["agree_n"] >= MIN_BUCKET and fl["oppose_n"] >= MIN_BUCKET:
+            notes.append(f"• Mid-day flow check (VWAP + buy/sell pressure): picks it supported finished right "
+                         f"{fl['agree_right']}% vs {fl['oppose_right']}% when it opposed "
+                         f"({fl['agree_n']}/{fl['oppose_n']} picks).")
+        else:
+            notes.append(f"• Flow check is still collecting evidence ({fl['known']} picks so far; "
+                         f"needs {MIN_BUCKET} on each side before it is trusted).")
     names = {"market": "market moved against us", "faded": "gap then fade", "lagged": "lagged the Nifty",
              "specific": "stock-specific"}
     why = (pk.get("why") or {})

@@ -654,3 +654,13 @@ NSE is closed on weekends, Indian public holidays (Diwali, Republic Day, etc.), 
 | **Amount pending** | The exchange has published the ex-date but the company has not declared the amount yet (often decided at a board meeting). | Shows as *pending* with the board-meeting date; the amount appears automatically once declared. |
 | **~ est.** | The company's last paid dividend of the same kind, shown as an **estimate** for pending rows. | A guide only - the board can pay more, less or nothing. |
 | **Main board** | Normal NSE/BSE listings. NSE Emerge (SME) companies are excluded using NSE's SME list. | SME stocks are illiquid and much riskier. |
+
+### Flow check (🕐 mid-day / 🏁 close messages, built from free 5-minute candles)
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **VWAP** | Volume-Weighted Average Price: the average price paid today, weighted by how much traded at each price. | Institutions benchmark against it. Price above VWAP = buyers in control today; below = sellers. "VWAP +0.8%" means price is 0.8% above it. |
+| **Δ (delta proxy)** | Estimated buying minus selling volume, as a % of volume, judged by where each candle closes inside its range (near the high = buying). | Shows whether volume is backing the move. It is an **estimate** - true footprint/volume-delta needs paid tick data with bid/ask tagging. |
+| **Volume profile** | How much volume traded at each price level over the last ~5 sessions. | Reveals the prices the market accepts as "fair" and where it gets stuck. |
+| **POC** (Point of Control) | The single price level with the most volume. | Acts like a magnet and a support/resistance level. |
+| **Value area (VAL-VAH)** | The price band holding 70% of the volume (VAL = low edge, VAH = high edge). | Price above it = breakout / strong; inside = balanced; below = weak. |
+| **✓ / ✗ / ·** (Flow check) | ✓ the flow supports the pick (price on the right side of VWAP **and** delta agrees); ✗ it opposes the pick; · mixed/unclear. | The report card measures whether ✓ picks really finish right more often. It only influences anything once that is proven. |

@@ -329,6 +329,67 @@ def test_estimate_uses_same_kind_and_ignores_board_rows():
     assert "interim" in rows[1]["est_basis"]
 
 
+# ── flow (VWAP / delta proxy / volume profile) ──
+from tracker import flow as F
+
+
+def _candles(day="2026-12-14", prev="2026-12-11"):
+    d, h, l, c, v = [], [], [], [], []
+    for i in range(12):                                   # previous session: heavy volume near 100
+        d.append(prev); h.append(101); l.append(99); c.append(100); v.append(1000)
+    for i in range(12):                                   # today: climbing, closing near highs
+        base = 100 + i * 0.5
+        d.append(day); h.append(base + 1); l.append(base - 0.2); c.append(base + 0.9); v.append(500)
+    return {"d": d, "h": h, "l": l, "c": c, "v": v}
+
+
+def test_vwap_delta_profile_math():
+    c = _candles()
+    vw = F.vwap(c, "2026-12-14")
+    tps = [((100 + i * 0.5 + 1) + (100 + i * 0.5 - 0.2) + (100 + i * 0.5 + 0.9)) / 3 for i in range(12)]
+    assert abs(vw - sum(tps) / 12) < 1e-9                              # equal volumes -> simple average
+    assert F.delta_ratio(c, "2026-12-14") > 0.4                        # closes near the high = buying pressure
+    flat = {"d": ["x"] * 3, "h": [10] * 3, "l": [10] * 3, "c": [10] * 3, "v": [5] * 3}
+    assert F.delta_ratio(flat, "x") == 0 and F.volume_profile(flat) is None   # no range -> no division by zero
+    vp = F.volume_profile(c)
+    assert vp["val"] <= vp["poc"] <= vp["vah"] and 99 <= vp["poc"] <= 106
+
+
+def test_analyse_rejects_stale_session_and_leans():
+    c = _candles()
+    assert F.analyse(c, "2026-12-15") is None                          # latest candle is not today -> no stale flow
+    assert F.analyse(None, "2026-12-14") is None
+    a = F.analyse(c, "2026-12-14")
+    assert a["vwap_pct"] > 0 and F.lean(a) == "up"
+    assert F.agrees("UP", a) is True and F.agrees("DOWN", a) is False
+    assert F.agrees("UP", {"vwap_pct": 0.1, "delta": 0.01}) is None    # mixed -> no opinion
+    assert F.lean(None) == "unknown"
+
+
+def test_attach_and_lines_and_message():
+    picks = [{"symbol": "UPOK", "direction": "UP", "entry_ltp": 100, "mid": {"pct": 1.0, "edge": 0.5, "ok": True}},
+             {"symbol": "NODATA", "direction": "UP", "entry_ltp": 100, "mid": {"pct": 0.0, "edge": 0.0, "ok": False}}]
+    n = F.attach(picks, "mid", "2026-12-14", fetch=lambda s: _candles() if s == "UPOK" else None)
+    assert n == 1 and picks[0]["mid"]["flow_ok"] is True and "flow" not in picks[1]["mid"]
+    assert len(F.flow_lines(picks, "mid")) == 1
+    msg = K.format_check_msg(picks, "mid", {"total": 2, "right": 1, "rate": 50, "nifty": 0.1})
+    assert "Flow check" in msg and "UPOK" in msg
+    assert F.attach_levels(picks, "2026-12-14", fetch=lambda s: _candles()) == 2 and "poc" in picks[0]["levels"]
+    assert "Volume POC" in K.format_morning_msg(picks, "live")
+
+
+def test_flow_learning_summary():
+    rows = [{"date": "d", "symbol": "A", "ok": True, "r0": 1, "source": "m", "flow_ok": True} for _ in range(6)] + \
+           [{"date": "d", "symbol": "B", "ok": False, "r0": -1, "source": "m", "flow_ok": False} for _ in range(6)] + \
+           [{"date": "d", "symbol": "C", "ok": True, "r0": 1, "source": "m", "flow_ok": None}]
+    sm = P.picks_summary(rows)
+    assert sm["flow"]["agree_right"] == 100 and sm["flow"]["oppose_right"] == 0 and sm["flow"]["known"] == 12
+    t = P.format_report_card({"picks": sm, "watchlist": None, "lessons": [], "rules": {}, "intraday": {}}, None)
+    assert "Mid-day flow check" in t and "100%" in t
+    few = P.picks_summary(rows[:2])
+    assert "still collecting" in P.format_report_card({"picks": few, "watchlist": None, "lessons": [], "rules": {}, "intraday": {}}, None)
+
+
 if __name__ == "__main__":
     import sys, traceback
     bad = 0
