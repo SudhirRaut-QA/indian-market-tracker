@@ -1,25 +1,30 @@
 name: Morning Session (09:00–11:00 IST)
 
-# Triggered once at 08:45 IST → runs internal scheduler for 2.5 hours.
-# Covers: 09:00 Pre-Open, 09:08 Pre-Open Final, 09:15 Market Open,
-#          09:30 Early Session, 11:00 Mid-Morning
+# Slots: 09:00 Pre-Open, 09:08 Pre-Open Final, 09:15 Open, 09:30 Early Session, 11:00 Mid-Morning.
+#
+# Reliability design (GitHub's own cron is NOT punctual - delays of 1-22 h were observed):
+#   1. Two early cron triggers per session (a late/dropped one is covered by the other).
+#   2. An optional external scheduler can call workflow_dispatch (see docs/EXTERNAL_TRIGGER.md).
+#   3. Slots are idempotent (data/slots_done.json): extra triggers exit in seconds instead
+#      of repeating work, and a late start catches up whatever is missing.
+#   4. --until is an IST wall-clock cutoff, so a late start can never spill into the next session.
 
 on:
   schedule:
-    - cron: '30 2 * * 1-5'   # 08:00 IST = 02:30 UTC  (Mon-Fri) - starts early to account for GitHub delays
+    - cron: '5 2 * * 1-5'     # 07:35 IST  (85 min before the first slot)
+    - cron: '55 2 * * 1-5'    # 08:25 IST  (backup trigger)
   workflow_dispatch:
     inputs:
       minutes:
-        description: 'Override run duration (minutes)'
+        description: 'Safety cap on run duration in minutes (optional)'
         required: false
-        default: '150'
+        default: '230'
 
 permissions:
   contents: write
 
-# Morning and afternoon runs both rewrite data/excel/market_tracker.xlsx (binary,
-# unmergeable). Without this they overlap whenever GitHub starts a run late, the
-# second `git push` is rejected, and `|| true` silently threw that run's data away.
+# All sessions rewrite data/excel/market_tracker.xlsx (binary, unmergeable), so they
+# are serialised. Sessions are time-boxed (--until) so they do not overlap in practice.
 concurrency:
   group: tracker-data
   cancel-in-progress: false
@@ -27,7 +32,7 @@ concurrency:
 jobs:
   morning-session:
     runs-on: ubuntu-latest
-    timeout-minutes: 170      # 2h 50m hard limit
+    timeout-minutes: 240      # GitHub hard-caps hosted jobs at 360 min
 
     steps:
       - name: Checkout code
@@ -52,13 +57,13 @@ jobs:
           GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: |
-          MINUTES=${{ github.event.inputs.minutes || '150' }}
-          echo "🌅 Morning session — running for ${MINUTES} minutes"
-          echo "Slots: 09:00, 09:08, 09:15, 09:30, 11:00 IST"
+          MINUTES=${{ github.event.inputs.minutes || '230' }}
+          echo "🌅 morning session - slots 09:00,09:08,09:15,09:30,11:00 IST, cutoff 11:15 IST, cap ${MINUTES} min"
           python -m tracker --schedule \
             --slots "09:00,09:08,09:15,09:30,11:00" \
             --catch-up \
-            --max-catchup-hours 10 \
+            --max-catchup-hours 14 \
+            --until "11:15" \
             --run-for-minutes ${MINUTES}
 
       - name: Upload artifacts
@@ -85,7 +90,7 @@ jobs:
             echo "No data changes to commit"
             exit 0
           fi
-          git commit -m "📊 Morning session $(date -u +'%Y-%m-%d')"
+          git commit -m "📊 Morning session $(TZ=Asia/Kolkata date +'%Y-%m-%d')"
           # Retry the push; on rejection rebase on the remote, keeping OUR data
           # files (this run's workbook already contains everything it read).
           for i in 1 2 3 4 5; do

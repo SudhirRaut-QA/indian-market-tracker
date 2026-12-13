@@ -651,6 +651,8 @@ Examples:
                         help="With --catch-up: skip missed slots older than N hours (0 = no limit)")
     parser.add_argument("--cleanup", action="store_true", help="Delete temp/stale files now and exit")
     parser.add_argument("--dry-run", action="store_true", help="With --cleanup: only list what would be deleted")
+    parser.add_argument("--until", type=str, default="",
+                        help="IST wall-clock cutoff HH:MM for --schedule (never runs past it)")
     parser.add_argument("--setup", action="store_true", help="Verify setup and connections")
 
     # Data flags
@@ -690,6 +692,8 @@ Examples:
             slots=slots,
             weekend_fn=run_weekend_global_report,
             max_catchup_hours=args.max_catchup_hours,
+            until=args.until or None,
+            notify_fn=lambda m: TelegramBot().send(m),
         )
         return
 

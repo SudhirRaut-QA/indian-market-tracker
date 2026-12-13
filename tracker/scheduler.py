@@ -19,6 +19,7 @@ Sun 21:00 → Weekend global cues (Yahoo + CNN only) — Monday preview
 NOTE: All times are IST. GitHub Actions must set TZ=Asia/Kolkata.
 """
 
+import json
 import logging
 import os
 import signal
@@ -100,6 +101,50 @@ def compute_missed_slots(slots, now: Optional[datetime] = None,
         else:
             missed.append(slot)
     return missed, stale, upcoming
+
+
+# ── Idempotent slots ─────────────────────────────────────────────────────────
+# Several triggers (GitHub cron x2, external dispatch, manual) may start the same
+# session.  A committed registry of finished slots makes every extra start harmless:
+# it sees the slots are done and exits in seconds instead of repeating them.
+SLOTS_FILE = config.DATA_DIR / "slots_done.json" if hasattr(config, "DATA_DIR") else None
+
+
+def _load_slots() -> dict:
+    try:
+        d = json.loads(SLOTS_FILE.read_text(encoding="utf-8"))
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def slot_done(slot: str, tdate=None) -> bool:
+    tdate = tdate or _trading_date()
+    return slot in _load_slots().get(str(tdate), [])
+
+
+def mark_slot_done(slot: Optional[str], tdate=None):
+    """Record a finished slot (best effort - never raises)."""
+    if not slot or SLOTS_FILE is None:
+        return
+    try:
+        tdate = tdate or _trading_date()
+        reg = _load_slots()
+        done = reg.setdefault(str(tdate), [])
+        if slot not in done:
+            done.append(slot)
+        for old in sorted(reg)[:-10]:                 # keep ~2 weeks
+            del reg[old]
+        SLOTS_FILE.parent.mkdir(parents=True, exist_ok=True)
+        tmp = SLOTS_FILE.with_suffix(".tmp")
+        tmp.write_text(json.dumps(reg, sort_keys=True), encoding="utf-8")
+        tmp.replace(SLOTS_FILE)
+    except Exception as e:
+        logger.warning(f"Could not record slot {slot}: {e}")
+
+
+def _until_datetime(until: str, tdate) -> datetime:
+    return _slot_datetime(tdate, until)
 
 
 # Time-slot → what data to include
@@ -204,6 +249,10 @@ def _run_job_safe(run_fn: Callable, cfg: dict, label: str, on_complete: Optional
             logger.info(f"Skipping {label} — weekend")
             return
 
+        if cfg.get("slot_time") and slot_done(cfg["slot_time"]):
+            logger.info(f"Skipping {label} - already completed today (another trigger ran it)")
+            return
+
         if cfg.get("include_preopen") and not _preopen_window_open():
             logger.info(f"Skipping {label} — NSE pre-open window (09:00-09:20 IST) is over; "
                         f"the API only returns empty data now")
@@ -235,6 +284,7 @@ def _run_job_safe(run_fn: Callable, cfg: dict, label: str, on_complete: Optional
                 label=label,
                 slot_time=cfg.get("slot_time", None),
             )
+            mark_slot_done(cfg.get("slot_time"))
         except JobTimeout:
             logger.error(f"✖ Job {label} exceeded {job_timeout}s timeout — terminated")
         except Exception as e:
@@ -309,6 +359,22 @@ def setup_schedule(
     return list(times_to_schedule)
 
 
+def _report_gaps(slots: List[str], notify_fn: Optional[Callable[[str], None]]):
+    """Warn (log + Telegram) when slots of a weekday session never ran."""
+    try:
+        if not is_weekday():
+            return
+        gaps = [t for t in slots if not slot_done(t)
+                and not (SLOT_CONFIG.get(t, {}).get("include_preopen") and not _preopen_window_open())]
+        if gaps:
+            msg = f"⚠️ Tracker finished without running slot(s): {', '.join(gaps)} ({_trading_date()})"
+            logger.error(msg)
+            if notify_fn:
+                notify_fn(msg)
+    except Exception as e:
+        logger.warning(f"Gap report failed: {e}")
+
+
 def run_loop(
     run_for_minutes: int = 0,
     run_immediately: bool = False,
@@ -316,6 +382,8 @@ def run_loop(
     slots: Optional[List[str]] = None,
     weekend_fn: Optional[Callable] = None,
     max_catchup_hours: float = 0,
+    until: Optional[str] = None,
+    notify_fn: Optional[Callable[[str], None]] = None,
 ):
     """Run the scheduler loop with proper timeout and late-start handling.
 
@@ -326,10 +394,27 @@ def run_loop(
         slots:           List of slot times to schedule (if None, schedules all).
         weekend_fn:      Optional callable for Sunday 21:00 global report.
         max_catchup_hours: Skip catch-up of slots older than this (0 = no limit).
+        until:           IST wall-clock cutoff "HH:MM" (on the trading date). The loop never
+                         runs past it, whatever time the job actually started.
+        notify_fn:       Called with a short text when slots are caught up late / missed.
     """
     if run_fn is None:
         logger.error("❌ run_fn is required for scheduler")
         return
+
+    # Slots another trigger already finished are not scheduled again.
+    all_slots = list(slots) if slots else list(config.NOTIFICATION_TIMES)
+    tdate0 = _trading_date()
+    if is_weekday():
+        already = [t for t in all_slots if slot_done(t, tdate0)]
+        if already:
+            logger.info(f"Slots already done today: {already}")
+        slots = [t for t in all_slots if t not in already]
+        if not slots:
+            logger.info("✅ Every slot for this session is already done - nothing to do. Exiting.")
+            return
+    else:
+        slots = all_slots
     
     # Track job completion for early exit
     completed_jobs = 0
@@ -391,6 +476,13 @@ def run_loop(
             completion_tracker['completed'] += 1
             completion_tracker['jobs_to_track'].discard(slot_time)
 
+        if missed and notify_fn:
+            try:
+                notify_fn(f"⚠️ Tracker session started late ({now.strftime('%H:%M')} IST). "
+                          f"Catching up slot(s): {', '.join(missed)}")
+            except Exception:
+                pass
+
         if missed:
             logger.info(f"🚨 Catch-up mode: {len(missed)} missed slot(s) detected")
             logger.info(f"   Missed: {', '.join(missed)}")
@@ -413,6 +505,14 @@ def run_loop(
 
     start_time = time.time()
     deadline = start_time + (run_for_minutes * 60) if run_for_minutes > 0 else None
+    if until:
+        try:
+            wall = _until_datetime(until, _trading_date()).timestamp()
+            wall_deadline = time.time() + (wall - _now_ist().timestamp())
+            deadline = min(deadline, wall_deadline) if deadline else wall_deadline
+            logger.info(f"Wall-clock cutoff: {until} IST ({max(0, (wall_deadline - time.time()) / 60):.0f} min from now)")
+        except Exception as e:
+            logger.warning(f"Ignoring invalid --until '{until}': {e}")
 
     while True:
         # Check if all scheduled jobs completed (early exit)
@@ -437,3 +537,5 @@ def run_loop(
             break
 
         time.sleep(30)
+
+    _report_gaps(scheduled_slots, notify_fn)

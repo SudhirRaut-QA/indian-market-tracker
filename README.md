@@ -181,6 +181,7 @@ python -m tracker --now --no-telegram --no-excel   Data only (JSON snapshot)
 python -m tracker --schedule                       8-slot daily scheduler
 python -m tracker --setup                          Verify configuration
 python -m tracker --cleanup [--dry-run]            Delete temp/stale files (preview with --dry-run)
+python -m tracker --schedule --slots 15:35,18:00 --catch-up --until 18:15   Session with IST wall-clock cutoff
 ```
 
 ---
@@ -262,8 +263,9 @@ indian-market-tracker/
 │   └── cleanup.py                 Housekeeping of temp / stale files
 │
 ├── 📂 .github/workflows/          Automation
-│   ├── morning_session.yml        Runs 09:00–11:00 IST slots
-│   └── afternoon_session.yml      Runs 15:35–21:00 IST slots
+│   ├── morning_session.yml        09:00–11:00 IST slots (cutoff 11:15)
+│   ├── afternoon_session.yml      15:35 + 18:00 slots (cutoff 18:15)
+│   └── night_session.yml          21:00 slot (cutoff 21:15)
 │
 ├── 📂 credentials/                🔒 GITIGNORED — never committed
 │   └── service-account.json       Google service account key
@@ -326,6 +328,8 @@ This project is **public on GitHub** — here is exactly what is and isn't safe:
 ---
 
 ## 🆕 Recent Enhancements (Dec 2026)
+
+- **Punctuality design:** three session workflows (morning / afternoon / night), each with two early GitHub cron triggers plus optional external `workflow_dispatch` ([docs/EXTERNAL_TRIGGER.md](docs/EXTERNAL_TRIGGER.md)). Slots are idempotent via `data/slots_done.json`, `--until` is an IST wall-clock cutoff, late starts catch up missing slots, and Telegram warns when a session starts late or ends with slots not run.
 
 - **Reliability:** scheduler fixed for late GitHub cron starts (IST trading date, catch-up with max age, weekend/midnight handling); workflows use a `tracker-data` concurrency group and a push-retry loop.
 - **NSE endpoint migration:** quotes, indices, sectors, ETFs, pre-open and option chain use NSE's `NextApi` endpoints through `curl_cffi` browser impersonation, with Yahoo Finance fallbacks (data-quality notes are sent to Telegram when a fallback is used).

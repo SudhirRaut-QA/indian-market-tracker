@@ -41,6 +41,10 @@
 
 ---
 
+## ⏰ External trigger token (optional)
+
+If an external scheduler calls `workflow_dispatch` (see `docs/EXTERNAL_TRIGGER.md`), use a fine-grained PAT limited to this repository with **Actions: Read and write** only, give it an expiry, store it only in the scheduler service, use a personal (not corporate) account, and never commit it.
+
 ## ❌ What Must NEVER Be Committed
 
 | File | Why Dangerous | Protection |
