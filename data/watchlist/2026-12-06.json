@@ -1,0 +1,57 @@
+[
+  {
+    "symbol": "PARAS",
+    "entry_ltp": 1535,
+    "entry_pct": 7.2,
+    "entry_volume": 21806645,
+    "cap": "",
+    "sectors": "NIFTY INDIA DEFENCE",
+    "year_high": 1638.9,
+    "year_low": 580.5,
+    "rs_vs_sector": 8.03
+  },
+  {
+    "symbol": "TATACHEM",
+    "entry_ltp": 703.8,
+    "entry_pct": 7.18,
+    "entry_volume": 8569317,
+    "cap": "🟠S",
+    "sectors": "NIFTY SMALLCAP 50",
+    "year_high": 854.85,
+    "year_low": 570.05,
+    "rs_vs_sector": 7.48
+  },
+  {
+    "symbol": "AXISBANK",
+    "entry_ltp": 1443,
+    "entry_pct": 2.52,
+    "entry_volume": 12956996,
+    "cap": "🔵L",
+    "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+    "year_high": 1462.7,
+    "year_low": 1150.3,
+    "rs_vs_sector": 2.32
+  },
+  {
+    "symbol": "HCLTECH",
+    "entry_ltp": 1438.8,
+    "entry_pct": 4.37,
+    "entry_volume": 5107889,
+    "cap": "🔵L",
+    "sectors": "NIFTY 50, NIFTY IT",
+    "year_high": 1780.1,
+    "year_low": 1030,
+    "rs_vs_sector": 4.17
+  },
+  {
+    "symbol": "BANKBARODA",
+    "entry_ltp": 289,
+    "entry_pct": 4.39,
+    "entry_volume": 25976931,
+    "cap": "",
+    "sectors": "NIFTY BANK, NIFTY PSU BANK",
+    "year_high": 325.5,
+    "year_low": 223.82,
+    "rs_vs_sector": 3.06
+  }
+]

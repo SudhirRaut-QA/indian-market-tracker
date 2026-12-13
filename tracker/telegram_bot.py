@@ -521,6 +521,37 @@ def _cap_label(symbol: str, sectors_data: Dict) -> str:
     return ""
 
 
+def _pulse_stamp(snapshot: Dict) -> str:
+    """Header time. After midnight (before 06:00 IST) the data still belongs to the previous trading day."""
+    try:
+        from .scheduler import _now_ist, _trading_date
+        n = _now_ist()
+        td = _trading_date(n)
+        if td != n.date():
+            return f"{td.strftime('%d %b %Y')} (closing data)"
+        return n.strftime("%d %b %Y ") + n.strftime("%I:%M %p").lstrip("0")
+    except Exception:
+        return datetime.now().strftime("%d %b %Y %I:%M %p")
+
+
+def _fii_age_label(fd: Dict) -> str:
+    """' (10 Dec)' when the published FII/DII figures are not from today's trading date."""
+    try:
+        from .scheduler import _now_ist, _trading_date
+        raw = str(fd.get("date", "")).strip()
+        for fmt in ("%d-%b-%Y", "%d-%b-%y", "%Y-%m-%d", "%d %b %Y", "%d-%m-%Y"):
+            try:
+                d = datetime.strptime(raw, fmt).date()
+                break
+            except ValueError:
+                d = None
+        if d and d != _trading_date(_now_ist()):
+            return f" ({d.strftime('%d %b')} - latest published)"
+    except Exception:
+        pass
+    return ""
+
+
 def _show_fii_forex(slot_time: Optional[str]) -> bool:
     """Show FII/DII, Forex, Commodity Indices only at pre-market & 9 PM."""
     if not slot_time:
@@ -618,6 +649,12 @@ def identify_watchlist(snapshot: Dict, count: int = 5) -> List[Dict]:
 
     deduped = _dedup_stocks(all_stocks)
 
+    try:
+        from .performance import learned_rules
+        _chase_cap = learned_rules().get("chase_cap")      # learned from past picks that chased big moves
+    except Exception:
+        _chase_cap = None
+
     for s in deduped:
         val = s.get("value_cr", 0) or 0
         pct = s.get("pct", 0) or 0
@@ -633,6 +670,9 @@ def identify_watchlist(snapshot: Dict, count: int = 5) -> List[Dict]:
             # Defensive play: least damage, still liquid
             # rs > 0 means holding up BETTER than its sector (strong)
             score = val * (rs + 10) * max(1.0 + chg_30d / 200, 0.1)
+
+        if _chase_cap and pct >= _chase_cap:
+            score *= 0.3                       # self-learned: stocks already up big tend to fade
 
         # Hard penalty: don't pick falling knives (at 52W low on a bad day)
         if isinstance(near_52l, (int, float)) and 0 < near_52l <= 2:
@@ -1641,19 +1681,55 @@ class TelegramBot:
         return False
 
     def _split(self, text: str) -> List[str]:
-        if len(text) <= MAX_MSG_LEN:
+        """Split for Telegram's size limit without cutting a list item or a <pre> block in half.
+
+        Indented lines stay glued to the line above them (e.g. an idea's Entry/Target lines);
+        a break prefers the last blank line (section boundary); a <pre> block that has to be
+        cut is closed and re-opened so the HTML stays valid in every chunk.
+        """
+        limit = MAX_MSG_LEN
+        if len(text) <= limit:
             return [text]
-        lines = text.split("\n")
-        chunks, cur = [], ""
-        for line in lines:
-            if len(cur) + len(line) + 1 > MAX_MSG_LEN:
-                chunks.append(cur)
-                cur = line
+        units: List[str] = []
+        for line in text.split("\n"):
+            if line[:1] in (" ", "\t") and units and units[-1] != "":
+                units[-1] += "\n" + line
             else:
-                cur += "\n" + line if cur else line
+                units.append(line)
+        flat: List[str] = []
+        for u in units:                      # a single oversize unit is cut line by line
+            while len(u) > limit:
+                cut = u.rfind("\n", 0, limit)
+                cut = cut if cut > 0 else limit
+                flat.append(u[:cut])
+                u = u[cut:].lstrip("\n")
+            flat.append(u)
+        chunks: List[str] = []
+        cur = ""
+        for u in flat:
+            if not cur:
+                cur = u
+            elif len(cur) + len(u) + 1 <= limit:
+                cur += "\n" + u
+            else:
+                brk = cur.rfind("\n\n")
+                if brk > len(cur) * 0.4 and len(cur) - brk + len(u) + 1 <= limit:
+                    chunks.append(cur[:brk])
+                    cur = cur[brk + 2:] + "\n" + u
+                else:
+                    chunks.append(cur)
+                    cur = u
         if cur:
             chunks.append(cur)
-        return chunks
+        out, reopen = [], False
+        for ch in chunks:                    # keep <pre> balanced per chunk
+            if reopen:
+                ch = "<pre>" + ch
+            reopen = ch.count("<pre>") > ch.count("</pre>")
+            if reopen:
+                ch += "</pre>"
+            out.append(ch)
+        return [c for c in out if c.strip()]
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1662,7 +1738,7 @@ class TelegramBot:
 
 def format_fii_dii_msg(snapshot: Dict, delta: Optional[Dict] = None, slot_time: str = None) -> str:
     """FII/DII + Key Indices + Market Status. Slot-aware: FII/DII only at pre-market & 9 PM."""
-    now = datetime.now().strftime("%d %b %Y %-I:%M %p") if os.name != "nt" else datetime.now().strftime("%d %b %Y %I:%M %p")
+    now = _pulse_stamp(snapshot)
     lines = [f"<b>📊 Market Pulse — {now}</b>", ""]
 
     # Market mood (one-liner)
@@ -1680,7 +1756,8 @@ def format_fii_dii_msg(snapshot: Dict, delta: Optional[Dict] = None, slot_time: 
                 continue
             if "Capital" in mkt or "Equit" in mkt:
                 emoji = "🟢" if "Open" in st or "open" in st else "🔴" if "Close" in st else "🟡"
-                lines.append(f"{emoji} {mkt}: <b>{st}</b>")
+                _st = "Closed" if st.strip().lower() == "close" else st
+                lines.append(f"{emoji} {mkt}: <b>{_st}</b>")
         lines.append("")
 
     # FII/DII — only at pre-market and 9 PM
@@ -1729,7 +1806,7 @@ def format_fii_dii_msg(snapshot: Dict, delta: Optional[Dict] = None, slot_time: 
         # Brief FII/DII summary in non-FII slots
         sig = fd.get("signal", "")
         sig_emoji = {"Strong Bullish": "🐂🐂", "FII Bullish": "🐂", "DII Defensive": "🛡️", "Bearish": "🐻"}.get(sig, "❓")
-        lines.append(f"💰 FII/DII: {sig_emoji} {sig} (FII {_cr(fd['fii']['net'])} | DII {_cr(fd['dii']['net'])})")
+        lines.append(f"💰 FII/DII{_fii_age_label(fd)}: {sig_emoji} {sig} (FII {_cr(fd['fii']['net'])} | DII {_cr(fd['dii']['net'])})")
         lines.append("")
 
     # Key Indices (always shown)

@@ -14,8 +14,8 @@ data/daily/
 data/backup/
 data/snapshots/**/*.json
 !data/snapshots/last_snapshot.json
-data/watchlist/
-data/trading/
+# Watchlist/trading records must persist between CI sessions (they are the learning evidence)
+data/watchlist/*_NS.json
 logs/
 
 # Generated Excel backups (keep main tracker + seed CSV; ignore generated outputs)

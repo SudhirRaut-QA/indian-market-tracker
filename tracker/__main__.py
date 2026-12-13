@@ -59,6 +59,32 @@ install_log_redaction()          # mask bot tokens / keys in any log line or tra
 logger = logging.getLogger("tracker")
 
 
+def _first_today(kind: str) -> bool:
+    """True the first time `kind` is requested on this trading date (state in data/sent_once.json).
+
+    Used for messages whose content does not change intraday (history targets, report card) so
+    Telegram gets them once per day instead of in every session.
+    """
+    try:
+        from .scheduler import _now_ist, _trading_date
+        path = config.DATA_DIR / "sent_once.json"
+        today = _trading_date(_now_ist()).isoformat()
+        try:
+            state = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            state = {}
+        if kind in state.get(today, []):
+            return False
+        state = {today: state.get(today, [])}          # keep only today
+        state[today].append(kind)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(state), encoding="utf-8")
+        tmp.replace(path)
+        return True
+    except Exception:
+        return True
+
+
 def run_once(
     include_sectors: bool = True,
     include_options: bool = True,
@@ -181,6 +207,18 @@ def run_once(
     delta, is_first = delta_engine.process(snapshot)
     if is_first:
         logger.info("First run — no delta comparison available yet")
+    # Never present "since last check" moves that actually span overnight (previous session's
+    # last snapshot vs today's open looks like a crash/rally but is just the gap).
+    if delta:
+        try:
+            from .scheduler import _now_ist, _trading_date
+            _prev = datetime.fromisoformat(str(delta.get("prev_time") or "")[:19])
+            if _prev.date() != _trading_date(_now_ist()):
+                for _k in ("indices", "sectors", "commodities", "forex"):
+                    delta[_k] = None
+                logger.info("Delta spans a previous day - price comparisons suppressed")
+        except Exception:
+            pass
 
     # 3. Save JSON snapshot
     if save_json:
@@ -262,7 +300,11 @@ def run_once(
 
         # Determine if market is closed (post-market, evening, or holiday)
         _post_market = slot_time in ("18:00", "21:00")
-        _market_closed = use_cache  # cache mode = market closed
+        # Closed = cache mode, post-market slots, or any run outside 08:00-17:00 IST / on weekends.
+        # Late catch-up runs therefore never replay intraday-only sections with stale prices.
+        _ist_chk = datetime.now(ist)
+        _off_hours = _ist_chk.hour >= 17 or _ist_chk.hour < 8 or _ist_chk.weekday() >= 5
+        _market_closed = use_cache or _post_market or _off_hours
 
         # Delta alert (if significant changes)
         if delta and not _market_closed:
@@ -358,7 +400,7 @@ def run_once(
         # History-based targets (plain-English, back-tested)
         if analytics and not _market_closed:
             try:
-                tmsg = format_targets_msg(analytics)
+                tmsg = format_targets_msg(analytics) if _first_today("targets") else None
                 if tmsg:
                     messages.append(("🎯 Targets", tmsg))
                 inst = analytics.get("institutions") or {}
@@ -369,7 +411,14 @@ def run_once(
                     if imsg:
                         messages.append(("🏛 Institutions", imsg))
                 from .learning import format_learning_msg
-                lmsg = format_learning_msg(analytics.get("learning"))
+                lmsg = None
+                if ist_now.hour >= 15 or slot_time is None:          # report card once, after the close
+                    lmsg = format_learning_msg(analytics.get("learning")) if _first_today("learning") else None
+                if ist_now.hour >= 15 or slot_time is None:
+                    from .performance import format_report_card
+                    card = format_report_card(analytics.get("performance"), analytics.get("learning"))
+                    if card and _first_today("report_card"):
+                        lmsg = (lmsg or "<b>🧠 What the tracker has learned</b>") + card
                 if lmsg:
                     messages.append(("🧠 Learning", lmsg))
             except Exception as _e:

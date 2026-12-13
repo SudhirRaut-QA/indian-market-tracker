@@ -16,13 +16,14 @@ def format_visual_msg(snapshot: Dict) -> Optional[str]:
     lines = ["<b>📊 Market in pictures</b>"]
     sectors = snapshot.get("sectors") or {}
     if sectors:
-        rows = sorted(((_short(n), _num(d.get("index_pct"))) for n, d in sectors.items()),
+        from .telegram_bot import _sector_display
+        rows = sorted(((_sector_display(n), _num(d.get("index_pct"))) for n, d in sectors.items()),
                       key=lambda x: x[1], reverse=True)
         pick = rows[:6] + ([r for r in rows[-4:] if r not in rows[:6]])
         scale = max(abs(v) for _, v in pick) or 1
         lines.append("<pre>")
         for n, v in pick:
-            icon = "🟢" if v > 0 else ("🔴" if v < 0 else "⚪")
+            icon = "🟢" if v >= 0.5 else ("🔴" if v <= -0.5 else "⚪")   # same bands as the heatmap
             lines.append(f"{icon} {n[:12]:<12} {v:>+6.2f}% {_bar(v, scale)}")
         lines.append("</pre>")
     n50 = (snapshot.get("indices") or {}).get("NIFTY 50") or {}

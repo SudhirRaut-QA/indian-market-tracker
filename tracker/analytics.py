@@ -405,6 +405,11 @@ def run_analysis(snapshot: Dict, trading_setups: Optional[Dict] = None) -> Dict:
             result["learning"] = learning.process(result, lambda y: fetch_history(y, session=sess))
         except Exception as e:
             logger.warning(f"Learning skipped: {e}")
+        try:
+            from . import performance
+            result["performance"] = performance.process(lambda y: fetch_history(y, session=sess))
+        except Exception as e:
+            logger.warning(f"Performance report skipped: {e}")
         logger.info(f"Analytics: {len(result['market'])} indices, {len(result['ideas'])} ideas "
                     f"in {time.time() - started:.0f}s")
     except Exception as e:

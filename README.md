@@ -255,6 +255,7 @@ indian-market-tracker/
 │   ├── interactive_bot.py        Telegram command handler (/watchlist, /help)
 │   ├── analytics.py               1-year history patterns, ATR targets, back-tests
 │   ├── learning.py                Self-learning ledger: scores which logic hits target first
+│   ├── performance.py             Report card: scores watchlist picks at +1/+3/+5 sessions vs Nifty, finds why they failed, writes rules
 │   ├── institutions.py            FII/DII quarterly holdings of the Nifty 50 + trend analysis
 │   ├── dashboard.py               Graphical Dashboard sheet (dynamic charts)
 │   ├── visuals.py                 Text-mode charts for Telegram

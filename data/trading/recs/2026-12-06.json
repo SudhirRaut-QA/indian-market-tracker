@@ -1,0 +1,1907 @@
+[
+  {
+    "slot": "manual",
+    "bias": {
+      "score": -10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹743Cr",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1430.92,
+        "risk_reward": 4.55,
+        "direction_score": 22.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13081.0,
+        "stop_loss": 12767.58,
+        "risk_reward": 3.27,
+        "direction_score": 32.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1690.4,
+        "stop_loss": 1648.74,
+        "risk_reward": 1.92,
+        "direction_score": 32.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "SBIN",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 1126.9,
+        "entry": 1126.9,
+        "target": 1151.1,
+        "stop_loss": 1119.53,
+        "risk_reward": 3.28,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +15%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "UNIONBANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 208.97,
+        "entry": 208.97,
+        "target": 217.22,
+        "stop_loss": 207.95,
+        "risk_reward": 8.09,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.67,
+        "target": 290.69,
+        "stop_loss": 283.25,
+        "risk_reward": 4.24,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +18%",
+          "Outperforming sector by +2.4%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4168.7,
+        "stop_loss": 4079.52,
+        "risk_reward": 1.72,
+        "direction_score": 32.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 2207,
+        "entry": 2207,
+        "target": 2263.6,
+        "stop_loss": 2189.91,
+        "risk_reward": 3.31,
+        "direction_score": 22.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1587.7,
+        "entry": 1581.99,
+        "target": 1524.57,
+        "stop_loss": 1593.11,
+        "risk_reward": 5.16,
+        "direction_score": -18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -28%",
+          "Trading above pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2592,
+        "entry": 2592,
+        "target": 2637.93,
+        "stop_loss": 2561.32,
+        "risk_reward": 1.5,
+        "direction_score": 42.0,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Outperforming sector by +1.7%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 302.15,
+        "entry": 302.15,
+        "target": 308.78,
+        "stop_loss": 300.77,
+        "risk_reward": 4.8,
+        "direction_score": 22.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.63,
+        "entry": 14.72,
+        "target": 14.57,
+        "stop_loss": 14.76,
+        "risk_reward": 3.75,
+        "direction_score": -18.0,
+        "confidence_score": 22,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -4.1%",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1407.77,
+        "risk_reward": 1.56,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)",
+          "RS vs sector: +2.3%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "KOTAKBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 529.95,
+        "entry": 529.95,
+        "target": 550.05,
+        "stop_loss": 516.95,
+        "risk_reward": 1.55,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)",
+          "RS vs sector: +2.2%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1704.57,
+        "stop_loss": 1638.06,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MAHABANK",
+        "category": "Momentum",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 99.99,
+        "entry": 99.99,
+        "target": 102.49,
+        "stop_loss": 98.01,
+        "risk_reward": 1.26,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13162.02,
+        "stop_loss": 12648.39,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4215.11,
+        "stop_loss": 4050.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Momentum",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.38,
+        "target": 295.3,
+        "stop_loss": 277.8,
+        "risk_reward": 1.66,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +4.4% on ₹736Cr",
+          "RS vs sector: +3.1%"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "manual",
+    "bias": {
+      "score": -10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹743Cr",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1430.92,
+        "risk_reward": 4.55,
+        "direction_score": 22.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13081.0,
+        "stop_loss": 12767.58,
+        "risk_reward": 3.27,
+        "direction_score": 32.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1690.4,
+        "stop_loss": 1648.74,
+        "risk_reward": 1.92,
+        "direction_score": 32.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "SBIN",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 1126.9,
+        "entry": 1126.9,
+        "target": 1151.1,
+        "stop_loss": 1119.53,
+        "risk_reward": 3.28,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +15%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "UNIONBANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 208.97,
+        "entry": 208.97,
+        "target": 217.22,
+        "stop_loss": 207.95,
+        "risk_reward": 8.09,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.67,
+        "target": 290.69,
+        "stop_loss": 283.25,
+        "risk_reward": 4.24,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +18%",
+          "Outperforming sector by +2.4%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4168.7,
+        "stop_loss": 4079.52,
+        "risk_reward": 1.72,
+        "direction_score": 32.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 2207,
+        "entry": 2207,
+        "target": 2263.6,
+        "stop_loss": 2189.91,
+        "risk_reward": 3.31,
+        "direction_score": 22.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1587.7,
+        "entry": 1581.99,
+        "target": 1524.57,
+        "stop_loss": 1593.11,
+        "risk_reward": 5.16,
+        "direction_score": -18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -28%",
+          "Trading above pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2592,
+        "entry": 2592,
+        "target": 2637.93,
+        "stop_loss": 2561.32,
+        "risk_reward": 1.5,
+        "direction_score": 42.0,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Outperforming sector by +1.7%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 302.15,
+        "entry": 302.15,
+        "target": 308.78,
+        "stop_loss": 300.77,
+        "risk_reward": 4.8,
+        "direction_score": 22.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.63,
+        "entry": 14.72,
+        "target": 14.57,
+        "stop_loss": 14.76,
+        "risk_reward": 3.75,
+        "direction_score": -18.0,
+        "confidence_score": 22,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -4.1%",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1407.77,
+        "risk_reward": 1.56,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)",
+          "RS vs sector: +2.3%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "KOTAKBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 529.95,
+        "entry": 529.95,
+        "target": 550.05,
+        "stop_loss": 516.95,
+        "risk_reward": 1.55,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)",
+          "RS vs sector: +2.2%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1704.57,
+        "stop_loss": 1638.06,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MAHABANK",
+        "category": "Momentum",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 99.99,
+        "entry": 99.99,
+        "target": 102.49,
+        "stop_loss": 98.01,
+        "risk_reward": 1.26,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13162.02,
+        "stop_loss": 12648.39,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4215.11,
+        "stop_loss": 4050.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Momentum",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.38,
+        "target": 295.3,
+        "stop_loss": 277.8,
+        "risk_reward": 1.66,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +4.4% on ₹736Cr",
+          "RS vs sector: +3.1%"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "manual",
+    "bias": {
+      "score": -10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹743Cr",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1430.92,
+        "risk_reward": 4.55,
+        "direction_score": 22.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13081.0,
+        "stop_loss": 12767.58,
+        "risk_reward": 3.27,
+        "direction_score": 32.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1690.4,
+        "stop_loss": 1648.74,
+        "risk_reward": 1.92,
+        "direction_score": 32.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "SBIN",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 1126.9,
+        "entry": 1126.9,
+        "target": 1151.1,
+        "stop_loss": 1119.53,
+        "risk_reward": 3.28,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +15%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "UNIONBANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 208.97,
+        "entry": 208.97,
+        "target": 217.22,
+        "stop_loss": 207.95,
+        "risk_reward": 8.09,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.67,
+        "target": 290.69,
+        "stop_loss": 283.25,
+        "risk_reward": 4.24,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +18%",
+          "Outperforming sector by +2.4%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4168.7,
+        "stop_loss": 4079.52,
+        "risk_reward": 1.72,
+        "direction_score": 32.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 2207,
+        "entry": 2207,
+        "target": 2263.6,
+        "stop_loss": 2189.91,
+        "risk_reward": 3.31,
+        "direction_score": 22.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1587.7,
+        "entry": 1581.99,
+        "target": 1524.57,
+        "stop_loss": 1593.11,
+        "risk_reward": 5.16,
+        "direction_score": -18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -28%",
+          "Trading above pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2592,
+        "entry": 2592,
+        "target": 2637.93,
+        "stop_loss": 2561.32,
+        "risk_reward": 1.5,
+        "direction_score": 42.0,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Outperforming sector by +1.7%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 302.15,
+        "entry": 302.15,
+        "target": 308.78,
+        "stop_loss": 300.77,
+        "risk_reward": 4.8,
+        "direction_score": 22.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.63,
+        "entry": 14.72,
+        "target": 14.57,
+        "stop_loss": 14.76,
+        "risk_reward": 3.75,
+        "direction_score": -18.0,
+        "confidence_score": 22,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -4.1%",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1407.77,
+        "risk_reward": 1.56,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)",
+          "RS vs sector: +2.3%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "KOTAKBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 529.95,
+        "entry": 529.95,
+        "target": 550.05,
+        "stop_loss": 516.95,
+        "risk_reward": 1.55,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)",
+          "RS vs sector: +2.2%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1704.57,
+        "stop_loss": 1638.06,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MAHABANK",
+        "category": "Momentum",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 99.99,
+        "entry": 99.99,
+        "target": 102.49,
+        "stop_loss": 98.01,
+        "risk_reward": 1.26,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13162.02,
+        "stop_loss": 12648.39,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4215.11,
+        "stop_loss": 4050.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Momentum",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.38,
+        "target": 295.3,
+        "stop_loss": 277.8,
+        "risk_reward": 1.66,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +4.4% on ₹736Cr",
+          "RS vs sector: +3.1%"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "manual",
+    "bias": {
+      "score": -10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹743Cr",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1430.92,
+        "risk_reward": 4.55,
+        "direction_score": 22.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13081.0,
+        "stop_loss": 12767.58,
+        "risk_reward": 3.27,
+        "direction_score": 32.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1690.4,
+        "stop_loss": 1648.74,
+        "risk_reward": 1.92,
+        "direction_score": 32.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "SBIN",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 1126.9,
+        "entry": 1126.9,
+        "target": 1151.1,
+        "stop_loss": 1119.53,
+        "risk_reward": 3.28,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +15%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "UNIONBANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 208.97,
+        "entry": 208.97,
+        "target": 217.22,
+        "stop_loss": 207.95,
+        "risk_reward": 8.09,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.67,
+        "target": 290.69,
+        "stop_loss": 283.25,
+        "risk_reward": 4.24,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +18%",
+          "Outperforming sector by +2.4%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4168.7,
+        "stop_loss": 4079.52,
+        "risk_reward": 1.72,
+        "direction_score": 32.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 2207,
+        "entry": 2207,
+        "target": 2263.6,
+        "stop_loss": 2189.91,
+        "risk_reward": 3.31,
+        "direction_score": 22.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1587.7,
+        "entry": 1581.99,
+        "target": 1524.57,
+        "stop_loss": 1593.11,
+        "risk_reward": 5.16,
+        "direction_score": -18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -28%",
+          "Trading above pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2592,
+        "entry": 2592,
+        "target": 2637.93,
+        "stop_loss": 2561.32,
+        "risk_reward": 1.5,
+        "direction_score": 42.0,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Outperforming sector by +1.7%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 302.15,
+        "entry": 302.15,
+        "target": 308.78,
+        "stop_loss": 300.77,
+        "risk_reward": 4.8,
+        "direction_score": 22.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.63,
+        "entry": 14.72,
+        "target": 14.57,
+        "stop_loss": 14.76,
+        "risk_reward": 3.75,
+        "direction_score": -18.0,
+        "confidence_score": 22,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -4.1%",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1407.77,
+        "risk_reward": 1.56,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)",
+          "RS vs sector: +2.3%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "KOTAKBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 529.95,
+        "entry": 529.95,
+        "target": 550.05,
+        "stop_loss": 516.95,
+        "risk_reward": 1.55,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)",
+          "RS vs sector: +2.2%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1704.57,
+        "stop_loss": 1638.06,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MAHABANK",
+        "category": "Momentum",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 99.99,
+        "entry": 99.99,
+        "target": 102.49,
+        "stop_loss": 98.01,
+        "risk_reward": 1.26,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13162.02,
+        "stop_loss": 12648.39,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4215.11,
+        "stop_loss": 4050.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Momentum",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.38,
+        "target": 295.3,
+        "stop_loss": 277.8,
+        "risk_reward": 1.66,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +4.4% on ₹736Cr",
+          "RS vs sector: +3.1%"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "manual",
+    "bias": {
+      "score": -10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹743Cr",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1430.92,
+        "risk_reward": 4.55,
+        "direction_score": 22.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13081.0,
+        "stop_loss": 12767.58,
+        "risk_reward": 3.27,
+        "direction_score": 32.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1690.4,
+        "stop_loss": 1648.74,
+        "risk_reward": 1.92,
+        "direction_score": 32.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "SBIN",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 1126.9,
+        "entry": 1126.9,
+        "target": 1151.1,
+        "stop_loss": 1119.53,
+        "risk_reward": 3.28,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +15%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "UNIONBANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 208.97,
+        "entry": 208.97,
+        "target": 217.22,
+        "stop_loss": 207.95,
+        "risk_reward": 8.09,
+        "direction_score": 22.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.67,
+        "target": 290.69,
+        "stop_loss": 283.25,
+        "risk_reward": 4.24,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +18%",
+          "Outperforming sector by +2.4%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4168.7,
+        "stop_loss": 4079.52,
+        "risk_reward": 1.72,
+        "direction_score": 32.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 2207,
+        "entry": 2207,
+        "target": 2263.6,
+        "stop_loss": 2189.91,
+        "risk_reward": 3.31,
+        "direction_score": 22.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1587.7,
+        "entry": 1581.99,
+        "target": 1524.57,
+        "stop_loss": 1593.11,
+        "risk_reward": 5.16,
+        "direction_score": -18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -28%",
+          "Trading above pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2592,
+        "entry": 2592,
+        "target": 2637.93,
+        "stop_loss": 2561.32,
+        "risk_reward": 1.5,
+        "direction_score": 42.0,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Outperforming sector by +1.7%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 302.15,
+        "entry": 302.15,
+        "target": 308.78,
+        "stop_loss": 300.77,
+        "risk_reward": 4.8,
+        "direction_score": 22.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.63,
+        "entry": 14.72,
+        "target": 14.57,
+        "stop_loss": 14.76,
+        "risk_reward": 3.75,
+        "direction_score": -18.0,
+        "confidence_score": 22,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -4.1%",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "AXISBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1443,
+        "entry": 1443,
+        "target": 1497.93,
+        "stop_loss": 1407.77,
+        "risk_reward": 1.56,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)",
+          "RS vs sector: +2.3%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "KOTAKBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 529.95,
+        "entry": 529.95,
+        "target": 550.05,
+        "stop_loss": 516.95,
+        "risk_reward": 1.55,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)",
+          "RS vs sector: +2.2%"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "ICICIBANK",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1663,
+        "entry": 1663,
+        "target": 1704.57,
+        "stop_loss": 1638.06,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MAHABANK",
+        "category": "Momentum",
+        "sector": "PSU Bank",
+        "direction": "LONG",
+        "ltp": 99.99,
+        "entry": 99.99,
+        "target": 102.49,
+        "stop_loss": 98.01,
+        "risk_reward": 1.26,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12841,
+        "entry": 12841,
+        "target": 13162.02,
+        "stop_loss": 12648.39,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "MCX",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4112.3,
+        "entry": 4112.3,
+        "target": 4215.11,
+        "stop_loss": 4050.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      },
+      {
+        "slot": "manual",
+        "symbol": "BANKBARODA",
+        "category": "Momentum",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 289,
+        "entry": 284.38,
+        "target": 295.3,
+        "stop_loss": 277.8,
+        "risk_reward": 1.66,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +4.4% on ₹736Cr",
+          "RS vs sector: +3.1%"
+        ]
+      }
+    ]
+  }
+]
