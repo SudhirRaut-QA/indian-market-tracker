@@ -240,7 +240,8 @@ def run_once(
 
         # Save intraday recs for EOD review (skip post-market slots)
         _intraday_slots = ("09:00", "09:08", "09:15", "09:30", "11:00")
-        if slot_time in _intraday_slots or slot_time is None:
+        _is_weekend = datetime.now(ist).weekday() >= 5
+        if (slot_time in _intraday_slots or slot_time is None) and not _is_weekend:
             today_str = datetime.now(ist).strftime("%Y-%m-%d")
             try:
                 save_recommendations(trading_setups, slot_time or "manual", today_str)
