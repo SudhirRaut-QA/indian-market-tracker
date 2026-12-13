@@ -240,6 +240,16 @@ def run_once(
             logger.warning(f"Institutions skipped: {_e}")
 
     # 4. Send Telegram messages
+    # Last-line duplicate guard: if another trigger already completed this scheduled slot
+    # today, do not message again (Excel is value-deduplicated separately).
+    if send_telegram and slot_time:
+        try:
+            from .scheduler import slot_done
+            if slot_done(slot_time):
+                logger.warning(f"Slot {slot_time} already completed today - Telegram skipped (duplicate guard)")
+                send_telegram = False
+        except Exception:
+            pass
     if send_telegram:
         messages = []
         if quality_notes:
