@@ -266,7 +266,8 @@ def run_once(
     analytics = None
     if snapshot.get("sectors") or snapshot.get("indices"):
         try:
-            analytics = run_analysis(snapshot, trading_setups)
+            _src = snapshot if snapshot.get("sectors") else (previous if previous and previous.get("sectors") else snapshot)
+            analytics = run_analysis(_src, trading_setups)
         except Exception as _e:
             logger.warning(f"Analytics skipped: {_e}")
     # 3d. FII/DII quarterly holdings of the Nifty 50 (cached; fetches only new filings)
@@ -327,34 +328,27 @@ def run_once(
         if include_sectors and snapshot.get("sectors") and not _market_closed:
             messages.append(("🏭 Sectors", format_sector_msg(snapshot, delta)))
 
-        # Watchlist: identify ONCE per day, track throughout
-        watchlist_file = os.path.join(str(config.DATA_DIR), "watchlist",
-                                      datetime.now().strftime("%Y-%m-%d") + ".json")
-        os.makedirs(os.path.dirname(watchlist_file), exist_ok=True)
-        watchlist = None
-        if include_sectors and snapshot.get("sectors"):
-            # Always load existing watchlist first (persist entry prices)
-            if os.path.exists(watchlist_file):
-                try:
-                    with open(watchlist_file, "r", encoding="utf-8") as wf:
-                        watchlist = json.load(wf)
-                    logger.info(f"Watchlist loaded: {len(watchlist)} stocks")
-                except Exception:
-                    watchlist = None
-
-            # Build watchlist ONLY if not yet created today (first slot)
-            if not watchlist:
-                watchlist = identify_watchlist(snapshot, count=5)
-                if watchlist:
-                    with open(watchlist_file, "w", encoding="utf-8") as wf:
-                        json.dump(watchlist, wf, ensure_ascii=False, indent=2)
-                    logger.info(f"Watchlist created: {[w['symbol'] for w in watchlist]}")
-
-            # Send watchlist tracking message (always — shows P&L vs morning entry)
-            if watchlist:
-                wl_msg = format_watchlist_msg(snapshot, watchlist)
-                if wl_msg:
-                    messages.append(("🎯 Watchlist", wl_msg))
+        # Daily picks: created at the FIRST run of the trading day, validated at 11:00 and after close
+        try:
+            from . import picks as picks_mod
+            from .scheduler import _now_ist, _trading_date
+            _tdate = _trading_date(_now_ist()).isoformat()
+            _ideas = (analytics or {}).get("ideas") or []
+            day_picks, created = picks_mod.ensure_today(_tdate, snapshot, previous, _ideas)
+            if created:
+                _src, _kind = picks_mod.pick_source(snapshot, previous, _tdate)
+                pm = picks_mod.format_morning_msg(day_picks, _kind)
+                if pm:
+                    messages.append(("🌅 Picks", pm))
+            _stage = picks_mod.stage_for(slot_time, ist_now)
+            if day_picks and _stage and snapshot.get("sectors") and not created:
+                summ = picks_mod.check(day_picks, snapshot, _stage)
+                picks_mod.save(_tdate, day_picks)
+                cm = picks_mod.format_check_msg(day_picks, _stage, summ)
+                if cm:
+                    messages.append(("🏁 Picks check" if _stage == "close" else "🕐 Picks check", cm))
+        except Exception as _e:
+            logger.warning(f"Daily picks step failed: {_e}", exc_info=True)
 
         # Options — SKIP in post-market (stale)
         if include_options and snapshot.get("option_chain") and not _market_closed:

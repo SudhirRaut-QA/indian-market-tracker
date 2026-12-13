@@ -74,13 +74,14 @@ def score_pick(pick: Dict, date: str, h: Dict, nifty: Optional[Dict]) -> Optiona
     if nifty and ni0 and nifty["t"][ni0] == date:
         out["mkt_pct"] = round((nifty["c"][ni0] / nifty["c"][ni0 - 1] - 1) * 100, 2)
     done = 0
+    sign = -1 if pick.get("direction") == "DOWN" else 1          # DOWN picks are right when price falls
     for k in HORIZONS:
         j = i0 + k
         if j < len(h["c"]):
-            r = (h["c"][j] / entry - 1) * 100
+            r = sign * (h["c"][j] / entry - 1) * 100
             out[f"r{k}"] = round(r, 2)
             if nifty and ni0 is not None and ni0 + k < len(nifty["c"]) and nifty["t"][ni0] == date:
-                out[f"x{k}"] = round(r - (nifty["c"][ni0 + k] / nifty["c"][ni0] - 1) * 100, 2)
+                out[f"x{k}"] = round(r - sign * (nifty["c"][ni0 + k] / nifty["c"][ni0] - 1) * 100, 2)
             done += 1
     if not done:
         return None
@@ -151,9 +152,9 @@ def summarise(rows: List[Dict]) -> Dict:
     return out
 
 
-def diagnose(rows: List[Dict]) -> List[Dict]:
-    """Compare buckets of picks on the 3-day result; return lessons backed by enough evidence."""
-    scored = [r for r in rows if "r3" in r]
+def diagnose(rows: List[Dict], key: str = "r3") -> List[Dict]:
+    """Compare buckets of picks on one result column; return lessons backed by enough evidence."""
+    scored = [r for r in rows if key in r]
     tests = [
         ("chase", "Picks already up %.0f%%+ on the day they were chosen" % CHASE_PCT, "other picks",
          lambda r: r["entry_pct"] >= CHASE_PCT),
@@ -167,7 +168,7 @@ def diagnose(rows: List[Dict]) -> List[Dict]:
         b = [r for r in scored if not pred(r)]
         if len(a) < MIN_BUCKET or len(b) < MIN_BUCKET:
             continue
-        ha, hb = _rate(a, "r3"), _rate(b, "r3")
+        ha, hb = _rate(a, key), _rate(b, key)
         if ha is None or hb is None or abs(ha - hb) < GAP_PP:
             continue
         lessons.append({"code": code, "worse": ha < hb, "a": a_name, "b": b_name,
@@ -192,6 +193,42 @@ def learned_rules() -> Dict:
     return _load(RULES_PATH, {"chase_cap": None})
 
 
+# ───────────────────────────── same-day picks ───────────────────────────────
+def picks_rows() -> List[Dict]:
+    """Rows from every day's pick file that has a close verdict (direction-signed same-day result)."""
+    rows = []
+    if not WL_DIR.exists():
+        return rows
+    for p in sorted(WL_DIR.iterdir()):
+        if not _DATE_FILE.match(p.name):
+            continue
+        for pick in _load(p, []) or []:
+            c = pick.get("close") if isinstance(pick, dict) else None
+            if not c:
+                continue
+            sign = -1 if pick.get("direction") == "DOWN" else 1
+            rows.append({"date": p.stem, "symbol": pick.get("symbol"), "entry_pct": float(pick.get("entry_pct") or 0),
+                         "cap": pick.get("cap", ""), "mkt_pct": c.get("mkt", 0), "r0": sign * c["pct"],
+                         "ok": bool(c.get("ok")), "code": c.get("code"), "dir": pick.get("direction", "UP"),
+                         "source": pick.get("source", "")})
+    return rows
+
+
+def picks_summary(rows: List[Dict]) -> Dict:
+    if not rows:
+        return {}
+    out = {"n": len(rows), "days": len({r["date"] for r in rows}),
+           "right": round(sum(r["ok"] for r in rows) / len(rows) * 100),
+           "avg": round(sum(r["r0"] for r in rows) / len(rows), 2), "by_source": {}, "why": {}}
+    for src in {r["source"] for r in rows}:
+        sub = [r for r in rows if r["source"] == src]
+        out["by_source"][src or "?"] = {"n": len(sub), "right": round(sum(r["ok"] for r in sub) / len(sub) * 100)}
+    for r in rows:
+        if not r["ok"] and r.get("code"):
+            out["why"][r["code"]] = out["why"].get(r["code"], 0) + 1
+    return out
+
+
 # ───────────────────────────── intraday summary ─────────────────────────────
 def intraday_summary() -> Dict:
     days, win, loss, not_taken = 0, 0, 0, 0
@@ -211,11 +248,13 @@ def intraday_summary() -> Dict:
 
 # ───────────────────────────── orchestration / text ─────────────────────────
 def process(fetch: Callable[[str], Optional[Dict]]) -> Dict:
-    out = {"watchlist": None, "lessons": [], "rules": {}, "intraday": {}}
+    out = {"watchlist": None, "picks": {}, "lessons": [], "rules": {}, "intraday": {}}
     try:
         rows = evaluate_watchlist(fetch)
         out["watchlist"] = summarise(rows) if rows else None
-        out["lessons"] = diagnose(rows)
+        prow = picks_rows()
+        out["picks"] = picks_summary(prow)
+        out["lessons"] = diagnose(rows) + diagnose(prow, "r0")
         out["rules"] = update_rules(out["lessons"])
         out["intraday"] = intraday_summary()
     except Exception as e:
@@ -229,6 +268,10 @@ def format_report_card(perf: Dict, learning: Optional[Dict]) -> Optional[str]:
         return None
     lines = ["", "<b>📒 Report card - are our suggestions right?</b>", "<pre>"]
     have = False
+    pk = perf.get("picks") or {}
+    if pk.get("n"):
+        have = True
+        lines.append(f"Daily picks      right {pk['right']:>3}%  avg {pk['avg']:+.2f}%  ({pk['n']} picks, {pk['days']}d)")
     wl = perf.get("watchlist")
     if wl and wl["n"]:
         have = True
@@ -250,6 +293,12 @@ def format_report_card(perf: Dict, learning: Optional[Dict]) -> Optional[str]:
         verdict = "did worse" if ls["worse"] else "did better"
         notes.append(f"• {ls['a']} {verdict}: {ls['a_hit']}% vs {ls['b_hit']}% for {ls['b']} "
                      f"({ls['a_n']}/{ls['b_n']} picks).")
+    names = {"market": "market moved against us", "faded": "gap then fade", "lagged": "lagged the Nifty",
+             "specific": "stock-specific"}
+    why = (pk.get("why") or {})
+    if why:
+        top = ", ".join(f"{names.get(k, k)} {v}" for k, v in sorted(why.items(), key=lambda x: -x[1])[:3])
+        notes.append(f"• Why daily picks missed: {top}.")
     if (perf.get("rules") or {}).get("chase_cap"):
         notes.append(f"→ Fix applied: stocks already up {perf['rules']['chase_cap']:.0f}%+ are now ranked lower.")
     if notes:

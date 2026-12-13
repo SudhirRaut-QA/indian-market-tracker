@@ -73,6 +73,90 @@ def test_report_card_text():
     assert P.format_report_card({"watchlist": None, "intraday": {}}, None) is None
 
 
+# ── daily picks ──
+from datetime import datetime
+from tracker import picks as K
+
+
+def _stock(sym, last, pct, **kw):
+    d = {"symbol": sym, "last": last, "pct": pct, "open": last, "high": last, "low": last, "prev_close": last,
+         "volume": 1e6, "value_cr": 800, "year_high": last * 1.1, "year_low": last * 0.6, "chg_30d": 5, "near_52l": 40}
+    d.update(kw)
+    return d
+
+
+def _snap(stocks, nifty=0.0, ts="2026-12-11T21:00:00"):
+    return {"timestamp": ts, "indices": {"NIFTY 50": {"pct": nifty}},
+            "sectors": {"NIFTY 50": {"index_pct": nifty, "stocks": stocks}}}
+
+
+def test_picks_created_once_before_open_and_idempotent():
+    prev = _snap([_stock(f"S{i}", 100 + i, 1 + i * 0.1) for i in range(8)])
+    now = {"timestamp": "2026-12-14T09:00:00", "indices": {"NIFTY 50": {"pct": 0}}}      # no sectors yet
+    ideas = [{"name": "S7", "kind": "STOCK", "direction": "UP", "price": 107, "target1": 110, "stop": 104,
+              "patterns": ["BREAKOUT"], "hit_rate": 60, "sector": "X", "score": 3},
+             {"name": "S1", "kind": "STOCK", "direction": "DOWN", "price": 101, "target1": 98, "stop": 103,
+              "patterns": [], "hit_rate": None, "sector": "X", "score": -3}]
+    old = K.WL_DIR
+    with tempfile.TemporaryDirectory() as d:
+        K.WL_DIR = Path(d)
+        try:
+            picks, created = K.ensure_today("2026-12-14", now, prev, ideas)
+            assert created and len(picks) >= 4
+            assert any(p["source"] == "history" and p["direction"] == "DOWN" for p in picks)
+            assert all(p["ref_kind"] == "previous close" for p in picks)
+            again, created2 = K.ensure_today("2026-12-14", now, prev, ideas)
+            assert not created2 and [p["symbol"] for p in again] == [p["symbol"] for p in picks]
+            assert "Today's Picks" in K.format_morning_msg(picks, "previous close")
+        finally:
+            K.WL_DIR = old
+
+
+def test_check_verdicts_and_reasons():
+    picks = [{"symbol": "UPOK", "direction": "UP", "entry_ltp": 100},
+             {"symbol": "UPFADE", "direction": "UP", "entry_ltp": 100},
+             {"symbol": "DNOK", "direction": "DOWN", "entry_ltp": 100, "target": 97, "stop": 103}]
+    snap = _snap([_stock("UPOK", 102, 2), _stock("UPFADE", 100.2, 0.2, open=102),
+                  _stock("DNOK", 98, -2, low=96.5)], nifty=0.3)
+    s = K.check(picks, snap, "close")
+    assert s["right"] == 2 and s["total"] == 3
+    assert picks[1]["close"]["code"] == "faded" and not picks[1]["close"]["ok"]
+    assert picks[2]["close"].get("level") == "target"
+    msg = K.format_check_msg(picks, "close", s)
+    assert "2 of 3" in msg and "What went wrong" in msg
+    bear = _snap([_stock("UPFADE", 98, -2)], nifty=-1.0)
+    p2 = [{"symbol": "UPFADE", "direction": "UP", "entry_ltp": 100}]
+    K.check(p2, bear, "mid")
+    assert p2[0]["mid"]["code"] == "market"
+
+
+def test_stage_for():
+    assert K.stage_for("11:00", datetime(2026, 12, 14, 11, 0)) == "mid"
+    assert K.stage_for("15:35", datetime(2026, 12, 14, 15, 35)) == "close"
+    assert K.stage_for("09:30", datetime(2026, 12, 14, 9, 30)) is None
+
+
+def test_picks_feed_report_card():
+    old = P.WL_DIR
+    with tempfile.TemporaryDirectory() as d:
+        P.WL_DIR = Path(d)
+        try:
+            for day in ("2026-12-14", "2026-12-15"):
+                (Path(d) / f"{day}.json").write_text(json.dumps([
+                    {"symbol": "A", "direction": "UP", "source": "momentum", "entry_pct": 1,
+                     "close": {"pct": 1.0, "ok": True, "mkt": 0.2}},
+                    {"symbol": "B", "direction": "DOWN", "source": "history", "entry_pct": 1,
+                     "close": {"pct": 2.0, "ok": False, "mkt": 0.2, "code": "faded"}}]), encoding="utf-8")
+            rows = P.picks_rows()
+            assert len(rows) == 4 and rows[1]["r0"] == -2.0            # DOWN pick that rose = -2
+            sm = P.picks_summary(rows)
+            assert sm["right"] == 50 and sm["why"] == {"faded": 2}
+            t = P.format_report_card({"picks": sm, "watchlist": None, "lessons": [], "rules": {}, "intraday": {}}, None)
+            assert "Daily picks" in t and "gap then fade" in t
+        finally:
+            P.WL_DIR = old
+
+
 if __name__ == "__main__":
     import sys, traceback
     bad = 0
