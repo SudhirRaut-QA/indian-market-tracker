@@ -120,6 +120,9 @@ GLOBAL_MACRO_SYMBOLS = {
 # DATA STORAGE
 # =============================================================================
 DATA_DIR = PROJECT_ROOT / "data"
+
+# How far ahead (days) upcoming dividends / corporate actions are fetched and listed
+CORPORATE_WINDOW_DAYS = 30
 EXCEL_DIR = DATA_DIR / "excel"
 EXCEL_FILE = EXCEL_DIR / "market_tracker.xlsx"
 DRIVE_EXCEL_NAME = "market_tracker.xlsx"  # Permanent name for Google Drive

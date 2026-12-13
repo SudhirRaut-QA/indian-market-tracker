@@ -602,3 +602,55 @@ NSE is closed on weekends, Indian public holidays (Diwali, Republic Day, etc.), 
 | (10 Dec - latest published) | FII/DII figures are from an earlier day because NSE has not published today's yet |
 | (closing data) | Run after midnight: data belongs to the previous trading day |
 | "Since last check" | Only shown when the previous snapshot is from the **same** trading day |
+
+---
+
+## 📚 Key terms: what they are and why they matter
+
+### Risk & price-range terms
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **ATR** (Average True Range) | The average distance a stock moves in one day, over the last ~14 days (includes gaps). A stock with ATR ₹20 usually swings about ₹20 a day. | Sets **realistic targets and stops**. A stop closer than 1 ATR is hit by normal noise; a target 5 ATR away rarely arrives. The tracker tests 1.0x/1.5x/2.0x/3.0x ATR and keeps whichever has worked best. |
+| **VIX** (India VIX) | The market's "fear gauge": expected Nifty swing over the next 30 days, in %. Under ~14 calm, 14-18 normal, 18-24 nervous, above 24 scared. | High VIX = bigger swings both ways, so use smaller positions and wider stops. A rising VIX on a falling market often signals more trouble. |
+| **Stop-loss (SL)** | The price at which you exit a losing trade. | Caps the loss on any single idea; position size is chosen so a stop-out costs only 0.5-2% of capital. |
+| **R:R** (reward-to-risk) | (Target - Entry) / (Entry - Stop). | Below 1.0 you risk more than you can gain. With R:R of 2 you can be right only 40% of the time and still profit. |
+| **Edge** (daily picks) | A pick's move minus the Nifty's move, in the expected direction. | Tells whether the pick added value or just rode the market. |
+
+### Options terms
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **OI** (Open Interest) | Number of option/futures contracts still open (not yet closed). | Shows where traders have placed their bets. Rising OI with rising price = fresh buying; rising OI with falling price = fresh selling. |
+| **Δ OI** | Change in OI since the previous day/check. | Shows where *new* money is going. Big Δ OI at a strike marks a level traders are defending. |
+| **Call OI (resistance) / Put OI (support)** | Strikes with the most open Call / Put contracts. | Call writers defend a ceiling (resistance); put writers defend a floor (support). Price often stalls at these strikes. |
+| **PCR** (Put-Call Ratio) | Total Put OI / total Call OI. Above ~1.2 = bullish (more puts written = floor beneath), below ~0.7 = bearish, between = undecided. | A quick read of crowd positioning. Extreme values can also mean the move is overdone and may reverse. |
+| **Max Pain** | The strike where option buyers lose the most money at expiry. | Prices tend to drift toward it near expiry, so it is a rough magnet for expiry day. |
+
+### Price levels
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **Pivot / S1, R1** | Support and resistance levels computed from yesterday's high, low and close. | Many traders watch the same numbers, which makes them self-fulfilling reference points. |
+| **CPR** (Central Pivot Range) | The band between the pivot and its two neighbouring levels. Narrow (under ~0.3%) = a trending day is likely; wide = sideways. | Helps choose between trend-following and range trading for the day. |
+| **52W High / Low** | Highest / lowest price in the last 52 weeks. | Near the high = possible breakout; near the low = possible bounce **or** a falling knife. Picks near the low are penalised. |
+| **RS** (Relative Strength) | A stock's % move minus its sector's % move. | A stock rising while its sector falls shows real demand; leaders often keep leading. |
+| **LTP** | Last Traded Price. | The current price used for every calculation. |
+| **Breadth** (e.g. 36 up / 14 down) | How many stocks in an index rose vs fell. | A rally with strong breadth is healthier than one carried by 3-4 heavyweights. |
+
+### Money-flow terms
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **FII / DII net** | Foreign / Indian institutions' buy minus sell, in ₹ Crore (Cr = 10 million). | FIIs moving the market while DIIs absorb the selling is typical; both buying = strong support. Published after the close, so morning messages show the previous day. |
+| **Δ%, Cr, M, K** | % change; Crore (10,000,000); Million; Thousand (volumes). | Reading volume at a glance: 8.9Cr = 89 million shares. |
+| **DXY** | The US dollar index. | A stronger dollar usually pulls money out of emerging markets and pressures gold/commodities. |
+| **Brent** | Global crude oil benchmark ($/barrel). | India imports most of its oil, so high crude hurts the rupee, inflation and oil-marketing companies. |
+| **MCX proxies** | Global gold/silver/crude/natural-gas futures shown as drivers of MCX (Indian commodity exchange) prices. | They lead the Indian commodity move. |
+
+### Dividend terms (📄 Upcoming Dividends table)
+| Term | What it is | Why it matters |
+|------|-----------|----------------|
+| **Ex-date** | The first day the share trades **without** the right to the dividend. Buy **before** it to receive the payout. | The date the table is sorted by. The price usually drops by about the dividend on this day. |
+| **Record date** | The day the company checks who owns shares. Since T+1 settlement it is normally the same day as the ex-date. | Confirms the ex-date. |
+| **Dividend yield** | Dividend per share / current price. A ₹4 dividend on a ₹100 stock = 4%. | Compares payouts across companies. Above **3%** for a single payout is unusually high and is highlighted on top. |
+| **Interim / Final / Special** | Interim = declared during the year; Final = after the annual results, approved at the AGM; Special = one-off. | Interim and final can both occur in one year, so one payout is not the yearly yield. |
+| **Amount pending** | The exchange has published the ex-date but the company has not declared the amount yet (often decided at a board meeting). | Shows as *pending* with the board-meeting date; the amount appears automatically once declared. |
+| **~ est.** | The company's last paid dividend of the same kind, shown as an **estimate** for pending rows. | A guide only - the board can pay more, less or nothing. |
+| **Main board** | Normal NSE/BSE listings. NSE Emerge (SME) companies are excluded using NSE's SME list. | SME stocks are illiquid and much riskier. |

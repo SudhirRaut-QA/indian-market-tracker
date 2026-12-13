@@ -30,6 +30,7 @@ from pathlib import Path
 from typing import Dict, Any, Optional, List
 
 import requests
+from urllib.parse import quote
 import urllib3
 
 try:
@@ -398,7 +399,7 @@ class MarketScraper:
         # displayed with a combined source tag.
         return (symbol, ex_date, record_date, subject)
 
-    def _load_dividend_actions_from_csv(self, days_ahead: int = 21, max_age_hours: int = 36) -> List[Dict]:
+    def _load_dividend_actions_from_csv(self, days_ahead: int = config.CORPORATE_WINDOW_DAYS, max_age_hours: int = 36) -> List[Dict]:
         """Fallback corporate-dividend rows from local CSV if fresh enough.
 
         The CSV is used only as a supplementary source when exchange APIs miss
@@ -888,6 +889,130 @@ class MarketScraper:
 
     # ── 7. Corporate Actions ─────────────────────────────────────────────────
 
+    def _sme_symbols(self, max_age_days: int = 7) -> set:
+        """NSE Emerge (SME platform) symbols, cached on disk. Empty set if unavailable."""
+        import json as _json
+        path = config.DATA_DIR / "sme_symbols.json"
+        try:
+            data = _json.loads(path.read_text(encoding="utf-8"))
+            if time.time() - float(data.get("fetched", 0)) < max_age_days * 86400 and data.get("symbols"):
+                return set(data["symbols"])
+        except Exception:
+            data = {}
+        syms: set = set()
+        if HAS_CURL_CFFI:
+            for host in ("nsearchives.nseindia.com", "archives.nseindia.com"):
+                try:
+                    r = cffi_requests.get(f"https://{host}/emerge/corporates/content/SME_EQUITY_L.csv",
+                                          impersonate="chrome", timeout=25, verify=SSL_VERIFY)
+                    if r.status_code == 200 and "SYMBOL" in r.text[:40].upper():
+                        for line in r.text.splitlines()[1:]:
+                            sym = line.split(",")[0].strip().upper()
+                            if sym:
+                                syms.add(sym)
+                        break
+                except Exception as e:
+                    logger.debug(f"SME list fetch failed ({host}): {e}")
+        if len(syms) > 100:
+            try:
+                path.write_text(_json.dumps({"fetched": time.time(), "symbols": sorted(syms)}), encoding="utf-8")
+            except Exception:
+                pass
+            return syms
+        return set(data.get("symbols", [])) if isinstance(data, dict) else set()
+
+    def _fill_missing_ltp(self, actions: List[Dict], max_symbols: int = 25) -> None:
+        """Last close for dividend rows that have no price yet (Yahoo chart: .NS then .BO)."""
+        need = sorted({str(a.get("symbol", "")).strip().upper() for a in actions or []
+                       if "dividend" in str(a.get("subject", "")).lower()
+                       and not float(a.get("ltp") or 0) > 0 and a.get("symbol")})[:max_symbols]
+        got: Dict[str, float] = {}
+        for sym in need:
+            for suffix in (".NS", ".BO"):
+                try:
+                    r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(sym + suffix, safe='')}",
+                                     params={"range": "5d", "interval": "1d"},
+                                     headers={"User-Agent": "Mozilla/5.0"}, timeout=10, verify=SSL_VERIFY)
+                    if r.status_code != 200:
+                        continue
+                    closes = [c for c in r.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"] if c]
+                    if closes:
+                        got[sym] = float(closes[-1])
+                        break
+                except Exception:
+                    continue
+            time.sleep(0.15)
+        for a in actions:
+            sym = str(a.get("symbol", "")).strip().upper()
+            if sym in got and not float(a.get("ltp") or 0) > 0:
+                a["ltp"] = got[sym]
+        if need:
+            logger.info(f"LTP fallback: priced {len(got)}/{len(need)} dividend symbols via Yahoo chart")
+
+    def _estimate_pending_dividends(self, merged: List[Dict], today: "datetime", cutoff: "datetime",
+                                    max_symbols: int = 40) -> None:
+        """For dividend rows whose amount is not declared yet, attach an *estimate* from the
+        company's most recent paid dividend of the same kind (interim/final/special).
+
+        Stored as row['est_div'] + row['est_basis']; never overwrites a real amount.  Shown to
+        the user only with an explicit '~' / 'est.' marker.
+        """
+        from tracker.telegram_bot import _extract_dividend_amounts
+
+        def kind_of(text: str) -> str:
+            t = text.lower()
+            return "interim" if "interim" in t else ("final" if "final" in t else ("special" if "special" in t else ""))
+
+        todo, seen = [], set()
+        for row in merged:
+            subj = str(row.get("subject", "") or "")
+            if ("dividend" not in subj.lower() or _extract_dividend_amounts(subj) or row.get("est_div")
+                    or subj.lower().startswith(("board meeting", "announcement"))):
+                continue                       # only exchange rows (e.g. BSE "Interim Dividend") are estimated
+            exd = self._parse_action_date(str(row.get("ex_date", "") or ""))
+            if not exd or not (today.date() < exd.date() <= cutoff.date()):
+                continue
+            sym = str(row.get("symbol", "") or "").strip().upper()
+            if sym and sym not in seen:
+                seen.add(sym)
+                todo.append(row)
+        found = 0
+        for row in todo[:max_symbols]:
+            sym = str(row["symbol"]).strip().upper()
+            try:
+                raw = self.nse.api_get(self._url(f"/api/corporates-corporateActions?index=equities&symbol={sym}"))
+            except Exception:
+                raw = None
+            if not raw or not isinstance(raw, list):
+                continue
+            want = kind_of(str(row.get("subject", "")))
+            best = None
+            for item in raw:
+                subj = str(item.get("subject", "") or "")
+                if "dividend" not in subj.lower():
+                    continue
+                d = self._parse_action_date(str(item.get("exDate", "") or ""))
+                amts = _extract_dividend_amounts(subj)
+                if not d or d.date() >= today.date() or not amts:
+                    continue
+                if (today.date() - d.date()).days > 460:
+                    continue
+                score = (1 if want and kind_of(subj) == want else 0, d.date())
+                if best is None or score > best[0]:
+                    best = (score, sum(amts), kind_of(subj) or "dividend", d)
+            if best:
+                for r in merged:
+                    rs = str(r.get("subject", "")).lower()
+                    if str(r.get("symbol", "")).strip().upper() == sym and "dividend" in rs \
+                            and not rs.startswith(("board meeting", "announcement")) \
+                            and not _extract_dividend_amounts(str(r.get("subject", ""))):
+                        r["est_div"] = round(best[1], 2)
+                        r["est_basis"] = f"last {best[2]} Rs {best[1]:g} ({best[3].strftime('%b %Y')})"
+                found += 1
+            time.sleep(0.3)
+        if todo:
+            logger.info(f"Dividend estimates: {found}/{min(len(todo), max_symbols)} pending rows estimated from history")
+
     def _backfill_tba_dividend_amounts(
         self,
         merged: List[Dict],
@@ -1103,7 +1228,7 @@ class MarketScraper:
             )
         logger.info(f"TBA dividend backfill complete: {patched}/{len(need)} symbols resolved")
 
-    def get_corporate_actions(self, days_ahead: int = 21) -> Optional[List[Dict]]:
+    def get_corporate_actions(self, days_ahead: int = config.CORPORATE_WINDOW_DAYS) -> Optional[List[Dict]]:
         """Fetch NSE corporate actions from today to today+days_ahead."""
         today = datetime.now()
         from_dt = today.strftime("%d-%m-%Y")
@@ -1115,6 +1240,8 @@ class MarketScraper:
         try:
             actions = []
             for item in raw:
+                if str(item.get("series", "") or "").strip().upper() in ("SM", "ST"):
+                    continue                       # NSE Emerge (SME) - main board only
                 subject = item.get("subject", "")
                 subj_l = str(subject or "").lower()
                 offer_price = (
@@ -1142,7 +1269,7 @@ class MarketScraper:
     _BM_ACTION_WORDS = ("dividend", "bonus", "split", "sub-division", "buyback", "buy back", "buy-back",
                         "rights", "amalgamation", "merger", "demerger", "fund raising", "fund-raising")
 
-    def _board_meetings_raw(self, days_ahead: int = 21) -> List[Dict]:
+    def _board_meetings_raw(self, days_ahead: int = config.CORPORATE_WINDOW_DAYS) -> List[Dict]:
         """Normalised NSE board-meeting rows (handles old + new NSE field names)."""
         today = datetime.now()
         from_dt = today.strftime("%d-%m-%Y")
@@ -1167,7 +1294,7 @@ class MarketScraper:
                          "purpose": purpose, "agenda": agenda[:160]})
         return rows
 
-    def get_nse_board_meetings(self, days_ahead: int = 21) -> Optional[List[Dict]]:
+    def get_nse_board_meetings(self, days_ahead: int = config.CORPORATE_WINDOW_DAYS) -> Optional[List[Dict]]:
         """Upcoming board meetings whose agenda is corporate-action related."""
         try:
             actions = []
@@ -1420,7 +1547,7 @@ class MarketScraper:
             })
         return out
 
-    def get_bse_corporate_actions(self, days_ahead: int = 21) -> Optional[List[Dict]]:
+    def get_bse_corporate_actions(self, days_ahead: int = config.CORPORATE_WINDOW_DAYS) -> Optional[List[Dict]]:
         """Fetch BSE corporate actions for upcoming window with live fallback windows.
 
         Reliability strategy:
@@ -2618,7 +2745,7 @@ class MarketScraper:
         if include_corporate:
             try:
                 today = datetime.now()
-                cutoff = today + timedelta(days=21)
+                cutoff = today + timedelta(days=config.CORPORATE_WINDOW_DAYS)
                 nse_actions = self.get_corporate_actions() or []
                 self._mark_feed_health(feed_health, "NSE_CA", "ok" if nse_actions else "no-data", len(nse_actions))
                 nse_board = self.get_nse_board_meetings() or []
@@ -2630,7 +2757,7 @@ class MarketScraper:
                 time.sleep(1)
                 bse_actions = self.get_bse_corporate_actions() or []
                 self._mark_feed_health(feed_health, "BSE_CA", "ok" if bse_actions else "no-data", len(bse_actions))
-                csv_actions = self._load_dividend_actions_from_csv(days_ahead=21, max_age_hours=36) or []
+                csv_actions = self._load_dividend_actions_from_csv(days_ahead=config.CORPORATE_WINDOW_DAYS, max_age_hours=36) or []
                 self._mark_feed_health(feed_health, "DIV_CSV", "ok" if csv_actions else "no-data", len(csv_actions))
                 # Deduplicate by (symbol, ex_date, subject-prefix)
                 seen_keys: Dict[tuple, int] = {}
@@ -2656,6 +2783,18 @@ class MarketScraper:
                 # whitespace/case variations from mixed source feeds.
                 for row in merged:
                     row["symbol"] = str(row.get("symbol", "") or "").strip().upper()
+
+                # Main board only: drop NSE Emerge (SME) companies
+                try:
+                    _sme = self._sme_symbols()
+                    if _sme:
+                        _n0 = len(merged)
+                        merged[:] = [r for r in merged if r["symbol"] not in _sme]
+                        if len(merged) != _n0:
+                            logger.info(f"Main-board filter removed {_n0 - len(merged)} SME corporate-action rows")
+                        snapshot["corporate_actions"] = merged if merged else None
+                except Exception as e:
+                    logger.debug(f"SME filter skipped: {e}")
 
                 # Live feed safeguard: fill upcoming dividend/buyback gaps from
                 # last recent snapshot when exchanges temporarily miss rows.
@@ -2707,6 +2846,10 @@ class MarketScraper:
                     self._backfill_tba_dividend_amounts(merged, today, cutoff, max_symbols=60)
                 except Exception as e:
                     logger.debug(f"TBA backfill error (non-fatal): {e}")
+                try:
+                    self._estimate_pending_dividends(merged, today, cutoff, max_symbols=40)
+                except Exception as e:
+                    logger.debug(f"Dividend estimate error (non-fatal): {e}")
 
                 # ── Enrichment: build symbol→LTP lookup ──────────────────────
                 # Priority: sector data → Yahoo Finance spark → NIFTY 500 bulk → CSV
@@ -2745,6 +2888,11 @@ class MarketScraper:
                         sector_data=None,
                         prebuilt_lookup=enrich_lookup,
                     )
+                    # Dividend rows still without a price (no yield possible): Yahoo chart, NSE then BSE listing
+                    try:
+                        self._fill_missing_ltp(snapshot["corporate_actions"], max_symbols=25)
+                    except Exception as e:
+                        logger.debug(f"LTP fallback skipped: {e}")
             except Exception as e:
                 snapshot["errors"].append(f"Corp actions: {e}")
                 self._mark_feed_health(feed_health, "NSE_CA", "error", 0, str(e))

@@ -247,6 +247,88 @@ def test_old_format_watchlist_files_do_not_break_report():
             P.WL_DIR = old
 
 
+# ── dividends table ──
+from datetime import date as _date, timedelta as _td
+
+
+def _ca(sym, days, subject, source="NSE", ltp=100.0, **kw):
+    d = (_date(2026, 12, 14) + _td(days=days)).strftime("%d-%b-%Y")
+    r = {"symbol": sym, "ex_date": d, "record_date": kw.pop("record_date", ""), "subject": subject, "source": source, "ltp": ltp}
+    r.update(kw)
+    return r
+
+
+def _div_snapshot():
+    return {"corporate_actions": [
+        _ca("HIGHY", 3, "Final Dividend - Rs 4 Per Share", ltp=100),                 # 4.0% confirmed
+        _ca("LOWY", 3, "Interim Dividend - Rs 1 Per Share", "BSE", ltp=100),          # 1.0%
+        _ca("MIDY", 3, "Interim Dividend - Rs 2.5 Per Share", ltp=100),               # 2.5%
+        _ca("ESTCO", 5, "Interim Dividend", "BSE", ltp=100, est_div=3.5, est_basis="last interim Rs 3.5 (Mar 2026)"),
+        _ca("PENDCO", 5, "Interim Dividend", "BSE", ltp=50),                          # amount not declared
+        _ca("PENDCO", -2 + 9, "Board Meeting - to consider Dividend.", "NSE-BM"),     # board meeting 14+7 = 21 Dec
+        _ca("GUESS", 10, "Announcement - date of payment of interim dividend", "NSE-ANN", ltp=10),   # guessed date -> skipped
+        _ca("RECDT", 8, "Announcement - dividend record date", "NSE-ANN", record_date="22-Dec-2026"),  # has record date -> kept
+        _ca("TODAYCO", 0, "Final Dividend - Rs 9 Per Share"),                          # ex today -> not listed
+        _ca("FARCO", 40, "Final Dividend - Rs 9 Per Share"),                           # beyond 30 days
+        _ca("DUPE", 12, "Interim Dividend", "NSE-ANN", record_date="26-Dec-2026"),
+        _ca("DUPE", 12, "Interim Dividend - Rs 6 Per Share", "BSE", ltp=100),          # same event, amount known -> wins
+    ]}
+
+
+def test_dividend_events_rules():
+    res = T.collect_dividend_events(_div_snapshot(), today=_date(2026, 12, 14), window_days=30)
+    ev = {e["sym"]: e for e in res["events"]}
+    assert set(ev) == {"HIGHY", "LOWY", "MIDY", "ESTCO", "PENDCO", "RECDT", "DUPE"}
+    assert ev["HIGHY"]["status"] == "confirmed" and round(ev["HIGHY"]["yield"], 1) == 4.0
+    assert ev["ESTCO"]["status"] == "estimated" and abs(ev["ESTCO"]["est_yield"] - 3.5) < 1e-6
+    assert ev["PENDCO"]["status"] == "pending" and ev["PENDCO"]["board"] is not None
+    assert ev["DUPE"]["status"] == "confirmed" and ev["DUPE"]["div"] == 6.0
+    assert res["skipped"] == 1                                    # GUESS
+
+
+def test_dividend_table_sorted_and_highlighted():
+    old = T.datetime
+    msg = None
+    class _Fake(old):
+        @classmethod
+        def now(cls, tz=None):
+            return old(2026, 12, 14, 10, 0)
+    T.datetime = _Fake
+    try:
+        msg = T.format_corporate_dividends_table_msg(_div_snapshot())
+    finally:
+        T.datetime = old
+    assert "Yield above 3%" in msg and "HIGHY" in msg.split("Yield above 3%")[1].split("📅")[0]
+    day = msg.split("📅")[1]                                        # first date block: HIGHY, MIDY, LOWY
+    assert day.index("HIGHY") < day.index("MIDY") < day.index("LOWY")
+    assert "pending" in msg and "~₹3.50" in msg and "est." in msg
+    assert all(c.count("<pre>") == c.count("</pre>") for c in _bot()._split(msg))
+
+
+def test_dividend_table_empty():
+    m = T.format_corporate_dividends_table_msg({"corporate_actions": []})
+    assert "No exchange-confirmed" in m
+
+
+def test_estimate_uses_same_kind_and_ignores_board_rows():
+    from datetime import datetime as DT
+    from tracker.nse_scraper import MarketScraper
+    ms = MarketScraper.__new__(MarketScraper)
+    ms._url = lambda p: p
+
+    class _Nse:
+        def api_get(self, url):
+            return [{"exDate": "02-Sep-2026", "subject": "Dividend - Re 0.50 Per Share"},
+                    {"exDate": "05-Feb-2026", "subject": "Interim Dividend - Rs 5 Per Share"},
+                    {"exDate": "05-Feb-2020", "subject": "Interim Dividend - Rs 9 Per Share"}]
+    ms.nse = _Nse()
+    rows = [{"symbol": "GAIL", "subject": "Board Meeting - to consider Dividend.", "ex_date": "20-Dec-2026"},
+            {"symbol": "GAIL", "subject": "Interim Dividend", "ex_date": "22-Dec-2026", "source": "BSE"}]
+    ms._estimate_pending_dividends(rows, DT(2026, 12, 14), DT(2027, 1, 13), max_symbols=5)
+    assert rows[1]["est_div"] == 5.0 and "est_div" not in rows[0]      # interim kind, recent, not the board row
+    assert "interim" in rows[1]["est_basis"]
+
+
 if __name__ == "__main__":
     import sys, traceback
     bad = 0

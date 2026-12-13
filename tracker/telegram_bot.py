@@ -2667,162 +2667,172 @@ def format_corporate_msg(snapshot: Dict, data_dir: str = None) -> str:
     return "\n".join(lines)
 
 
-def format_corporate_dividends_table_msg(snapshot: Dict) -> Optional[str]:
-    """Compact table with all upcoming dividend actions (today → +21 days).
+_RELIABLE_DIV_SOURCES = {"NSE", "BSE", "CSV", "NSE-CA", "BSE-CA"}
+HIGH_YIELD_PCT = 3.0
 
-    Telegram does not support native collapsible sections, so this provides
-    a scrollable full list as a follow-up message.
+
+def _is_reliable_ex_date(row: Dict) -> bool:
+    """Ex-dates are trustworthy only from exchange corporate-action feeds (or a record date).
+
+    Board-meeting rows carry the *meeting* date and announcement rows carry a date guessed from
+    free text (often a payment / financial-year date), so neither is an ex-date on its own.
     """
-    today = datetime.now().date()
-    cutoff = today + timedelta(days=21)
+    parts = {p.strip().upper() for p in str(row.get("source", "NSE") or "NSE").replace("+CACHE", "").split("+")}
+    if parts & _RELIABLE_DIV_SOURCES:
+        return True
+    return bool(str(row.get("record_date", "") or "").strip())
 
+
+def collect_dividend_events(snapshot: Dict, today=None, window_days: int = None) -> Dict[str, Any]:
+    """Upcoming main-board dividend events from tomorrow to +window_days.
+
+    Returns {"events": [...], "skipped": n_unreliable_rows, "window": days}.  Each event:
+    sym, exd, div (declared amount, 0 if pending), est (estimate from last paid dividend),
+    ltp, yield (declared) / est_yield, status = confirmed | estimated | pending, board (date str).
+    """
+    window = window_days or config.CORPORATE_WINDOW_DAYS
+    today = today or datetime.now().date()
+    cutoff = today + timedelta(days=window)
     actions = snapshot.get("corporate_actions") or []
-    if not actions:
-        return (
-            "<b>📄 All Upcoming Dividends (0)</b>\n"
-            "<i>No dividend actions found in the next 21 days from current live sources.</i>"
-        )
 
-    def _src_rank(src: str) -> int:
-        s = str(src or "").upper()
-        if "NSE" in s and "ANN" not in s:
-            return 4
-        if "BSE" in s:
-            return 3
-        if "ANN" in s:
-            return 2
-        if "CSV" in s:
-            return 1
-        return 0
+    # board-meeting dates for dividend consideration (annotates pending rows)
+    board: Dict[str, Any] = {}
+    for a in actions:
+        if "dividend" not in str(a.get("subject", "")).lower() or "board meeting" not in str(a.get("subject", "")).lower():
+            continue
+        d = _parse_action_date(a.get("ex_date", ""))
+        sym = (a.get("symbol") or "").strip().upper()
+        if d and sym and d >= today and (sym not in board or d < board[sym]):
+            board[sym] = d
 
-    # Build unique dividend events and prefer rows with richer price data.
-    # Use (sym, ex_date) key so that an NSE-CA row with a confirmed amount can
-    # properly supersede an NSE-ANN record-date-only row (div=0) for the same event.
+    def src_rank(src: str) -> int:
+        u = str(src or "").upper()
+        return 4 if "NSE" in u and "ANN" not in u and "BM" not in u else (3 if "BSE" in u else (1 if "CSV" in u else 0))
+
     by_event: Dict[tuple, Dict[str, Any]] = {}
+    skipped = 0
     for a in actions:
         subject = str(a.get("subject", "") or "")
-        if "dividend" not in subject.lower():
+        sl = subject.lower()
+        if "dividend" not in sl or sl.startswith("board meeting"):
             continue
         exd = _parse_action_date(a.get("ex_date", ""))
-        if not exd or exd <= today or exd > cutoff:     # strictly upcoming
+        if not exd or exd <= today or exd > cutoff:
             continue
-
-        div_parts = _extract_dividend_amounts(subject)
-        div = round(sum(div_parts), 4)
-        # Keep amount-less rows: they are valid record-date announcements (amount TBA).
-
         sym = (a.get("symbol") or "").strip().upper()
         if not sym:
             continue
-
+        if not _is_reliable_ex_date(a):
+            skipped += 1
+            continue
+        parts = _extract_dividend_amounts(subject)
+        div = round(sum(parts), 4)
         try:
             ltp = float(a.get("ltp") or 0)
-        except (ValueError, TypeError):
+        except (TypeError, ValueError):
             ltp = 0.0
-        yld = (div / ltp * 100) if (div > 0 and ltp > 0) else None
-
-        # Key on (sym, ex_date) only — div is NOT part of key so NSE-CA with amount
-        # can replace NSE-ANN with no amount for the same event.
-        evt_key = (sym, exd.isoformat())
-        cur = by_event.get(evt_key)
-        candidate = {
-            "sym": sym,
-            "exd": exd,
-            "div": div,
-            "div_parts": div_parts,
-            "ltp": ltp,
-            "yield": yld,
-            "source": a.get("source", "NSE"),
-        }
-        if not cur:
-            by_event[evt_key] = candidate
+        try:
+            est = float(a.get("est_div") or 0)
+        except (TypeError, ValueError):
+            est = 0.0
+        ev = {"sym": sym, "exd": exd, "div": div, "parts": parts, "est": est if div <= 0 else 0.0,
+              "est_basis": a.get("est_basis", "") if div <= 0 else "", "ltp": ltp,
+              "source": a.get("source", "NSE"), "board": board.get(sym)}
+        ev["yield"] = (div / ltp * 100) if div > 0 and ltp > 0 else None
+        ev["est_yield"] = (ev["est"] / ltp * 100) if ev["est"] > 0 and ltp > 0 else None
+        ev["status"] = "confirmed" if div > 0 else ("estimated" if ev["est"] > 0 else "pending")
+        key = (sym, exd.isoformat())
+        cur = by_event.get(key)
+        if cur is None:
+            by_event[key] = ev
             continue
+        rank = lambda e: (e["status"] == "confirmed", e["ltp"] > 0, src_rank(e["source"]))
+        if rank(ev) > rank(cur):
+            if cur["status"] != "confirmed" and ev["status"] == "pending" and cur["est"]:
+                ev["est"], ev["est_basis"], ev["est_yield"], ev["status"] = cur["est"], cur["est_basis"], cur["est_yield"], "estimated"
+            by_event[key] = ev
+        elif cur["status"] == "pending" and ev["status"] == "estimated":
+            by_event[key] = ev
+    return {"events": list(by_event.values()), "skipped": skipped, "window": window}
 
-        cur_score = (
-            1 if cur.get("yield") is not None else 0,
-            1 if (cur.get("ltp") or 0) > 0 else 0,
-            _src_rank(cur.get("source", "")),
-        )
-        new_score = (
-            1 if candidate.get("yield") is not None else 0,
-            1 if (candidate.get("ltp") or 0) > 0 else 0,
-            _src_rank(candidate.get("source", "")),
-        )
-        if new_score > cur_score:
-            by_event[evt_key] = candidate
 
-    events = list(by_event.values())
+def format_corporate_dividends_table_msg(snapshot: Dict) -> Optional[str]:
+    """All upcoming main-board dividends, tomorrow -> +30 days, grouped by ex-date.
+
+    Within each date the highest yield comes first.  Yields above 3% are summarised on top.
+    Rows are 'confirmed' (amount declared by the company), 'est.' (last paid dividend of the same
+    kind - clearly marked '~') or 'pending' (ex-date known, amount not declared yet).
+    """
+    res = collect_dividend_events(snapshot)
+    events, window = res["events"], res["window"]
     if not events:
-        return (
-            "<b>📄 All Upcoming Dividends (0)</b>\n"
-            "<i>No dividend actions found for the next 21 days.</i>"
-        )
+        return (f"<b>📄 Upcoming Dividends (next {window} days)</b>\n"
+                "<i>No exchange-confirmed dividend ex-dates found for tomorrow onward. "
+                "Companies announce ex-dates only 1-3 weeks ahead, so this fills up as dates are declared.</i>")
 
-    events.sort(
-        key=lambda e: (
-            e["exd"],
-            -(e["yield"] if e["yield"] is not None else -1.0),
-            e["sym"],
-        )
-    )
+    def sort_key(e):
+        shown = e["yield"] if e["yield"] is not None else (e["est_yield"] if e["est_yield"] is not None else -1.0)
+        tier = {"confirmed": 0, "estimated": 1, "pending": 2}[e["status"]]
+        return (e["exd"], tier if shown < 0 else 0, -shown, e["sym"])
 
-    rows: List[List[str]] = []
+    events.sort(key=sort_key)
+    n_conf = sum(e["status"] == "confirmed" for e in events)
+    n_est = sum(e["status"] == "estimated" for e in events)
+    n_pen = sum(e["status"] == "pending" for e in events)
+
+    hi = []
     for e in events:
-        if e["div"] > 0:
-            div_str = f"₹{e['div']:.2f}"
-            if len(e.get("div_parts") or []) > 1:
-                div_str = f"₹{e['div']:.2f}({len(e['div_parts'])}x)"
-            yld_str = f"{e['yield']:.2f}" if e["yield"] is not None else "NA"
+        y = e["yield"] if e["yield"] is not None else e["est_yield"]
+        if y is not None and y >= HIGH_YIELD_PCT:
+            hi.append((y, e))
+    hi.sort(key=lambda t: -t[0])
+
+    out = [f"<b>📄 Upcoming Dividends - next {window} days ({len(events)})</b>",
+           f"<i>{n_conf} confirmed · {n_est} estimated (~) · {n_pen} amount pending. "
+           f"Main board only. Highest yield first within each date.</i>", ""]
+    if hi:
+        out.append(f"<b>🔥 Yield above {HIGH_YIELD_PCT:.0f}% ({len(hi)})</b>")
+        for y, e in hi[:8]:
+            tag = "" if e["yield"] is not None else " (est.)"
+            amt = e["div"] if e["div"] > 0 else e["est"]
+            out.append(f"• <b>{html.escape(e['sym'])}</b> ₹{amt:g} → {y:.1f}%{tag} · ex {e['exd'].strftime('%d %b')}")
+        out.append("")
+    else:
+        out += [f"<i>No dividend above {HIGH_YIELD_PCT:.0f}% yield announced yet.</i>", ""]
+
+    cur_date = None
+    block: List[str] = []
+
+    def flush():
+        if block:
+            out.append("<pre>" + "\n".join(block) + "</pre>")
+            block.clear()
+
+    for e in events:
+        if e["exd"] != cur_date:
+            flush()
+            cur_date = e["exd"]
+            n_day = sum(1 for x in events if x["exd"] == cur_date)
+            out.append(f"<b>📅 {cur_date.strftime('%a %d %b')}</b> ({n_day})")
+        if e["status"] == "confirmed":
+            amt = f"₹{e['div']:.2f}" + (f"({len(e['parts'])}x)" if len(e["parts"]) > 1 else "")
+            yl = f"{e['yield']:.2f}%" if e["yield"] is not None else "n/a"
+            note = ""
+        elif e["status"] == "estimated":
+            amt = f"~₹{e['est']:.2f}"
+            yl = f"~{e['est_yield']:.2f}%" if e["est_yield"] is not None else "n/a"
+            note = "est." + (f" · board {e['board'].strftime('%d %b')}" if e.get("board") else "")
         else:
-            div_str = "TBA"
-            yld_str = "-"
-        rows.append([
-            e["sym"][:12],
-            e["exd"].strftime("%d-%b"),
-            div_str,
-            yld_str,
-        ])
+            amt, yl = "pending", "-"
+            note = f"board {e['board'].strftime('%d %b')}" if e.get("board") else ""
+        block.append(html.escape(f"{e['sym'][:11]:<11} {amt:>11} {yl:>8} {note}".rstrip()))
+    flush()
 
-    # Keep message under Telegram's 4096-char hard limit while preserving valid HTML.
-    total_rows = len(rows)
-    max_rows = total_rows
-    msg = ""
-    while max_rows > 0:
-        shown_rows = rows[:max_rows]
-        table = _make_table(
-            ["Symbol", "Ex-Date", "Div", "Yield%"],
-            shown_rows,
-            align=["left", "left", "right", "right"],
-        )
-        table = html.escape(table, quote=False)
-
-        high_yield = [e for e in events if (e.get("yield") or 0) >= 2.0]
-        hy_line = ""
-        if high_yield:
-            top = sorted(high_yield, key=lambda x: x.get("yield") or 0, reverse=True)[:8]
-            hy_line = "<b>Yield ≥ 2%:</b> " + ", ".join(
-                f"<b>{html.escape(x['sym'])}</b> ({x['yield']:.2f}%)" for x in top if x.get("yield") is not None
-            )
-
-        lines = [
-            f"<b>📄 All Upcoming Dividends ({total_rows})</b>",
-            "<i>Sorted by Ex-Date, then highest yield first for each date.</i>",
-            hy_line,
-            "",
-            "<pre>",
-            table,
-            "</pre>",
-        ]
-        if max_rows < total_rows:
-            lines.append(f"<i>Showing first {max_rows}/{total_rows} rows (Telegram length limit).</i>")
-
-        msg = "\n".join(lines)
-        if len(msg) <= MAX_MSG_LEN:
-            return msg
-
-        max_rows -= 8
-
-    return "<b>📄 All Upcoming Dividends</b>\n<i>Dividend table unavailable due formatting size constraints.</i>"
+    out += ["", "<i>✅ confirmed = declared by the company. ~ est. = last paid dividend of the same kind, "
+            "not a promise. pending = ex-date known, amount not declared yet - updates automatically.</i>"]
+    if res["skipped"]:
+        out.append(f"<i>{res['skipped']} announcement(s) skipped: no exchange-confirmed ex-date yet.</i>")
+    return "\n".join(out)
 
 
 def format_preopen_msg(snapshot: Dict) -> str:
