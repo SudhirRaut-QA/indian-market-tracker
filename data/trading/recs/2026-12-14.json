@@ -1,0 +1,560 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": 40,
+      "direction": "BULLISH",
+      "reasons": [
+        "DII buying ₹1,272Cr",
+        "Breadth 37:8 (bullish)",
+        "PCR 1.23 (puts heavy → bullish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:15",
+        "symbol": "SONACOMS",
+        "category": "Stock",
+        "sector": "Smallcap 50",
+        "direction": "LONG",
+        "ltp": 991.8,
+        "entry": 991.8,
+        "target": 1000.07,
+        "stop_loss": 987.0,
+        "risk_reward": 1.72,
+        "direction_score": 47.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "LAURUSLABS",
+        "category": "Momentum",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 2745.5,
+        "entry": 2745.5,
+        "target": 2814.14,
+        "stop_loss": 2704.32,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (1.1% to high)",
+        "factors": [
+          "52W high breakout zone (1.1% to high)"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "MARICO",
+        "category": "Momentum",
+        "sector": "FMCG",
+        "direction": "LONG",
+        "ltp": 958.75,
+        "entry": 958.75,
+        "target": 982.72,
+        "stop_loss": 944.37,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (0.2% to high)",
+        "factors": [
+          "52W high breakout zone (0.2% to high)"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": 30,
+      "direction": "BULLISH",
+      "reasons": [
+        "DII buying ₹1,272Cr",
+        "Breadth 30:20 (bullish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "COFORGE",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "LONG",
+        "ltp": 2270,
+        "entry": 2270,
+        "target": 2303.8,
+        "stop_loss": 2262.29,
+        "risk_reward": 4.38,
+        "direction_score": 44.0,
+        "confidence_score": 67,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "SONACOMS",
+        "category": "Stock",
+        "sector": "Smallcap 50",
+        "direction": "LONG",
+        "ltp": 1006.5,
+        "entry": 1006.5,
+        "target": 1030.63,
+        "stop_loss": 998.28,
+        "risk_reward": 2.94,
+        "direction_score": 54.0,
+        "confidence_score": 63,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +9%",
+          "Near 52W high",
+          "Outperforming sector by +1.9%"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "SUNPHARMA",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1986.8,
+        "entry": 1986.8,
+        "target": 2024.0,
+        "stop_loss": 1971.27,
+        "risk_reward": 2.4,
+        "direction_score": 44.0,
+        "confidence_score": 58,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +5%",
+          "Outperforming sector by +3.1%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12733,
+        "entry": 12766.75,
+        "target": 12891.0,
+        "stop_loss": 12710.0,
+        "risk_reward": 2.19,
+        "direction_score": 24.0,
+        "confidence_score": 58,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +11%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "ATHERENERG",
+        "category": "Stock",
+        "sector": "Smallcap 50",
+        "direction": "LONG",
+        "ltp": 2020.3,
+        "entry": 2020.3,
+        "target": 2071.7,
+        "stop_loss": 1999.48,
+        "risk_reward": 2.47,
+        "direction_score": 29.0,
+        "confidence_score": 53,
+        "trigger_type": "Standard",
+        "factors": [
+          "Near 52W high",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "DLF",
+        "category": "Stock",
+        "sector": "Realty",
+        "direction": "LONG",
+        "ltp": 803.1,
+        "entry": 806.23,
+        "target": 818.37,
+        "stop_loss": 800.66,
+        "risk_reward": 2.18,
+        "direction_score": 24.0,
+        "confidence_score": 53,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +6%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "BSE",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 4083.6,
+        "entry": 4083.6,
+        "target": 4141.8,
+        "stop_loss": 4061.68,
+        "risk_reward": 2.66,
+        "direction_score": 19.0,
+        "confidence_score": 53,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "GLENMARK",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 3013,
+        "entry": 3027.52,
+        "target": 3129.0,
+        "stop_loss": 3003.42,
+        "risk_reward": 4.21,
+        "direction_score": 24.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "IOC",
+        "category": "Stock",
+        "sector": "Energy",
+        "direction": "LONG",
+        "ltp": 148.43,
+        "entry": 148.43,
+        "target": 151.0,
+        "stop_loss": 147.96,
+        "risk_reward": 5.47,
+        "direction_score": 19.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "COFORGE",
+        "category": "Momentum",
+        "sector": "IT",
+        "direction": "LONG",
+        "ltp": 2270,
+        "entry": 2270,
+        "target": 2326.75,
+        "stop_loss": 2235.95,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 52,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "SUNPHARMA",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1986.8,
+        "entry": 1986.8,
+        "target": 2036.47,
+        "stop_loss": 1957.0,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "RS vs sector",
+        "factors": [
+          "RS vs sector: +3.1%"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "PPLPHARMA",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 263.41,
+        "entry": 263.41,
+        "target": 270.0,
+        "stop_loss": 259.46,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (0.3% to high)",
+        "factors": [
+          "52W high breakout zone (0.3% to high)"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "APOLLOHOSP",
+        "category": "Momentum",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 9444,
+        "entry": 9444,
+        "target": 9680.1,
+        "stop_loss": 9302.34,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (1.0% to high)",
+        "factors": [
+          "52W high breakout zone (1.0% to high)"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": 10,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹1,272Cr"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "ANGELONE",
+        "category": "Stock",
+        "sector": "Smallcap 50",
+        "direction": "LONG",
+        "ltp": 409.15,
+        "entry": 402.43,
+        "target": 410.92,
+        "stop_loss": 400.43,
+        "risk_reward": 4.25,
+        "direction_score": 48.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Outperforming sector by +5.2%"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2753.3,
+        "entry": 2753.3,
+        "target": 2804.97,
+        "stop_loss": 2742.32,
+        "risk_reward": 4.71,
+        "direction_score": 28.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12825,
+        "entry": 12839.16,
+        "target": 13088.33,
+        "stop_loss": 12788.97,
+        "risk_reward": 4.96,
+        "direction_score": 18.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "SUNPHARMA",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 1976.5,
+        "entry": 1976.5,
+        "target": 2020.57,
+        "stop_loss": 1967.85,
+        "risk_reward": 5.09,
+        "direction_score": 28.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +5%",
+          "Outperforming sector by +2.7%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "COFORGE",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "LONG",
+        "ltp": 2272,
+        "entry": 2275.04,
+        "target": 2316.47,
+        "stop_loss": 2265.99,
+        "risk_reward": 4.58,
+        "direction_score": 18.0,
+        "confidence_score": 57,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +12%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "DLF",
+        "category": "Stock",
+        "sector": "Realty",
+        "direction": "LONG",
+        "ltp": 803.9,
+        "entry": 806.23,
+        "target": 819.17,
+        "stop_loss": 803.84,
+        "risk_reward": 5.41,
+        "direction_score": 18.0,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +6%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "MCX",
+        "category": "Stock",
+        "sector": "Midcap 50",
+        "direction": "LONG",
+        "ltp": 4056.8,
+        "entry": 4056.8,
+        "target": 4139.53,
+        "stop_loss": 4032.2,
+        "risk_reward": 3.36,
+        "direction_score": 28.0,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +9%",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "ANGELONE",
+        "category": "Momentum",
+        "sector": "Smallcap 50",
+        "direction": "LONG",
+        "ltp": 409.15,
+        "entry": 402.03,
+        "target": 417.07,
+        "stop_loss": 393.72,
+        "risk_reward": 1.81,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +5.5% on ₹500Cr",
+          "52W high breakout zone (0.1% to high)"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "LAURUSLABS",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2753.3,
+        "entry": 2753.3,
+        "target": 2822.13,
+        "stop_loss": 2712.0,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 55,
+        "trigger_type": "52W high breakout zone (0.8% to high)",
+        "factors": [
+          "52W high breakout zone (0.8% to high)"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "DIVISLAB",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 12825,
+        "entry": 12825,
+        "target": 13145.62,
+        "stop_loss": 12632.62,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 55,
+        "trigger_type": "52W high breakout zone (1.3% to high)",
+        "factors": [
+          "52W high breakout zone (1.3% to high)"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "SAILIFE",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2043.6,
+        "entry": 2043.6,
+        "target": 2094.69,
+        "stop_loss": 2012.95,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (0.3% to high)",
+        "factors": [
+          "52W high breakout zone (0.3% to high)"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,364 @@
+[
+ {
+  "symbol": "SWIGGY",
+  "entry_ltp": 217.23,
+  "entry_pct": 12.67,
+  "entry_volume": 242289392,
+  "cap": "🟡M",
+  "sectors": "NIFTY MIDCAP 50",
+  "year_high": 421.6,
+  "year_low": 169,
+  "rs_vs_sector": 12.38,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+12.7% in the last session, beating its sector, ₹5,087Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 216.27,
+   "val": 188.61,
+   "vah": 219.09
+  },
+  "mid": {
+   "pct": -6.47,
+   "edge": -6.35,
+   "ok": false,
+   "last": 203.17,
+   "mkt": -0.12,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 203.13,
+    "vwap": 208.5,
+    "vwap_pct": -2.58,
+    "delta": -0.37,
+    "poc": 188.67,
+    "val": 175.12,
+    "vah": 211.64,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "AXISBANK",
+  "entry_ltp": 1467.5,
+  "entry_pct": 3.05,
+  "entry_volume": 8952219,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1470,
+  "year_low": 1150.3,
+  "rs_vs_sector": 2.26,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+3.0% in the last session, beating its sector, ₹1,300Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1431.98,
+   "val": 1416.08,
+   "vah": 1446.5
+  },
+  "mid": {
+   "pct": 0.04,
+   "edge": 0.16,
+   "ok": true,
+   "last": 1468.1,
+   "mkt": -0.12,
+   "flow": {
+    "last": 1467.8,
+    "vwap": 1468.59,
+    "vwap_pct": -0.05,
+    "delta": -0.205,
+    "poc": 1432.0,
+    "val": 1414.7,
+    "vah": 1454.24,
+    "zone": "above value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 867.65,
+  "entry_pct": 1.6,
+  "entry_volume": 26261620,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 0.81,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+1.6% in the last session, beating its sector, ₹2,262Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 873.74,
+   "val": 861.76,
+   "vah": 876.66
+  },
+  "mid": {
+   "pct": 0.12,
+   "edge": 0.24,
+   "ok": true,
+   "last": 868.65,
+   "mkt": -0.12,
+   "flow": {
+    "last": 868.35,
+    "vwap": 872.09,
+    "vwap_pct": -0.43,
+    "delta": -0.189,
+    "poc": 873.25,
+    "val": 861.78,
+    "vah": 875.68,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "TMPV",
+  "entry_ltp": 266.65,
+  "entry_pct": 3.35,
+  "entry_volume": 25494975,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY AUTO",
+  "year_high": 408,
+  "year_low": 251.5,
+  "rs_vs_sector": 2.56,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+3.4% in the last session, beating its sector, ₹675Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 259.54,
+   "val": 257.08,
+   "vah": 264.64
+  },
+  "mid": {
+   "pct": -1.16,
+   "edge": -1.04,
+   "ok": false,
+   "last": 263.55,
+   "mkt": -0.12,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 263.55,
+    "vwap": 264.55,
+    "vwap_pct": -0.38,
+    "delta": -0.261,
+    "poc": 259.54,
+    "val": 257.08,
+    "vah": 265.3,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "SAILIFE",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2022.2,
+  "entry_pct": -0.48,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2050,
+  "year_low": 783.85,
+  "target": 2111.62,
+  "stop": 1916.78,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 80%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2006.35,
+   "val": 1979.32,
+   "vah": 2050.0
+  },
+  "mid": {
+   "pct": 1.06,
+   "edge": 1.18,
+   "ok": true,
+   "last": 2043.6,
+   "mkt": -0.12,
+   "flow": {
+    "last": 2043.6,
+    "vwap": 2033.53,
+    "vwap_pct": 0.5,
+    "delta": -0.008,
+    "poc": 2007.17,
+    "val": 1986.36,
+    "vah": 2037.76,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "COFORGE",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2269,
+  "entry_pct": 1.52,
+  "cap": "",
+  "sectors": "NIFTY IT",
+  "rs_vs_sector": 0,
+  "year_high": 2282,
+  "year_low": 1008.1,
+  "target": 2382.36,
+  "stop": 2155.64,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 75%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2256.97,
+   "val": 2222.28,
+   "vah": 2270.13
+  },
+  "mid": {
+   "pct": 0.13,
+   "edge": 0.25,
+   "ok": true,
+   "last": 2272.0,
+   "mkt": -0.12,
+   "flow": {
+    "last": 2272.2,
+    "vwap": 2275.82,
+    "vwap_pct": -0.16,
+    "delta": -0.043,
+    "poc": 2256.5,
+    "val": 2233.4,
+    "vah": 2277.4,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "DRREDDY",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1367.8,
+  "entry_pct": -3.47,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 1452.3,
+  "year_low": 1101,
+  "target": 1415.17,
+  "stop": 1340.31,
+  "ref_kind": "previous close",
+  "why": "Buy the dip in an uptrend, past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1442.54,
+   "val": 1418.1,
+   "vah": 1447.85
+  },
+  "mid": {
+   "pct": 1.56,
+   "edge": 1.68,
+   "ok": true,
+   "last": 1389.2,
+   "mkt": -0.12,
+   "flow": {
+    "last": 1388.4,
+    "vwap": 1383.91,
+    "vwap_pct": 0.32,
+    "delta": -0.046,
+    "poc": 1442.54,
+    "val": 1398.97,
+    "vah": 1447.85,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "CROMPTON",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 202.72,
+  "entry_pct": 4.97,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 310.5,
+  "year_low": 189.3,
+  "target": 191.27,
+  "stop": 214.17,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 201.43,
+   "val": 194.66,
+   "vah": 203.81
+  },
+  "mid": {
+   "pct": 1.99,
+   "edge": -2.11,
+   "ok": false,
+   "last": 206.76,
+   "mkt": -0.12,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 206.76,
+    "vwap": 207.12,
+    "vwap_pct": -0.17,
+    "delta": 0.286,
+    "poc": 201.24,
+    "val": 196.88,
+    "vah": 209.74,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "GVT&D",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 4156,
+  "entry_pct": -4.04,
+  "cap": "",
+  "sectors": "NIFTY MIDCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 5650,
+  "year_low": 2523.2,
+  "target": 3912.03,
+  "stop": 4399.97,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 4142.88,
+   "val": 4090.6,
+   "vah": 4271.19
+  },
+  "mid": {
+   "pct": -2.3,
+   "edge": 2.18,
+   "ok": true,
+   "last": 4060.4,
+   "mkt": -0.12,
+   "flow": {
+    "last": 4062.5,
+    "vwap": 4121.73,
+    "vwap_pct": -1.44,
+    "delta": -0.398,
+    "poc": 4137.35,
+    "val": 4091.18,
+    "vah": 4286.12,
+    "zone": "below value area"
+   },
+   "flow_ok": true
+  }
+ }
+]
