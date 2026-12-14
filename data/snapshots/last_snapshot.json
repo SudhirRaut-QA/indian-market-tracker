@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-14 18:00:27 IST",
+  "timestamp": "2026-12-14 21:00:05 IST",
   "fii_dii": {
-    "timestamp": "2026-12-14T18:00:31.060810",
-    "date": "11-Dec-2026",
+    "timestamp": "2026-12-14T21:00:08.151272",
+    "date": "14-Dec-2026",
     "fii": {
-      "buy": 13120.61,
-      "sell": 13565.06,
-      "net": -444.45
+      "buy": 15806.22,
+      "sell": 14064.23,
+      "net": 1741.99
     },
     "dii": {
-      "buy": 15314.1,
-      "sell": 14041.78,
-      "net": 1272.32
+      "buy": 14303.37,
+      "sell": 13491.04,
+      "net": 812.33
     },
-    "total_net": 827.8699999999999,
-    "signal": "DII Defensive",
-    "interpretation": "FII selling, DII buying — DII supporting"
+    "total_net": 2554.32,
+    "signal": "Strong Bullish",
+    "interpretation": "Both FII & DII BUYING"
   },
   "indices": {
     "NIFTY 50": {
@@ -322,11 +322,11 @@
     }
   },
   "forex": {
-    "usdinr": 92.364,
-    "usdeur": 0.9271,
-    "usdgbp": 0.7731,
-    "usdjpy": 161.1556,
-    "date": "2026-12-13"
+    "usdinr": 92.1656,
+    "usdeur": 0.9297,
+    "usdgbp": 0.7765,
+    "usdjpy": 161.8775,
+    "date": "2026-12-14"
   },
   "commodities": {
     "TATAGOLD": {
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3720.7,
-      "pct": -2.13
+      "last": 3697.8,
+      "pct": -2.74
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.88,
-      "pct": 6.36
+      "last": 3.879,
+      "pct": 6.33
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 43.015,
-      "pct": -5.39
+      "last": 42.52,
+      "pct": -6.48
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 77.92,
-      "pct": -4.99
+      "last": 78.05,
+      "pct": -4.83
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7066.17,
-      "pct": -3.16
+      "last": 7113.85,
+      "pct": -1.5
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 23587.96,
-      "pct": -2.48
+      "last": 23837.967,
+      "pct": 0.05
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 48993.88,
-      "pct": -3.48
+      "last": 49112.27,
+      "pct": -2.59
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 58683.56,
-      "pct": -2.21
+      "last": 57564.61,
+      "pct": -4.08
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10786.58,
-      "pct": -1.73
+      "last": 10796.18,
+      "pct": -1.65
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 24.46,
-      "rating": "extreme fear",
+      "score": 27.83,
+      "rating": "fear",
       "previous_close": 24.4571428571429,
-      "timestamp": "2026-12-14T12:14:16+00:00"
+      "timestamp": "2026-12-14T15:28:50+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 105.8,
-        "pct": 1.1
+        "last": 105.892,
+        "pct": 1.19
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 85.56,
-        "pct": -4.62
+        "last": 85.37,
+        "pct": -4.83
       }
     }
   },
@@ -15458,6 +15458,58 @@
       "pct": -0.79
     },
     {
+      "symbol": "WANBURY",
+      "company": "Wanbury Limited",
+      "subject": "Announcement - Wanbury Limited has informed the Exchange regarding Outcome of Board Meeting held on December 14, 2026.",
+      "ex_date": "14-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 174.35,
+      "pct": -3.63
+    },
+    {
+      "symbol": "MEDPLUS",
+      "company": "Medplus Health Services Limited",
+      "subject": "Announcement - Closure of Buy Back with effect from December 14, 2026",
+      "ex_date": "14-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 674.05,
+      "pct": 2.8
+    },
+    {
+      "symbol": "SHAH",
+      "company": "Shah Metacorp Limited",
+      "subject": "Announcement - Shah Metacorp Limited has informed the Exchange regarding Outcome of Board Meeting held on December 14, 2026.",
+      "ex_date": "14-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 2.5,
+      "pct": -0.79
+    },
+    {
+      "symbol": "CHOICEIN",
+      "company": "Choice International Limited",
+      "subject": "Announcement - Intimation regarding fixation of Friday, December 18, 2026, as the Record Date for determining the entitlement of eligible equity shareholders to receive Bonus Equity Shares of the Company.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "18-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 767.95,
+      "pct": -0.19
+    },
+    {
       "symbol": "BAJAJHIND",
       "company": "Bajaj Hindusthan Sugar Limited",
       "subject": "Announcement - Bajaj Hindusthan Sugar Limited has submitted the Exchange a copy Srutinizers report of  Extraordinary General Meeting held on December 14, 2026. Further, the company has informed the Exchange regarding voting results.",
@@ -15596,12 +15648,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 154.95,
       "pct": -2.97,
@@ -15709,6 +15761,22 @@
       "pe": 63.35,
       "week52_high": 58900,
       "week52_low": 28610
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 154.95,
+      "pct": -2.97,
+      "pe": 6.89,
+      "week52_high": 252,
+      "week52_low": 101.81
     }
   ],
   "corporate_sources": {},
