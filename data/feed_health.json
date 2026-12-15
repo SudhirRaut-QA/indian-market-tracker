@@ -1,65 +1,65 @@
 {
   "MCX_DRV": {
     "status": "ok",
-    "last_attempt": "2026-12-15T15:35:25.489001",
+    "last_attempt": "2026-12-15T18:01:33.476666",
     "last_count": 4,
-    "last_success": "2026-12-15T15:35:25.489001",
+    "last_success": "2026-12-15T18:01:33.476666",
     "message": ""
   },
   "NSE_CA": {
-    "status": "ok",
-    "last_attempt": "2026-12-14T21:00:20.719121",
-    "last_count": 1,
+    "status": "no-data",
+    "last_attempt": "2026-12-15T18:01:34.476984",
+    "last_count": 0,
     "last_success": "2026-12-14T21:00:20.719121",
     "message": ""
   },
   "NSE_BM": {
-    "status": "ok",
-    "last_attempt": "2026-12-14T21:00:21.435519",
-    "last_count": 27,
+    "status": "no-data",
+    "last_attempt": "2026-12-15T18:01:34.477149",
+    "last_count": 0,
     "last_success": "2026-12-14T21:00:21.435519",
     "message": ""
   },
   "NSE_ANN": {
-    "status": "ok",
-    "last_attempt": "2026-12-14T21:00:32.150790",
-    "last_count": 17,
+    "status": "no-data",
+    "last_attempt": "2026-12-15T18:01:34.477165",
+    "last_count": 0,
     "last_success": "2026-12-14T21:00:32.150790",
     "message": ""
   },
   "NSE_ER": {
     "status": "no-data",
-    "last_attempt": "2026-12-14T21:00:33.851919",
+    "last_attempt": "2026-12-15T18:01:34.477214",
     "last_count": 0,
     "last_success": "2026-12-10T05:52:44.435232",
     "message": ""
   },
   "BSE_CA": {
     "status": "ok",
-    "last_attempt": "2026-12-14T21:00:36.172058",
-    "last_count": 5,
-    "last_success": "2026-12-14T21:00:36.172058",
+    "last_attempt": "2026-12-15T18:01:38.662477",
+    "last_count": 7,
+    "last_success": "2026-12-15T18:01:38.662477",
     "message": ""
   },
   "DIV_CSV": {
     "status": "no-data",
-    "last_attempt": "2026-12-14T21:00:36.172721",
+    "last_attempt": "2026-12-15T18:01:38.663182",
     "last_count": 0,
     "last_success": "",
     "message": ""
   },
   "NSE_ETF": {
     "status": "ok",
-    "last_attempt": "2026-12-15T15:35:25.330589",
+    "last_attempt": "2026-12-15T18:01:33.350142",
     "last_count": 4,
-    "last_success": "2026-12-15T15:35:25.330589",
+    "last_success": "2026-12-15T18:01:33.350142",
     "message": ""
   },
   "NSE_SECT": {
-    "status": "ok",
-    "last_attempt": "2026-12-15T15:35:56.931368",
-    "last_count": 15,
-    "last_success": "2026-12-15T15:35:56.931368",
-    "message": ""
+    "status": "error",
+    "last_attempt": "2026-12-15T16:06:14.002520",
+    "last_count": 0,
+    "last_success": "2026-12-15T11:00:52.208704",
+    "message": "session init failed (homepage not reachable)"
   }
 }

@@ -1,35 +1,35 @@
 [
   {
     "symbol": "ICICIBANK",
-    "entry_price": 1674.1,
+    "entry_price": 1660.6,
     "score": 70.8,
     "five_day_return": 0.0,
     "entry_date": "20261215"
   },
   {
     "symbol": "TECHM",
-    "entry_price": 964.5,
-    "score": 70.8,
-    "five_day_return": 0.0,
-    "entry_date": "20261215"
-  },
-  {
-    "symbol": "SUNPHARMA",
-    "entry_price": 2039.3,
+    "entry_price": 963.65,
     "score": 70.8,
     "five_day_return": 0.0,
     "entry_date": "20261215"
   },
   {
     "symbol": "AXISBANK",
-    "entry_price": 1469.7,
+    "entry_price": 1454.4,
+    "score": 70.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261215"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9575.0,
     "score": 70.8,
     "five_day_return": 0.0,
     "entry_date": "20261215"
   },
   {
     "symbol": "ETERNAL",
-    "entry_price": 409.5,
+    "entry_price": 406.35,
     "score": 70.8,
     "five_day_return": 0.0,
     "entry_date": "20261215"

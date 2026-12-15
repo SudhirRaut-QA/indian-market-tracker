@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T15:35:11.242227",
+  "timestamp": "2026-12-15 18:00:28 IST",
   "fii_dii": {
     "timestamp": "2026-12-15T15:35:14.125007",
     "date": "14-Dec-2026",
@@ -19,308 +19,163 @@
   },
   "indices": {
     "NIFTY 50": {
-      "last": 25939.65,
-      "change": 8.15,
-      "pct": 0.03,
-      "open": 26017.2,
-      "high": 26050.2,
-      "low": 25815.25,
-      "prev_close": 25931.5,
-      "advances": "27",
-      "declines": "23",
-      "unchanged": "0"
-    },
-    "NIFTY NEXT 50": {
-      "last": 73432.85,
-      "change": 66.5,
-      "pct": 0.09,
-      "open": 73579.1,
-      "high": 73683.9,
-      "low": 73001.1,
-      "prev_close": 73366.35,
-      "advances": "32",
-      "declines": "18",
-      "unchanged": "0"
-    },
-    "NIFTY BANK": {
-      "last": 64233.6,
-      "change": -158.05,
-      "pct": -0.25,
-      "open": 64519.7,
-      "high": 64843.45,
-      "low": 63950.05,
-      "prev_close": 64391.65,
-      "advances": "7",
-      "declines": "7",
-      "unchanged": "0"
-    },
-    "NIFTY FINANCIAL SERVICES": {
-      "last": 28898.2,
-      "change": -79.55,
-      "pct": -0.27,
-      "open": 29045.65,
-      "high": 29137.3,
-      "low": 28786.55,
-      "prev_close": 28977.75,
-      "advances": "8",
-      "declines": "12",
-      "unchanged": "0"
-    },
-    "NIFTY MIDCAP 50": {
-      "last": 18047.85,
-      "change": 34.8,
-      "pct": 0.19,
-      "open": 18082.75,
-      "high": 18094.1,
-      "low": 17910.2,
-      "prev_close": 18013.05,
-      "advances": "28",
-      "declines": "22",
-      "unchanged": "0"
-    },
-    "INDIA VIX": {
-      "last": 14.19,
-      "change": -0.78,
-      "pct": -5.22,
-      "open": 14.97,
-      "high": 15.11,
-      "low": 12.54,
-      "prev_close": 14.97,
+      "last": 25900.6,
+      "change": -62.75,
+      "pct": -0.24,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 25963.35,
       "advances": 0,
       "declines": 0,
-      "unchanged": 0
+      "unchanged": 0,
+      "source": "yahoo"
     },
-    "NIFTY SMALLCAP 50": {
-      "last": 10120.6,
-      "change": -3.5,
-      "pct": -0.03,
-      "open": 10176.05,
-      "high": 10203.1,
-      "low": 10093.85,
-      "prev_close": 10124.1,
-      "advances": "24",
-      "declines": "26",
-      "unchanged": "0"
+    "NIFTY BANK": {
+      "last": 64081.75,
+      "change": -214.2,
+      "pct": -0.33,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 64295.95,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
-    "NIFTY AUTO": {
-      "last": 28957.1,
-      "change": 281.35,
-      "pct": 0.98,
-      "open": 28757.35,
-      "high": 29076.55,
-      "low": 28573.25,
-      "prev_close": 28675.75,
-      "advances": "13",
-      "declines": "2",
-      "unchanged": "0"
-    },
-    "NIFTY FMCG": {
-      "last": 48600.7,
-      "change": -199.85,
-      "pct": -0.41,
-      "open": 49056.45,
-      "high": 49081.2,
-      "low": 48402.05,
-      "prev_close": 48800.55,
-      "advances": "9",
-      "declines": "6",
-      "unchanged": "0"
+    "INDIA VIX": {
+      "last": 14.245,
+      "change": -0.21,
+      "pct": -1.42,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 14.45,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
     "NIFTY IT": {
-      "last": 33980.55,
-      "change": 43.05,
-      "pct": 0.13,
-      "open": 34063.7,
-      "high": 34263.4,
-      "low": 33732.85,
-      "prev_close": 33937.5,
-      "advances": "7",
-      "declines": "3",
-      "unchanged": "0"
+      "last": 33867.05,
+      "change": -1276.7,
+      "pct": -3.63,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 35143.75,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
-    "NIFTY METAL": {
-      "last": 11672.75,
-      "change": -3.85,
-      "pct": -0.03,
-      "open": 11689.35,
-      "high": 11716.5,
-      "low": 11590.95,
-      "prev_close": 11676.6,
-      "advances": "5",
-      "declines": "10",
-      "unchanged": "0"
+    "NIFTY AUTO": {
+      "last": 28906.65,
+      "change": 647.65,
+      "pct": 2.29,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 28259.0,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
     "NIFTY PHARMA": {
-      "last": 31014.7,
-      "change": 391.45,
-      "pct": 1.28,
-      "open": 30805.3,
-      "high": 31055.1,
-      "low": 30520.45,
-      "prev_close": 30623.25,
-      "advances": "16",
-      "declines": "4",
-      "unchanged": "0"
+      "last": 30997.65,
+      "change": 605.55,
+      "pct": 1.99,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 30392.1,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
-    "NIFTY PSU BANK": {
-      "last": 9603.25,
-      "change": 9.35,
-      "pct": 0.1,
-      "open": 9591.4,
-      "high": 9669.3,
-      "low": 9562.1,
-      "prev_close": 9593.9,
-      "advances": "6",
-      "declines": "6",
-      "unchanged": "0"
+    "NIFTY METAL": {
+      "last": 11640.1,
+      "change": -298.4,
+      "pct": -2.5,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 11938.5,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
+    },
+    "NIFTY FMCG": {
+      "last": 48576.3,
+      "change": -685.5,
+      "pct": -1.39,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 49261.8,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
     "NIFTY REALTY": {
-      "last": 957.7,
-      "change": -2.65,
-      "pct": -0.28,
-      "open": 963.65,
-      "high": 965.75,
-      "low": 946.1,
-      "prev_close": 960.35,
-      "advances": "4",
-      "declines": "6",
-      "unchanged": "0"
-    },
-    "NIFTY OIL & GAS": {
-      "last": 11105.85,
-      "change": -112.7,
-      "pct": -1,
-      "open": 11190.05,
-      "high": 11191.2,
-      "low": 11073.3,
-      "prev_close": 11218.55,
-      "advances": "6",
-      "declines": "9",
-      "unchanged": "0"
-    },
-    "NIFTY100 LOW VOLATILITY 30": {
-      "last": 20909.2,
-      "change": 52.45,
-      "pct": 0.25,
-      "open": 20956.9,
-      "high": 20960.5,
-      "low": 20771.1,
-      "prev_close": 20856.75,
-      "advances": "15",
-      "declines": "15",
-      "unchanged": "0"
-    },
-    "NIFTY200 MOMENTUM 30": {
-      "last": 30439.9,
-      "change": 59.95,
-      "pct": 0.2,
-      "open": 30469.35,
-      "high": 30529.1,
-      "low": 30209.35,
-      "prev_close": 30379.95,
-      "advances": "17",
-      "declines": "13",
-      "unchanged": "0"
-    },
-    "NIFTY HIGH BETA 50": {
-      "last": 4335.6,
-      "change": -10.65,
-      "pct": -0.25,
-      "open": 4363.3,
-      "high": 4376,
-      "low": 4320.7,
-      "prev_close": 4346.25,
-      "advances": "20",
-      "declines": "30",
-      "unchanged": "0"
-    },
-    "NIFTY COMMODITIES": {
-      "last": 9233.4,
-      "change": -11.8,
-      "pct": -0.13,
-      "open": 9273.1,
-      "high": 9273.45,
-      "low": 9183.4,
-      "prev_close": 9245.2,
-      "advances": "11",
-      "declines": "19",
-      "unchanged": "0"
+      "last": 954.3,
+      "change": 12.25,
+      "pct": 1.3,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 942.05,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
     "NIFTY ENERGY": {
-      "last": 36394.45,
-      "change": -262.55,
-      "pct": -0.72,
-      "open": 36650.9,
-      "high": 36654.6,
-      "low": 36316.5,
-      "prev_close": 36657,
-      "advances": "18",
-      "declines": "22",
-      "unchanged": "0"
+      "last": 36348.45,
+      "change": -596.55,
+      "pct": -1.61,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 36945.0,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     },
-    "NIFTY INDIA DEFENCE": {
-      "last": 9781,
-      "change": 28.75,
-      "pct": 0.29,
-      "open": 9801.55,
-      "high": 9805.35,
-      "low": 9647.8,
-      "prev_close": 9752.25,
-      "advances": "10",
-      "declines": "12",
-      "unchanged": "0"
+    "NIFTY PSU BANK": {
+      "last": 9591.45,
+      "change": -207.2,
+      "pct": -2.11,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 9798.65,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
+    },
+    "NIFTY MIDCAP 50": {
+      "last": 18020.9,
+      "change": -114.5,
+      "pct": -0.63,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 18135.4,
+      "advances": 0,
+      "declines": 0,
+      "unchanged": 0,
+      "source": "yahoo"
     }
   },
-  "market_status": {
-    "Capital Market": {
-      "status": "Open",
-      "trade_date": "15-Dec-2026 15:34",
-      "index": "NIFTY 50",
-      "last": 25939.65,
-      "variation": 8.150000000001455,
-      "pct": 0.03
-    },
-    "Currency": {
-      "status": "Open",
-      "trade_date": "15-Dec-2026",
-      "index": "",
-      "last": "",
-      "variation": "",
-      "pct": ""
-    },
-    "Commodity": {
-      "status": "Open",
-      "trade_date": "15-Dec-2026",
-      "index": "",
-      "last": "",
-      "variation": "",
-      "pct": ""
-    },
-    "Debt": {
-      "status": "Open",
-      "trade_date": "15-Dec-2026",
-      "index": "",
-      "last": "",
-      "variation": "",
-      "pct": ""
-    },
-    "": {
-      "status": "",
-      "trade_date": "",
-      "index": "NIFTY50 USD",
-      "last": 9773.2,
-      "variation": 0,
-      "pct": 0.26
-    },
-    "currencyfuture": {
-      "status": "Open",
-      "trade_date": "15-Dec-2026",
-      "index": "",
-      "last": "92.1300",
-      "variation": "",
-      "pct": ""
-    }
-  },
+  "market_status": null,
   "forex": {
     "usdinr": 92.1656,
     "usdeur": 0.9297,
@@ -330,70 +185,74 @@
   },
   "commodities": {
     "TATAGOLD": {
-      "last": 12.19,
-      "change": 0.02,
-      "pct": 0.16,
-      "open": 12.18,
-      "high": 12.21,
-      "low": 12.13,
-      "prev_close": 12.17,
-      "week52_high": 17.7,
-      "week52_low": 10.33
+      "last": 12.18,
+      "change": 0.0097,
+      "pct": 0.08,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 12.1703,
+      "week52_high": 0,
+      "week52_low": 0,
+      "source": "yahoo"
     },
     "TATSILV": {
-      "last": 14.42,
-      "change": -0.04,
-      "pct": -0.28,
-      "open": 14.35,
-      "high": 14.46,
-      "low": 14.28,
-      "prev_close": 14.46,
-      "week52_high": 35.1,
-      "week52_low": 14.05
+      "last": 14.39,
+      "change": -0.0694,
+      "pct": -0.48,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 14.4594,
+      "week52_high": 0,
+      "week52_low": 0,
+      "source": "yahoo"
     },
     "GOLDBEES": {
-      "last": 103.42,
-      "change": 0.25,
-      "pct": 0.24,
-      "open": 103.17,
-      "high": 103.67,
-      "low": 103.03,
-      "prev_close": 103.17,
-      "week52_high": 148.14,
-      "week52_low": 99.88
+      "last": 103.38,
+      "change": 0.2063,
+      "pct": 0.2,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 103.1737,
+      "week52_high": 0,
+      "week52_low": 0,
+      "source": "yahoo"
     },
     "LIQUIDBEES": {
-      "last": 1000.01,
-      "change": 0.02,
-      "pct": 0,
-      "open": 999.99,
-      "high": 1000.01,
-      "low": 999,
-      "prev_close": 999.99,
-      "week52_high": 1025,
-      "week52_low": 969.99
+      "last": 1000.0,
+      "change": 0.0,
+      "pct": 0.0,
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "prev_close": 1000.0,
+      "week52_high": 0,
+      "week52_low": 0,
+      "source": "yahoo"
     }
   },
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3725.8,
-      "pct": -0.53
+      "last": 3721.5,
+      "pct": -0.65
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.883,
-      "pct": -2.29
+      "last": 3.903,
+      "pct": -1.79
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 42.965,
-      "pct": -2.14
+      "last": 42.83,
+      "pct": -2.44
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 77.07,
-      "pct": -5.91
+      "last": 77.04,
+      "pct": -5.95
     }
   },
   "global_indices": {
@@ -424,124 +283,31 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10742.25,
-      "pct": -1.91
+      "last": 10679.19,
+      "pct": -2.49
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 23.94,
+      "score": 23.8,
       "rating": "extreme fear",
       "previous_close": 23.9428571428571,
-      "timestamp": "2026-12-15T09:49:46+00:00"
+      "timestamp": "2026-12-15T12:14:46+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 105.96,
-        "pct": 0.27
+        "last": 106.089,
+        "pct": 0.4
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 82.7,
-        "pct": -8.29
+        "last": 82.59,
+        "pct": -8.42
       }
     }
   },
-  "quality_lookup": {
-    "SWIGGY": {
-      "pe": 0.0,
-      "delivery_pct": 18.12
-    },
-    "HDFCBANK": {
-      "pe": 16.86,
-      "delivery_pct": 48.53
-    },
-    "ICICIBANK": {
-      "pe": 20.42,
-      "delivery_pct": 38.35
-    },
-    "RELIANCE": {
-      "pe": 18.17,
-      "delivery_pct": 32.6
-    },
-    "LT": {
-      "pe": 27.5,
-      "delivery_pct": 53.85
-    },
-    "BHARTIARTL": {
-      "pe": 32.71,
-      "delivery_pct": 59.89
-    },
-    "MCX": {
-      "pe": 0.0,
-      "delivery_pct": 44.07
-    },
-    "PATANJALI": {
-      "pe": 20.56,
-      "delivery_pct": 17.7
-    },
-    "INFY": {
-      "pe": 15.68,
-      "delivery_pct": 46.31
-    },
-    "BSE": {
-      "pe": 54.69,
-      "delivery_pct": 42.86
-    },
-    "SBIN": {
-      "pe": 11.5,
-      "delivery_pct": 50.84
-    },
-    "MOTHERSON": {
-      "pe": 35.93,
-      "delivery_pct": 48.57
-    },
-    "MPHASIS": {
-      "pe": 23.1,
-      "delivery_pct": 52.07
-    },
-    "TCS": {
-      "pe": 18.24,
-      "delivery_pct": 39.48
-    },
-    "TECHM": {
-      "pe": 33.41,
-      "delivery_pct": 41.66
-    },
-    "SUNPHARMA": {
-      "pe": 43.48,
-      "delivery_pct": 46.63
-    },
-    "AXISBANK": {
-      "pe": 15.22,
-      "delivery_pct": 52.56
-    },
-    "MARUTI": {
-      "pe": 31.92,
-      "delivery_pct": 51.24
-    },
-    "PAYTM": {
-      "pe": 124.56,
-      "delivery_pct": 61.4
-    },
-    "SHRIRAMFIN": {
-      "pe": 16.66,
-      "delivery_pct": 58.83
-    },
-    "BAJAJ-AUTO": {
-      "pe": 22.8,
-      "delivery_pct": 54.7
-    },
-    "ETERNAL": {
-      "pe": 793.36,
-      "delivery_pct": 51.76
-    },
-    "DIVISLAB": {
-      "pe": 101.79,
-      "delivery_pct": 66.75
-    }
-  },
+  "quality_lookup": {},
   "sectors": {
     "NIFTY 50": {
       "sector": "NIFTY 50",
@@ -13634,144 +13400,104 @@
       ]
     }
   },
-  "option_chain": {
-    "NIFTY": {
-      "symbol": "NIFTY",
-      "pcr_oi": 0.8155,
-      "pcr_vol": 0.9253,
-      "signal": "Neutral",
-      "max_pain": 25900,
-      "ce_oi_total": 3732895,
-      "pe_oi_total": 3044184,
-      "top_ce": [
-        {
-          "strike": 25950,
-          "oi": 567186,
-          "chg_oi": 444155
-        },
-        {
-          "strike": 26000,
-          "oi": 446165,
-          "chg_oi": 150280
-        },
-        {
-          "strike": 25900,
-          "oi": 234586,
-          "chg_oi": 56521
-        },
-        {
-          "strike": 26100,
-          "oi": 190015,
-          "chg_oi": 36250
-        },
-        {
-          "strike": 27000,
-          "oi": 167546,
-          "chg_oi": -49692
-        }
-      ],
-      "top_pe": [
-        {
-          "strike": 25900,
-          "oi": 571946,
-          "chg_oi": 466384
-        },
-        {
-          "strike": 25850,
-          "oi": 241145,
-          "chg_oi": 179151
-        },
-        {
-          "strike": 25000,
-          "oi": 201063,
-          "chg_oi": 15298
-        },
-        {
-          "strike": 25800,
-          "oi": 193331,
-          "chg_oi": 54928
-        },
-        {
-          "strike": 25950,
-          "oi": 147255,
-          "chg_oi": 107449
-        }
-      ]
-    },
-    "BANKNIFTY": {
-      "symbol": "BANKNIFTY",
-      "pcr_oi": 0.8367,
-      "pcr_vol": 0.8291,
-      "signal": "Neutral",
-      "max_pain": 66000,
-      "ce_oi_total": 593941,
-      "pe_oi_total": 496924,
-      "top_ce": [
-        {
-          "strike": 66000,
-          "oi": 62544,
-          "chg_oi": 1424
-        },
-        {
-          "strike": 65000,
-          "oi": 48232,
-          "chg_oi": 4053
-        },
-        {
-          "strike": 70000,
-          "oi": 42484,
-          "chg_oi": 2258
-        },
-        {
-          "strike": 64000,
-          "oi": 29201,
-          "chg_oi": 749
-        },
-        {
-          "strike": 67000,
-          "oi": 28424,
-          "chg_oi": 40
-        }
-      ],
-      "top_pe": [
-        {
-          "strike": 65000,
-          "oi": 29529,
-          "chg_oi": 597
-        },
-        {
-          "strike": 64000,
-          "oi": 29255,
-          "chg_oi": 1771
-        },
-        {
-          "strike": 60000,
-          "oi": 28199,
-          "chg_oi": 845
-        },
-        {
-          "strike": 66000,
-          "oi": 27904,
-          "chg_oi": -50
-        },
-        {
-          "strike": 63000,
-          "oi": 25903,
-          "chg_oi": 2687
-        }
-      ]
-    }
-  },
+  "option_chain": {},
   "preopen": null,
-  "corporate_actions": null,
+  "corporate_actions": [
+    {
+      "symbol": "CHOICEIN",
+      "company": "Choice International Ltd",
+      "subject": "Bonus issue 1:1",
+      "ex_date": "18-Dec-2026",
+      "record_date": "18-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 778.1,
+      "pct": 1.32
+    },
+    {
+      "symbol": "SOBME",
+      "company": "Sobhagya Mercantile Ltd",
+      "subject": "Bonus issue 10:1",
+      "ex_date": "18-Dec-2026",
+      "record_date": "18-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "GAIL",
+      "company": "Gail (India) Ltd",
+      "subject": "Interim Dividend",
+      "ex_date": "22-Dec-2026",
+      "record_date": "22-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 186.65,
+      "pct": -7.08
+    },
+    {
+      "symbol": "BAMBINO",
+      "company": "Bambino Agro Industries Ltd",
+      "subject": "Final Dividend - Rs 1.6 Per Share",
+      "ex_date": "23-Dec-2026",
+      "record_date": "23-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 1.6,
+      "ltp": 231.75
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "company": "Bosch Ltd",
+      "subject": "Bonus issue 3:1",
+      "ex_date": "23-Dec-2026",
+      "record_date": "23-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 58000.0,
+      "pct": 0.52
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "company": "Bosch Ltd",
+      "subject": "Stock Split From Rs.10/- to Rs.2/-",
+      "ex_date": "23-Dec-2026",
+      "record_date": "23-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 58000.0,
+      "pct": 0.52
+    },
+    {
+      "symbol": "SCAGRO",
+      "company": "SC Agrotech Ltd",
+      "subject": "Stock Split From Rs.10/- to Rs.1/-",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0
+    }
+  ],
   "corporate_sources": {},
   "earnings_calendar": [],
   "feed_health": {
     "MCX_DRV": {
       "status": "ok",
-      "last_attempt": "2026-12-15T15:35:25.489001",
+      "last_attempt": "2026-12-15T16:05:39.886383",
       "last_count": 4,
-      "last_success": "2026-12-15T15:35:25.489001",
+      "last_success": "2026-12-15T16:05:39.886383",
       "message": ""
     },
     "NSE_CA": {
@@ -13818,25 +13544,32 @@
     },
     "NSE_ETF": {
       "status": "ok",
-      "last_attempt": "2026-12-15T15:35:25.330589",
+      "last_attempt": "2026-12-15T16:05:39.821695",
       "last_count": 4,
-      "last_success": "2026-12-15T15:35:25.330589",
+      "last_success": "2026-12-15T16:05:39.821695",
       "message": ""
     },
     "NSE_SECT": {
-      "status": "ok",
-      "last_attempt": "2026-12-15T15:35:56.931368",
-      "last_count": 15,
-      "last_success": "2026-12-15T15:35:56.931368",
-      "message": ""
+      "status": "error",
+      "last_attempt": "2026-12-15T16:06:14.002520",
+      "last_count": 0,
+      "last_success": "2026-12-15T11:00:52.208704",
+      "message": "session init failed (homepage not reachable)"
     }
   },
   "insider_trading": null,
   "bulk_deals": null,
   "block_deals": null,
   "errors": [
-    "Sector NIFTY SMALLCAP 50: no data (HTTP 404)"
+    "FII/DII unavailable",
+    "Sector NIFTY 50: no data (session init failed (homepage not reachable))",
+    "Sector NIFTY BANK: no data (session init failed (homepage not reachable))",
+    "Sector NIFTY IT: no data (session init failed (homepage not reachable))",
+    "Sectors aborted: NSE equity-stockIndices unreachable (session init failed (homepage not reachable))"
   ],
   "stale": {},
-  "data_quality": []
+  "data_quality": [
+    "Index levels: NSE unreachable - using Yahoo Finance (no advances/declines)",
+    "Gold/Silver ETFs: NSE unreachable - using Yahoo Finance (no 52-week range)"
+  ]
 }
