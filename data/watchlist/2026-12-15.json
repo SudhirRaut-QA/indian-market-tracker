@@ -1,0 +1,284 @@
+[
+ {
+  "symbol": "ANGELONE",
+  "entry_ltp": 406,
+  "entry_pct": 4.72,
+  "entry_volume": 27935229,
+  "cap": "🟠S",
+  "sectors": "NIFTY SMALLCAP 50",
+  "year_high": 410.85,
+  "year_low": 208.63,
+  "rs_vs_sector": 4.44,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.7% in the last session, beating its sector, ₹1,132Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 404.87,
+   "val": 388.02,
+   "vah": 410.75
+  },
+  "mid": {
+   "pct": -1.32,
+   "edge": -1.03,
+   "ok": false,
+   "last": 400.65,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 400.65,
+    "vwap": 404.31,
+    "vwap_pct": -0.91,
+    "delta": -0.402,
+    "poc": 405.66,
+    "val": 391.94,
+    "vah": 409.97,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "PATANJALI",
+  "entry_ltp": 352.05,
+  "entry_pct": 5.56,
+  "entry_volume": 23611881,
+  "cap": "",
+  "sectors": "NIFTY FMCG",
+  "year_high": 582.35,
+  "year_low": 322.75,
+  "rs_vs_sector": 6.47,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.6% in the last session, beating its sector, ₹832Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 354.82,
+   "val": 348.74,
+   "vah": 397.39
+  },
+  "mid": {
+   "pct": -3.93,
+   "edge": -3.64,
+   "ok": false,
+   "last": 338.2,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 338.45,
+    "vwap": 340.56,
+    "vwap_pct": -0.62,
+    "delta": -0.322,
+    "poc": 354.32,
+    "val": 348.38,
+    "vah": 401.0,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "entry_ltp": 1987,
+  "entry_pct": 3.11,
+  "entry_volume": 5036663,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY PHARMA",
+  "year_high": 2046.9,
+  "year_low": 1583.7,
+  "rs_vs_sector": 3.25,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+3.1% in the last session, beating its sector, ₹997Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1989.49,
+   "val": 1926.8,
+   "vah": 1994.8
+  },
+  "mid": {
+   "pct": 0.88,
+   "edge": 1.17,
+   "ok": true,
+   "last": 2004.5,
+   "mkt": -0.29,
+   "flow": {
+    "last": 2003.6,
+    "vwap": 1992.79,
+    "vwap_pct": 0.54,
+    "delta": -0.045,
+    "poc": 1989.71,
+    "val": 1929.62,
+    "vah": 2008.1,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "CAMS",
+  "entry_ltp": 762,
+  "entry_pct": 4.64,
+  "entry_volume": 5433600,
+  "cap": "🟠S",
+  "sectors": "NIFTY SMALLCAP 50",
+  "year_high": 844.9,
+  "year_low": 611.4,
+  "rs_vs_sector": 4.36,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.6% in the last session, beating its sector, ₹416Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 735.58,
+   "val": 716.65,
+   "vah": 764.39
+  },
+  "mid": {
+   "pct": -2.15,
+   "edge": -1.86,
+   "ok": false,
+   "last": 745.65,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 745.8,
+    "vwap": 753.54,
+    "vwap_pct": -1.03,
+    "delta": -0.326,
+    "poc": 735.58,
+    "val": 724.88,
+    "vah": 767.68,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "MANKIND",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2814,
+  "entry_pct": 2.54,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2819,
+  "year_low": 1909.7,
+  "target": 2890.06,
+  "stop": 2719.94,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 60%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2768.0,
+   "val": 2737.76,
+   "vah": 2789.28
+  },
+  "mid": {
+   "pct": 0.31,
+   "edge": 0.6,
+   "ok": true,
+   "last": 2822.6,
+   "mkt": -0.29,
+   "flow": {
+    "last": 2821.3,
+    "vwap": 2819.28,
+    "vwap_pct": 0.07,
+    "delta": 0.047,
+    "poc": 2769.11,
+    "val": 2731.58,
+    "vah": 2781.62,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "SAILIFE",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2035,
+  "entry_pct": 1.03,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2059,
+  "year_low": 783.85,
+  "target": 2111.62,
+  "stop": 1916.78,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 80%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2036.28,
+   "val": 2005.55,
+   "vah": 2059.0
+  },
+  "mid": {
+   "pct": 0.25,
+   "edge": 0.54,
+   "ok": true,
+   "last": 2040.0,
+   "mkt": -0.29,
+   "flow": {
+    "last": 2040.2,
+    "vwap": 2041.05,
+    "vwap_pct": -0.04,
+    "delta": 0.033,
+    "poc": 2036.44,
+    "val": 2013.88,
+    "vah": 2057.2,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PPLPHARMA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 265,
+  "entry_pct": 1.99,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 265.9,
+  "year_low": 132.3,
+  "target": 278.28,
+  "stop": 252.72,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 71%",
+  "created": "09:00",
+  "levels": {
+   "poc": 253.02,
+   "val": 250.52,
+   "vah": 258.98
+  },
+  "mid": {
+   "pct": 1.35,
+   "edge": 1.64,
+   "ok": true,
+   "last": 268.59,
+   "mkt": -0.29,
+   "flow": {
+    "last": 268.35,
+    "vwap": 267.1,
+    "vwap_pct": 0.47,
+    "delta": 0.058,
+    "poc": 257.57,
+    "val": 253.85,
+    "vah": 263.48,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ }
+]
