@@ -1,0 +1,58 @@
+{
+  "version": 4,
+  "last_updated": "2026-12-16",
+  "days_analyzed": 3,
+  "params": {
+    "direction_score_threshold": 15,
+    "momentum_rs_min_pct": 1.5,
+    "momentum_val_cr_min": 500.0,
+    "macro_bias_weight": 0.2,
+    "sl_buffer_pct": 0.015,
+    "confidence_floor": 60,
+    "sector_blacklist": [
+      "Pharma",
+      "Smallcap 50"
+    ],
+    "top_trigger_types": [
+      "Standard"
+    ]
+  },
+  "performance": {
+    "overall_win_rate_pct": 0.0,
+    "by_category": {
+      "Stock": 0.0,
+      "Momentum": 0.0
+    },
+    "by_direction": {
+      "LONG": 0.0,
+      "SHORT": 0.0
+    },
+    "top_sectors": {
+      "Pharma": 0.0,
+      "Smallcap 50": 0.0
+    },
+    "sector_blacklist": [
+      "Pharma",
+      "Smallcap 50"
+    ],
+    "trigger_win_rates": {
+      "Standard": 0.0
+    },
+    "slot_win_rates": {
+      "09:30": 0.0,
+      "11:00": 0.0,
+      "09:15": 0.0
+    },
+    "total_evaluated": 36
+  },
+  "tuning_notes": [
+    "Threshold kept at 15 (no improvement at higher tiers)",
+    "Momentum RS kept at 1.5%",
+    "Bias weight→0.20 (accuracy 33%)",
+    "Confidence floor→60 (win rate 0% — tightening filter)",
+    "Blacklisted sector: Pharma (0% win, 8 calls)",
+    "Blacklisted sector: Smallcap 50 (0% win, 8 calls)",
+    "Best trigger: 'Standard' (0.0% win)",
+    "Best time slot: 09:30 (0.0% win)"
+  ]
+}

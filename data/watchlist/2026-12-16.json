@@ -36,30 +36,47 @@
   "why": "+1.7% today so far, beating its sector, ₹1,942Cr traded",
   "created": "15:36",
   "levels": {
-   "poc": 216.14,
-   "val": 203.37,
-   "vah": 218.69
-  }
- },
- {
-  "symbol": "LT",
-  "entry_ltp": 4280,
-  "entry_pct": 0.45,
-  "entry_volume": 3823396,
-  "cap": "🔵L",
-  "sectors": "NIFTY 50",
-  "year_high": 4440,
-  "year_low": 3288.1,
-  "rs_vs_sector": 1.41,
-  "direction": "UP",
-  "source": "momentum",
-  "ref_kind": "live",
-  "why": "+0.5% today so far, beating its sector, ₹1,652Cr traded",
-  "created": "15:36",
-  "levels": {
-   "poc": 4347.61,
-   "val": 4159.8,
-   "vah": 4357.5
+   "poc": 216.27,
+   "val": 193.13,
+   "vah": 219.09
+  },
+  "mid": {
+   "pct": -0.55,
+   "edge": -0.08,
+   "ok": false,
+   "last": 215.02,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 215.01,
+    "vwap": 215.47,
+    "vwap_pct": -0.21,
+    "delta": -0.24,
+    "poc": 215.84,
+    "val": 203.29,
+    "vah": 218.16,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  },
+  "close": {
+   "pct": 1.42,
+   "edge": 2.32,
+   "ok": true,
+   "last": 219.28,
+   "mkt": -0.9,
+   "flow": {
+    "last": 219.72,
+    "vwap": 217.54,
+    "vwap_pct": 1.0,
+    "delta": -0.002,
+    "poc": 216.14,
+    "val": 203.37,
+    "vah": 218.69,
+    "zone": "above value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -81,10 +98,170 @@
    "poc": 878.01,
    "val": 862.26,
    "vah": 880.99
+  },
+  "mid": {
+   "pct": -0.8,
+   "edge": -0.33,
+   "ok": false,
+   "last": 870.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 870.25,
+    "vwap": 872.12,
+    "vwap_pct": -0.21,
+    "delta": -0.042,
+    "poc": 878.01,
+    "val": 860.56,
+    "vah": 880.99,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.19,
+   "edge": 1.09,
+   "ok": true,
+   "last": 879.0,
+   "mkt": -0.9,
+   "flow": {
+    "last": 877.0,
+    "vwap": 873.78,
+    "vwap_pct": 0.37,
+    "delta": -0.029,
+    "poc": 878.01,
+    "val": 862.26,
+    "vah": 880.99,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
-  "symbol": "SUNPHARMA",
+  "symbol": "ICICIBANK",
+  "entry_ltp": 1674.1,
+  "entry_pct": -0.26,
+  "entry_volume": 12836099,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1685.1,
+  "year_low": 1187.6,
+  "rs_vs_sector": -0.29,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.3% in the last session, trailing its sector, ₹2,142Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1671.65,
+   "val": 1659.5,
+   "vah": 1675.7
+  },
+  "mid": {
+   "pct": -1.6,
+   "edge": -1.13,
+   "ok": false,
+   "last": 1647.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1646.6,
+    "vwap": 1647.67,
+    "vwap_pct": -0.06,
+    "delta": -0.251,
+    "poc": 1670.91,
+    "val": 1658.92,
+    "vah": 1676.65,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  },
+  "close": {
+   "pct": -2.44,
+   "edge": -1.54,
+   "ok": false,
+   "last": 1633.3,
+   "mkt": -0.9,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 1635.0,
+    "vwap": 1643.35,
+    "vwap_pct": -0.51,
+    "delta": -0.064,
+    "poc": 1671.26,
+    "val": 1657.18,
+    "vah": 1676.78,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "RELIANCE",
+  "entry_ltp": 1274.4,
+  "entry_pct": -0.72,
+  "entry_volume": 15112839,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY COMMODITIES, NIFTY ENERGY, NIFTY OIL & GAS",
+  "year_high": 1611.8,
+  "year_low": 1152.2,
+  "rs_vs_sector": -0.75,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.7% in the last session, trailing its sector, ₹1,929Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1279.21,
+   "val": 1271.92,
+   "vah": 1305.05
+  },
+  "mid": {
+   "pct": -1.26,
+   "edge": -0.79,
+   "ok": false,
+   "last": 1258.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1258.3,
+    "vwap": 1261.42,
+    "vwap_pct": -0.25,
+    "delta": -0.17,
+    "poc": 1279.72,
+    "val": 1272.55,
+    "vah": 1288.5,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  },
+  "close": {
+   "pct": -2.7,
+   "edge": -1.8,
+   "ok": false,
+   "last": 1240.0,
+   "mkt": -0.9,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 1239.7,
+    "vwap": 1252.35,
+    "vwap_pct": -1.01,
+    "delta": -0.218,
+    "poc": 1279.46,
+    "val": 1270.38,
+    "vah": 1294.59,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "EICHERMOT",
   "direction": "UP",
   "source": "history",
   "entry_ltp": 2078.7,
@@ -100,9 +277,111 @@
   "why": "Breakout with big volume, Golden cross (50d over 200d)",
   "created": "15:36",
   "levels": {
-   "poc": 1990.2,
-   "val": 1957.68,
-   "vah": 2074.73
+   "poc": 8331.45,
+   "val": 8140.9,
+   "vah": 8398.4
+  },
+  "mid": {
+   "pct": -0.93,
+   "edge": -0.46,
+   "ok": false,
+   "last": 8427.0,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 8423.0,
+    "vwap": 8442.86,
+    "vwap_pct": -0.24,
+    "delta": -0.081,
+    "poc": 8329.89,
+    "val": 8203.17,
+    "vah": 8456.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -0.89,
+   "edge": 0.01,
+   "ok": false,
+   "last": 8430.0,
+   "mkt": -0.9,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 8415.0,
+    "vwap": 8421.37,
+    "vwap_pct": -0.08,
+    "delta": -0.027,
+    "poc": 8329.89,
+    "val": 8235.88,
+    "vah": 8456.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PPLPHARMA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 273.6,
+  "entry_pct": 3.05,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 275.7,
+  "year_low": 132.3,
+  "target": 285.83,
+  "stop": 259.69,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, Overbought (cool-off), past success 75%",
+  "created": "09:00",
+  "levels": {
+   "poc": 272.98,
+   "val": 257.39,
+   "vah": 275.63
+  },
+  "mid": {
+   "pct": -1.15,
+   "edge": -0.68,
+   "ok": false,
+   "last": 270.45,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 270.5,
+    "vwap": 271.71,
+    "vwap_pct": -0.45,
+    "delta": -0.234,
+    "poc": 273.37,
+    "val": 262.13,
+    "vah": 276.39,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  },
+  "close": {
+   "pct": -1.9,
+   "edge": -1.0,
+   "ok": false,
+   "last": 268.4,
+   "mkt": -0.9,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 268.4,
+    "vwap": 269.28,
+    "vwap_pct": -0.33,
+    "delta": -0.004,
+    "poc": 273.25,
+    "val": 262.39,
+    "vah": 275.1,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -122,9 +401,45 @@
   "why": "Breakout with big volume, past success 50%",
   "created": "15:36",
   "levels": {
-   "poc": 3123.1,
-   "val": 2974.6,
-   "vah": 3142.0
+   "poc": 2959.17,
+   "val": 2948.11,
+   "vah": 3027.72
+  },
+  "mid": {
+   "pct": 0.74,
+   "edge": 1.21,
+   "ok": true,
+   "last": 3113.0,
+   "mkt": -0.47,
+   "flow": {
+    "last": 3113.8,
+    "vwap": 3111.97,
+    "vwap_pct": 0.06,
+    "delta": 0.18,
+    "poc": 2953.97,
+    "val": 2936.17,
+    "vah": 3042.95,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  },
+  "close": {
+   "pct": 1.14,
+   "edge": 2.04,
+   "ok": true,
+   "last": 3125.2,
+   "mkt": -0.9,
+   "flow": {
+    "last": 3126.6,
+    "vwap": 3119.21,
+    "vwap_pct": 0.24,
+    "delta": 0.201,
+    "poc": 3123.1,
+    "val": 2974.6,
+    "vah": 3142.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
   }
  },
  {
@@ -166,9 +481,49 @@
   "why": "Plain trend (no special pattern)",
   "created": "15:36",
   "levels": {
-   "poc": 203.6,
-   "val": 201.78,
-   "vah": 209.07
+   "poc": 321.69,
+   "val": 320.66,
+   "vah": 357.74
+  },
+  "mid": {
+   "pct": 2.21,
+   "edge": -2.68,
+   "ok": false,
+   "last": 335.25,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 335.15,
+    "vwap": 333.53,
+    "vwap_pct": 0.49,
+    "delta": 0.094,
+    "poc": 329.74,
+    "val": 320.63,
+    "vah": 355.07,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.61,
+   "edge": -1.51,
+   "ok": false,
+   "last": 330.0,
+   "mkt": -0.9,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 329.0,
+    "vwap": 332.34,
+    "vwap_pct": -1.0,
+    "delta": 0.057,
+    "poc": 329.74,
+    "val": 320.63,
+    "vah": 353.05,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -188,9 +543,45 @@
   "why": "Plain trend (no special pattern)",
   "created": "15:36",
   "levels": {
-   "poc": 1209.65,
-   "val": 1164.16,
-   "vah": 1228.73
+   "poc": 79.47,
+   "val": 78.86,
+   "vah": 83.0
+  },
+  "mid": {
+   "pct": -0.78,
+   "edge": 0.31,
+   "ok": true,
+   "last": 78.82,
+   "mkt": -0.47,
+   "flow": {
+    "last": 78.81,
+    "vwap": 79.25,
+    "vwap_pct": -0.56,
+    "delta": -0.108,
+    "poc": 79.47,
+    "val": 78.32,
+    "vah": 82.49,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  },
+  "close": {
+   "pct": -1.15,
+   "edge": 0.25,
+   "ok": true,
+   "last": 78.53,
+   "mkt": -0.9,
+   "flow": {
+    "last": 78.49,
+    "vwap": 78.86,
+    "vwap_pct": -0.47,
+    "delta": -0.072,
+    "poc": 79.61,
+    "val": 78.24,
+    "vah": 82.44,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  }
 ]
