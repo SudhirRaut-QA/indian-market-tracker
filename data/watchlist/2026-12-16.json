@@ -1,0 +1,372 @@
+[
+ {
+  "symbol": "SWIGGY",
+  "entry_ltp": 216.2,
+  "entry_pct": 5.87,
+  "entry_volume": 138513823,
+  "cap": "🟡M",
+  "sectors": "NIFTY MIDCAP 50",
+  "year_high": 420,
+  "year_low": 169,
+  "rs_vs_sector": 5.68,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.9% in the last session, beating its sector, ₹2,946Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 216.27,
+   "val": 193.13,
+   "vah": 219.09
+  },
+  "mid": {
+   "pct": -0.55,
+   "edge": -0.08,
+   "ok": false,
+   "last": 215.02,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 215.01,
+    "vwap": 215.47,
+    "vwap_pct": -0.21,
+    "delta": -0.24,
+    "poc": 215.84,
+    "val": 203.29,
+    "vah": 218.16,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 877.3,
+  "entry_pct": 0.26,
+  "entry_volume": 30840720,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 0.23,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+0.3% in the last session, beating its sector, ₹2,711Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 878.01,
+   "val": 861.41,
+   "vah": 880.99
+  },
+  "mid": {
+   "pct": -0.8,
+   "edge": -0.33,
+   "ok": false,
+   "last": 870.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 870.25,
+    "vwap": 872.12,
+    "vwap_pct": -0.21,
+    "delta": -0.042,
+    "poc": 878.01,
+    "val": 860.56,
+    "vah": 880.99,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "ICICIBANK",
+  "entry_ltp": 1674.1,
+  "entry_pct": -0.26,
+  "entry_volume": 12836099,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1685.1,
+  "year_low": 1187.6,
+  "rs_vs_sector": -0.29,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.3% in the last session, trailing its sector, ₹2,142Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1671.65,
+   "val": 1659.5,
+   "vah": 1675.7
+  },
+  "mid": {
+   "pct": -1.6,
+   "edge": -1.13,
+   "ok": false,
+   "last": 1647.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1646.6,
+    "vwap": 1647.67,
+    "vwap_pct": -0.06,
+    "delta": -0.251,
+    "poc": 1670.91,
+    "val": 1658.92,
+    "vah": 1676.65,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "RELIANCE",
+  "entry_ltp": 1274.4,
+  "entry_pct": -0.72,
+  "entry_volume": 15112839,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY COMMODITIES, NIFTY ENERGY, NIFTY OIL & GAS",
+  "year_high": 1611.8,
+  "year_low": 1152.2,
+  "rs_vs_sector": -0.75,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.7% in the last session, trailing its sector, ₹1,929Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1279.21,
+   "val": 1271.92,
+   "vah": 1305.05
+  },
+  "mid": {
+   "pct": -1.26,
+   "edge": -0.79,
+   "ok": false,
+   "last": 1258.3,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1258.3,
+    "vwap": 1261.42,
+    "vwap_pct": -0.25,
+    "delta": -0.17,
+    "poc": 1279.72,
+    "val": 1272.55,
+    "vah": 1288.5,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "EICHERMOT",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 8506,
+  "entry_pct": 2.14,
+  "cap": "",
+  "sectors": "NIFTY 50",
+  "rs_vs_sector": 0,
+  "year_high": 8525,
+  "year_low": 6442,
+  "target": 8736.65,
+  "stop": 8183.35,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), Golden cross (50d over 200d), past success 60%",
+  "created": "09:00",
+  "levels": {
+   "poc": 8331.45,
+   "val": 8140.9,
+   "vah": 8398.4
+  },
+  "mid": {
+   "pct": -0.93,
+   "edge": -0.46,
+   "ok": false,
+   "last": 8427.0,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 8423.0,
+    "vwap": 8442.86,
+    "vwap_pct": -0.24,
+    "delta": -0.081,
+    "poc": 8329.89,
+    "val": 8203.17,
+    "vah": 8456.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PPLPHARMA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 273.6,
+  "entry_pct": 3.05,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 275.7,
+  "year_low": 132.3,
+  "target": 285.83,
+  "stop": 259.69,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, Overbought (cool-off), past success 75%",
+  "created": "09:00",
+  "levels": {
+   "poc": 272.98,
+   "val": 257.39,
+   "vah": 275.63
+  },
+  "mid": {
+   "pct": -1.15,
+   "edge": -0.68,
+   "ok": false,
+   "last": 270.45,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 270.5,
+    "vwap": 271.71,
+    "vwap_pct": -0.45,
+    "delta": -0.234,
+    "poc": 273.37,
+    "val": 262.13,
+    "vah": 276.39,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "GLENMARK",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 3090.1,
+  "entry_pct": 4.61,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 3103,
+  "year_low": 1842,
+  "target": 3225.72,
+  "stop": 2940.48,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2959.17,
+   "val": 2948.11,
+   "vah": 3027.72
+  },
+  "mid": {
+   "pct": 0.74,
+   "edge": 1.21,
+   "ok": true,
+   "last": 3113.0,
+   "mkt": -0.47,
+   "flow": {
+    "last": 3113.8,
+    "vwap": 3111.97,
+    "vwap_pct": 0.06,
+    "delta": 0.18,
+    "poc": 2953.97,
+    "val": 2936.17,
+    "vah": 3042.95,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "PATANJALI",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 328,
+  "entry_pct": -7.33,
+  "cap": "",
+  "sectors": "NIFTY FMCG",
+  "rs_vs_sector": 0,
+  "year_high": 582.35,
+  "year_low": 318.6,
+  "target": 302.73,
+  "stop": 356.27,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 321.69,
+   "val": 320.66,
+   "vah": 357.74
+  },
+  "mid": {
+   "pct": 2.21,
+   "edge": -2.68,
+   "ok": false,
+   "last": 335.25,
+   "mkt": -0.47,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 335.15,
+    "vwap": 333.53,
+    "vwap_pct": 0.49,
+    "delta": 0.094,
+    "poc": 329.74,
+    "val": 320.63,
+    "vah": 355.07,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "VMM",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 79.44,
+  "entry_pct": -4.5,
+  "cap": "",
+  "sectors": "NIFTY MIDCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 139.5,
+  "year_low": 78.85,
+  "target": 74.79,
+  "stop": 83.71,
+  "ref_kind": "previous close",
+  "why": "Oversold bounce",
+  "created": "09:00",
+  "levels": {
+   "poc": 79.47,
+   "val": 78.86,
+   "vah": 83.0
+  },
+  "mid": {
+   "pct": -0.78,
+   "edge": 0.31,
+   "ok": true,
+   "last": 78.82,
+   "mkt": -0.47,
+   "flow": {
+    "last": 78.81,
+    "vwap": 79.25,
+    "vwap_pct": -0.56,
+    "delta": -0.108,
+    "poc": 79.47,
+    "val": 78.32,
+    "vah": 82.49,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ }
+]

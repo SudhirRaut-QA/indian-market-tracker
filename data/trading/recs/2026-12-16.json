@@ -1,0 +1,263 @@
+[
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII buying ₹1,068Cr",
+        "Breadth 20:30 (bearish)",
+        "NIFTY -0.3% today",
+        "PCR 0.80 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "DATAPATTNS",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 4795,
+        "entry": 4795,
+        "target": 4934.33,
+        "stop_loss": 4728.1,
+        "risk_reward": 2.08,
+        "direction_score": 27.5,
+        "confidence_score": 53,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +14%",
+          "Outperforming sector by +2.6%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "INFY",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "SHORT",
+        "ltp": 1143.5,
+        "entry": 1144.0,
+        "target": 1127.5,
+        "stop_loss": 1147.79,
+        "risk_reward": 4.35,
+        "direction_score": -17.5,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "TVSMOTOR",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 4384.7,
+        "entry": 4382.04,
+        "target": 4311.3,
+        "stop_loss": 4397.68,
+        "risk_reward": 4.52,
+        "direction_score": -17.5,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": 5,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII buying ₹1,068Cr",
+        "NIFTY -0.5% today"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "DATAPATTNS",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 4905.6,
+        "entry": 4850.68,
+        "target": 4940.2,
+        "stop_loss": 4826.48,
+        "risk_reward": 3.7,
+        "direction_score": 46.5,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +17%",
+          "Near 52W high",
+          "Outperforming sector by +5.4%"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "LAURUSLABS",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2837.8,
+        "entry": 2837.8,
+        "target": 2869.6,
+        "stop_loss": 2821.61,
+        "risk_reward": 1.96,
+        "direction_score": 36.5,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +28%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "SUNPHARMA",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2062.4,
+        "entry": 2062.4,
+        "target": 2091.93,
+        "stop_loss": 2043.08,
+        "risk_reward": 1.53,
+        "direction_score": 36.5,
+        "confidence_score": 55,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +10%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "APLAPOLLO",
+        "category": "Stock",
+        "sector": "Metal",
+        "direction": "SHORT",
+        "ltp": 1584,
+        "entry": 1585.35,
+        "target": 1550.4,
+        "stop_loss": 1592.58,
+        "risk_reward": 4.83,
+        "direction_score": -23.5,
+        "confidence_score": 52,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -30%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "PARAS",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 1521.7,
+        "entry": 1502.53,
+        "target": 1531.68,
+        "stop_loss": 1495.03,
+        "risk_reward": 3.89,
+        "direction_score": 36.5,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +19%",
+          "Outperforming sector by +5.3%",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "MAHABANK",
+        "category": "Stock",
+        "sector": "PSU Bank",
+        "direction": "SHORT",
+        "ltp": 94.8,
+        "entry": 96.53,
+        "target": 93.83,
+        "stop_loss": 96.82,
+        "risk_reward": 9.31,
+        "direction_score": -18.5,
+        "confidence_score": 50,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -6.1%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "DATAPATTNS",
+        "category": "Momentum",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 4905.6,
+        "entry": 4845.84,
+        "target": 5062.0,
+        "stop_loss": 4684.6,
+        "risk_reward": 1.34,
+        "direction_score": 0,
+        "confidence_score": 57,
+        "trigger_type": "High vol mover",
+        "factors": [
+          "High vol mover: +5.6% on ₹1,127Cr",
+          "RS vs sector: +5.4%"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "SUNPHARMA",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2062.4,
+        "entry": 2062.4,
+        "target": 2113.96,
+        "stop_loss": 2031.46,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (0.1% to high)",
+        "factors": [
+          "52W high breakout zone (0.1% to high)"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "LAURUSLABS",
+        "category": "Momentum",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 2837.8,
+        "entry": 2837.8,
+        "target": 2908.74,
+        "stop_loss": 2795.23,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 50,
+        "trigger_type": "52W high breakout zone (0.3% to high)",
+        "factors": [
+          "52W high breakout zone (0.3% to high)"
+        ]
+      }
+    ]
+  }
+]
