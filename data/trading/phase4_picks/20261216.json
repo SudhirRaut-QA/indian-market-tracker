@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2078.7,
+    "score": 68.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261216"
+  },
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 407.7,
+    "score": 68.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261216"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9545.0,
+    "score": 68.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261216"
+  },
+  {
+    "symbol": "INDIGO",
+    "entry_price": 5791.0,
+    "score": 68.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261216"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8400.0,
+    "score": 68.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261216"
+  }
+]
