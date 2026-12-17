@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ICICIBANK",
+    "entry_price": 1660.0,
+    "score": 71.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261217"
+  },
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 412.4,
+    "score": 71.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261217"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2083.0,
+    "score": 71.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261217"
+  },
+  {
+    "symbol": "INDIGO",
+    "entry_price": 5725.5,
+    "score": 71.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261217"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9591.0,
+    "score": 71.6,
+    "five_day_return": 0.0,
+    "entry_date": "20261217"
+  }
+]
