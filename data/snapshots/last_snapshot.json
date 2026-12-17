@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-17 18:00:29 IST",
+  "timestamp": "2026-12-17 21:00:06 IST",
   "fii_dii": {
-    "timestamp": "2026-12-17T18:00:32.055210",
-    "date": "16-Dec-2026",
+    "timestamp": "2026-12-17T21:00:09.488242",
+    "date": "17-Dec-2026",
     "fii": {
-      "buy": 15165.96,
-      "sell": 13181.55,
-      "net": 1984.41
+      "buy": 14220.8,
+      "sell": 12748.14,
+      "net": 1472.66
     },
     "dii": {
-      "buy": 16890.94,
-      "sell": 17317.3,
-      "net": -426.36
+      "buy": 15790.01,
+      "sell": 14439.52,
+      "net": 1350.49
     },
-    "total_net": 1558.0500000000002,
-    "signal": "FII Bullish",
-    "interpretation": "FII buying, DII selling — FII-led rally"
+    "total_net": 2823.15,
+    "signal": "Strong Bullish",
+    "interpretation": "Both FII & DII BUYING"
   },
   "indices": {
     "NIFTY 50": {
@@ -322,11 +322,11 @@
     }
   },
   "forex": {
-    "usdinr": 92.1359,
-    "usdeur": 0.9342,
-    "usdgbp": 0.7835,
-    "usdjpy": 162.0878,
-    "date": "2026-12-16"
+    "usdinr": 92.2605,
+    "usdeur": 0.9365,
+    "usdgbp": 0.7831,
+    "usdjpy": 162.1161,
+    "date": "2026-12-17"
   },
   "commodities": {
     "TATAGOLD": {
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3703.0,
-      "pct": 0.36
+      "last": 3691.2,
+      "pct": 0.04
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.784,
-      "pct": -3.94
+      "last": 3.641,
+      "pct": -7.57
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 43.535,
-      "pct": 4.33
+      "last": 43.43,
+      "pct": 4.07
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 79.98,
-      "pct": 3.17
+      "last": 80.3,
+      "pct": 3.59
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 6974.08,
-      "pct": -3.91
+      "last": 7127.04,
+      "pct": 1.14
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 23448.5,
-      "pct": -2.56
+      "last": 24116.822,
+      "pct": 3.35
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 47916.42,
-      "pct": -5.56
+      "last": 48595.51,
+      "pct": -1.13
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 59765.96,
-      "pct": 3.82
+      "last": 58033.11,
+      "pct": 0.81
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10569.61,
-      "pct": -2.83
+      "last": 10576.58,
+      "pct": -2.76
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 22.57,
-      "rating": "extreme fear",
+      "score": 30.74,
+      "rating": "fear",
       "previous_close": 22.5714285714286,
-      "timestamp": "2026-12-17T12:14:16+00:00"
+      "timestamp": "2026-12-17T15:28:42+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.333,
-        "pct": 0.39
+        "last": 106.313,
+        "pct": 0.37
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 86.6,
-        "pct": 2.15
+        "last": 86.74,
+        "pct": 2.31
       }
     }
   },
@@ -15134,6 +15134,22 @@
       "offer_price": 0.0
     },
     {
+      "symbol": "CAMLINFINE",
+      "company": "Camlin Fine Sciences Limited",
+      "subject": "Rights 51:290 @ Premium Rs 73/-",
+      "ex_date": "18-Dec-2026",
+      "record_date": "19-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 75,
+      "pct": -3.03,
+      "pe": 0.0,
+      "week52_high": 192,
+      "week52_low": 68
+    },
+    {
       "symbol": "CHOICEIN",
       "company": "Choice International Limited",
       "subject": "Bonus 1:1",
@@ -15150,20 +15166,15 @@
       "week52_low": 568.7
     },
     {
-      "symbol": "CAMLINFINE",
-      "company": "Camlin Fine Sciences Limited",
-      "subject": "Rights 51:290 @ Premium Rs 73/-",
-      "ex_date": "18-Dec-2026",
-      "record_date": "19-Dec-2026",
+      "symbol": "813GS2045",
+      "company": "GOVERNMENT OF INDIA",
+      "subject": "Interest Payment",
+      "ex_date": "21-Dec-2026",
+      "record_date": "21-Dec-2026",
       "bc_start": "-",
       "bc_end": "-",
       "source": "NSE",
-      "offer_price": 0.0,
-      "ltp": 75,
-      "pct": -3.03,
-      "pe": 0.0,
-      "week52_high": 192,
-      "week52_low": 68
+      "offer_price": 0.0
     },
     {
       "symbol": "GAIL",
@@ -15336,6 +15347,30 @@
       "week52_low": 693
     },
     {
+      "symbol": "PARKHOSPS",
+      "company": "Park Medi World Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 235.33,
+      "pct": 0.71
+    },
+    {
+      "symbol": "PARKHOSPS",
+      "company": "Park Medi World Limited",
+      "subject": "Board Meeting - To consider Fund Raising and other business matters",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 235.33,
+      "pct": 0.71
+    },
+    {
       "symbol": "ARCOTECH",
       "company": "Arcotech Limited",
       "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
@@ -15502,6 +15537,57 @@
       "source": "NSE-BM",
       "ltp": 71.87,
       "pct": 4.81
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "company": "Shalimar Paints Limited",
+      "subject": "Announcement - Shalimar Paints Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026.",
+      "ex_date": "17-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 148.4,
+      "pct": 0.74
+    },
+    {
+      "symbol": "GANGAFORGE",
+      "company": "Ganga Forging Limited",
+      "subject": "Announcement - Ganga Forging Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026.",
+      "ex_date": "17-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1.07,
+      "pct": 0.94
+    },
+    {
+      "symbol": "ONELIFECAP",
+      "company": "Onelife Capital Advisors Limited",
+      "subject": "Announcement - Onelife Capital Advisors Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026.",
+      "ex_date": "17-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 71.87,
+      "pct": 4.81
+    },
+    {
+      "symbol": "AXITA",
+      "company": "Axita Cotton Limited",
+      "subject": "Announcement - Axita Cotton Limited has informed the Exchange regarding Outcome of Board Meeting held on December 17, 2026.",
+      "ex_date": "17-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 7.16
     },
     {
       "symbol": "ARCIL",
@@ -15752,12 +15838,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 148,
       "pct": 2.42,
@@ -15888,6 +15974,22 @@
       "pe": 64.69,
       "week52_high": 58900,
       "week52_low": 28610
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 148,
+      "pct": 2.42,
+      "pe": 6.23,
+      "week52_high": 252,
+      "week52_low": 102.5
     }
   ],
   "corporate_sources": {},
