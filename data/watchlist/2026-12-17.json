@@ -1,0 +1,330 @@
+[
+ {
+  "symbol": "DATAPATTNS",
+  "entry_ltp": 5049,
+  "entry_pct": 8.7,
+  "entry_volume": 4233324,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "year_high": 5078.7,
+  "year_low": 2131,
+  "rs_vs_sector": 9.05,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+8.7% in the last session, beating its sector, ₹2,091Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 4947.97,
+   "val": 4686.8,
+   "vah": 5069.0
+  },
+  "mid": {
+   "pct": -0.37,
+   "edge": -0.01,
+   "ok": false,
+   "last": 5030.5,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 5028.0,
+    "vwap": 5075.61,
+    "vwap_pct": -0.94,
+    "delta": 0.197,
+    "poc": 4950.61,
+    "val": 4783.31,
+    "vah": 5147.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "SWIGGY",
+  "entry_ltp": 219.28,
+  "entry_pct": 1.51,
+  "entry_volume": 89407954,
+  "cap": "🟡M",
+  "sectors": "NIFTY MIDCAP 50",
+  "year_high": 420,
+  "year_low": 169,
+  "rs_vs_sector": 2.12,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+1.5% in the last session, beating its sector, ₹1,945Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 216.14,
+   "val": 203.37,
+   "vah": 218.69
+  },
+  "mid": {
+   "pct": -2.38,
+   "edge": -2.02,
+   "ok": false,
+   "last": 214.06,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 214.66,
+    "vwap": 212.0,
+    "vwap_pct": 1.26,
+    "delta": 0.015,
+    "poc": 216.47,
+    "val": 205.71,
+    "vah": 218.33,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "LT",
+  "entry_ltp": 4290,
+  "entry_pct": 0.68,
+  "entry_volume": 3856181,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50",
+  "year_high": 4440,
+  "year_low": 3288.1,
+  "rs_vs_sector": 1.58,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+0.7% in the last session, beating its sector, ₹1,666Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 4347.61,
+   "val": 4159.8,
+   "vah": 4357.5
+  },
+  "mid": {
+   "pct": -0.57,
+   "edge": -0.21,
+   "ok": false,
+   "last": 4265.6,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 4267.2,
+    "vwap": 4256.11,
+    "vwap_pct": 0.26,
+    "delta": -0.08,
+    "poc": 4347.61,
+    "val": 4186.16,
+    "vah": 4357.5,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 879,
+  "entry_pct": 0.55,
+  "entry_volume": 18040741,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 1.45,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+0.6% in the last session, beating its sector, ₹1,577Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 878.01,
+   "val": 862.26,
+   "vah": 880.99
+  },
+  "mid": {
+   "pct": -0.79,
+   "edge": -0.43,
+   "ok": false,
+   "last": 872.05,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 872.3,
+    "vwap": 868.71,
+    "vwap_pct": 0.41,
+    "delta": 0.14,
+    "poc": 878.01,
+    "val": 869.07,
+    "vah": 880.99,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "GLENMARK",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 3125.2,
+  "entry_pct": 1.37,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 3142.3,
+  "year_low": 1842,
+  "target": 3225.72,
+  "stop": 2940.48,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 3123.1,
+   "val": 2974.6,
+   "vah": 3142.0
+  },
+  "mid": {
+   "pct": 2.0,
+   "edge": 2.36,
+   "ok": true,
+   "last": 3187.8,
+   "mkt": -0.36,
+   "flow": {
+    "last": 3192.4,
+    "vwap": 3142.73,
+    "vwap_pct": 1.58,
+    "delta": 0.069,
+    "poc": 3119.09,
+    "val": 2980.2,
+    "vah": 3197.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "TORNTPHARM",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 5184.5,
+  "entry_pct": 1.53,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 5257.5,
+  "year_low": 3695,
+  "target": 5343.19,
+  "stop": 5025.81,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume",
+  "created": "09:00",
+  "levels": {
+   "poc": 5068.8,
+   "val": 4961.5,
+   "vah": 5176.1
+  },
+  "mid": {
+   "pct": -0.15,
+   "edge": 0.21,
+   "ok": false,
+   "last": 5176.5,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 5181.0,
+    "vwap": 5148.87,
+    "vwap_pct": 0.62,
+    "delta": 0.103,
+    "poc": 5063.28,
+    "val": 5031.5,
+    "vah": 5201.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "EICHERMOT",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 8430,
+  "entry_pct": -0.35,
+  "cap": "",
+  "sectors": "NIFTY 50",
+  "rs_vs_sector": 0,
+  "year_high": 8525,
+  "year_low": 6442,
+  "target": 8704.41,
+  "stop": 8155.59,
+  "ref_kind": "previous close",
+  "why": "Golden cross (50d over 200d), past success 60%",
+  "created": "09:00",
+  "levels": {
+   "poc": 8329.89,
+   "val": 8235.88,
+   "vah": 8456.6
+  },
+  "mid": {
+   "pct": -1.13,
+   "edge": -0.77,
+   "ok": false,
+   "last": 8335.0,
+   "mkt": -0.36,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 8339.0,
+    "vwap": 8317.45,
+    "vwap_pct": 0.26,
+    "delta": 0.106,
+    "poc": 8331.76,
+    "val": 8255.0,
+    "vah": 8448.58,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "KIRLOSENG",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 1674,
+  "entry_pct": 7.82,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 2720,
+  "year_low": 1058.5,
+  "target": 1563.76,
+  "stop": 1793.04,
+  "ref_kind": "previous close",
+  "why": "Death cross (50d under 200d)",
+  "created": "09:00",
+  "levels": {
+   "poc": 1674.57,
+   "val": 1597.18,
+   "vah": 1730.61
+  },
+  "mid": {
+   "pct": -2.06,
+   "edge": 1.7,
+   "ok": true,
+   "last": 1639.5,
+   "mkt": -0.36,
+   "flow": {
+    "last": 1639.0,
+    "vwap": 1645.3,
+    "vwap_pct": -0.38,
+    "delta": 0.121,
+    "poc": 1667.46,
+    "val": 1597.07,
+    "vah": 1696.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ }
+]

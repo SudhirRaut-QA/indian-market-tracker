@@ -1,0 +1,43 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": -15,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII buying ₹1,984Cr",
+        "Breadth 12:28 (bearish)",
+        "PCR 0.60 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII buying ₹1,984Cr",
+        "Breadth 16:34 (bearish)",
+        "NIFTY -0.4% today",
+        "PCR 0.60 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII buying ₹1,984Cr",
+        "Breadth 14:36 (bearish)",
+        "NIFTY -0.4% today",
+        "PCR 0.64 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  }
+]
