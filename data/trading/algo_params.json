@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "last_updated": "2026-12-16",
-  "days_analyzed": 3,
+  "last_updated": "2026-12-18",
+  "days_analyzed": 4,
   "params": {
     "direction_score_threshold": 15,
     "momentum_rs_min_pct": 1.5,
@@ -10,6 +10,8 @@
     "sl_buffer_pct": 0.015,
     "confidence_floor": 60,
     "sector_blacklist": [
+      "Midcap 50",
+      "Nifty 50",
       "Pharma",
       "Smallcap 50"
     ],
@@ -28,10 +30,14 @@
       "SHORT": 0.0
     },
     "top_sectors": {
+      "Midcap 50": 0.0,
+      "Nifty 50": 0.0,
       "Pharma": 0.0,
       "Smallcap 50": 0.0
     },
     "sector_blacklist": [
+      "Midcap 50",
+      "Nifty 50",
       "Pharma",
       "Smallcap 50"
     ],
@@ -43,13 +49,15 @@
       "11:00": 0.0,
       "09:15": 0.0
     },
-    "total_evaluated": 36
+    "total_evaluated": 40
   },
   "tuning_notes": [
     "Threshold kept at 15 (no improvement at higher tiers)",
     "Momentum RS kept at 1.5%",
-    "Bias weight→0.20 (accuracy 33%)",
+    "Bias weight→0.20 (accuracy 25%)",
     "Confidence floor→60 (win rate 0% — tightening filter)",
+    "Blacklisted sector: Midcap 50 (0% win, 5 calls)",
+    "Blacklisted sector: Nifty 50 (0% win, 5 calls)",
     "Blacklisted sector: Pharma (0% win, 8 calls)",
     "Blacklisted sector: Smallcap 50 (0% win, 8 calls)",
     "Best trigger: 'Standard' (0.0% win)",

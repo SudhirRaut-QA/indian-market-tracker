@@ -38,6 +38,26 @@
     "zone": "inside value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": -1.61,
+   "edge": -2.19,
+   "ok": false,
+   "last": 1645.0,
+   "mkt": 0.58,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1645.0,
+    "vwap": 1642.21,
+    "vwap_pct": 0.17,
+    "delta": -0.115,
+    "poc": 1582.94,
+    "val": 1565.1,
+    "vah": 1644.71,
+    "zone": "above value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -75,6 +95,26 @@
     "delta": -0.038,
     "poc": 1671.68,
     "val": 1651.22,
+    "vah": 1676.3,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -1.05,
+   "edge": -1.63,
+   "ok": false,
+   "last": 1642.5,
+   "mkt": 0.58,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1646.4,
+    "vwap": 1648.02,
+    "vwap_pct": -0.1,
+    "delta": 0.148,
+    "poc": 1671.68,
+    "val": 1649.9,
     "vah": 1676.3,
     "zone": "below value area"
    },
@@ -120,6 +160,24 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 0.6,
+   "edge": 0.02,
+   "ok": true,
+   "last": 881.5,
+   "mkt": 0.58,
+   "flow": {
+    "last": 881.5,
+    "vwap": 878.45,
+    "vwap_pct": 0.35,
+    "delta": 0.072,
+    "poc": 878.49,
+    "val": 872.57,
+    "vah": 882.15,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -159,6 +217,24 @@
     "zone": "inside value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 1.09,
+   "edge": 0.51,
+   "ok": true,
+   "last": 1256.0,
+   "mkt": 0.58,
+   "flow": {
+    "last": 1256.6,
+    "vwap": 1253.71,
+    "vwap_pct": 0.23,
+    "delta": 0.023,
+    "poc": 1238.16,
+    "val": 1227.3,
+    "vah": 1275.73,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -199,6 +275,24 @@
     "zone": "above value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 0.98,
+   "edge": 0.4,
+   "ok": true,
+   "last": 2176.2,
+   "mkt": 0.58,
+   "flow": {
+    "last": 2176.2,
+    "vwap": 2193.38,
+    "vwap_pct": -0.78,
+    "delta": -0.033,
+    "poc": 2041.64,
+    "val": 2003.52,
+    "vah": 2169.84,
+    "zone": "above value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -239,6 +333,26 @@
     "zone": "inside value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 0.05,
+   "edge": -0.53,
+   "ok": false,
+   "last": 1334.1,
+   "mkt": 0.58,
+   "why": "moved the right way but lagged the Nifty",
+   "code": "lagged",
+   "flow": {
+    "last": 1340.1,
+    "vwap": 1337.34,
+    "vwap_pct": 0.21,
+    "delta": -0.046,
+    "poc": 1337.63,
+    "val": 1297.6,
+    "vah": 1356.9,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -277,6 +391,24 @@
     "val": 524.49,
     "vah": 538.36,
     "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.96,
+   "edge": 0.38,
+   "ok": true,
+   "last": 541.15,
+   "mkt": 0.58,
+   "flow": {
+    "last": 542.9,
+    "vwap": 538.87,
+    "vwap_pct": 0.75,
+    "delta": -0.03,
+    "poc": 531.91,
+    "val": 524.19,
+    "vah": 539.62,
+    "zone": "above value area"
    },
    "flow_ok": null
   }
@@ -319,6 +451,26 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 0.88,
+   "edge": -0.3,
+   "ok": false,
+   "last": 84.03,
+   "mkt": 0.58,
+   "why": "market moved against it (Nifty +0.6%)",
+   "code": "market",
+   "flow": {
+    "last": 84.03,
+    "vwap": 82.6,
+    "vwap_pct": 1.73,
+    "delta": 0.082,
+    "poc": 82.15,
+    "val": 78.97,
+    "vah": 83.36,
+    "zone": "above value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -359,6 +511,24 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": -0.61,
+   "edge": 1.19,
+   "ok": true,
+   "last": 311.1,
+   "mkt": 0.58,
+   "flow": {
+    "last": 310.8,
+    "vwap": 312.13,
+    "vwap_pct": -0.43,
+    "delta": -0.223,
+    "poc": 313.57,
+    "val": 305.56,
+    "vah": 334.71,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
   }
  }
 ]

@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2160.5,
+    "score": 69.9,
+    "five_day_return": 0.0,
+    "entry_date": "20261218"
+  },
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 412.0,
+    "score": 69.9,
+    "five_day_return": 0.0,
+    "entry_date": "20261218"
+  },
+  {
+    "symbol": "CIPLA",
+    "entry_price": 1584.0,
+    "score": 69.9,
+    "five_day_return": 0.0,
+    "entry_date": "20261218"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8475.0,
+    "score": 69.9,
+    "five_day_return": 0.0,
+    "entry_date": "20261218"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9720.0,
+    "score": 69.9,
+    "five_day_return": 0.0,
+    "entry_date": "20261218"
+  }
+]
