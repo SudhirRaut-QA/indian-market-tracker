@@ -1,0 +1,364 @@
+[
+ {
+  "symbol": "APLAPOLLO",
+  "entry_ltp": 1672,
+  "entry_pct": 5.18,
+  "entry_volume": 14456565,
+  "cap": "🟡M",
+  "sectors": "NIFTY COMMODITIES, NIFTY METAL, NIFTY MIDCAP 50",
+  "year_high": 2312.3,
+  "year_low": 1342.2,
+  "rs_vs_sector": 5.59,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.2% in the last session, beating its sector, ₹2,382Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1582.94,
+   "val": 1565.1,
+   "vah": 1641.96
+  },
+  "mid": {
+   "pct": -1.88,
+   "edge": -2.1,
+   "ok": false,
+   "last": 1640.5,
+   "mkt": 0.22,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1639.8,
+    "vwap": 1648.56,
+    "vwap_pct": -0.53,
+    "delta": -0.202,
+    "poc": 1582.94,
+    "val": 1565.1,
+    "vah": 1647.45,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "ICICIBANK",
+  "entry_ltp": 1660,
+  "entry_pct": 1.63,
+  "entry_volume": 12751465,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1685.1,
+  "year_low": 1187.6,
+  "rs_vs_sector": 1.65,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+1.6% in the last session, beating its sector, ₹2,106Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1671.68,
+   "val": 1652.54,
+   "vah": 1676.3
+  },
+  "mid": {
+   "pct": -0.57,
+   "edge": -0.79,
+   "ok": false,
+   "last": 1650.6,
+   "mkt": 0.22,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1650.4,
+    "vwap": 1647.66,
+    "vwap_pct": 0.17,
+    "delta": -0.038,
+    "poc": 1671.68,
+    "val": 1651.22,
+    "vah": 1676.3,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 876.2,
+  "entry_pct": -0.32,
+  "entry_volume": 27928998,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": -0.3,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.3% in the last session, trailing its sector, ₹2,437Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 878.01,
+   "val": 869.93,
+   "vah": 880.99
+  },
+  "mid": {
+   "pct": -0.14,
+   "edge": -0.36,
+   "ok": false,
+   "last": 875.0,
+   "mkt": 0.22,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 874.0,
+    "vwap": 872.49,
+    "vwap_pct": 0.17,
+    "delta": -0.004,
+    "poc": 878.49,
+    "val": 870.88,
+    "vah": 878.77,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "RELIANCE",
+  "entry_ltp": 1242.5,
+  "entry_pct": 0.2,
+  "entry_volume": 17855323,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY COMMODITIES, NIFTY ENERGY, NIFTY OIL & GAS",
+  "year_high": 1611.8,
+  "year_low": 1152.2,
+  "rs_vs_sector": 0.22,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+0.2% in the last session, beating its sector, ₹2,209Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1274.89,
+   "val": 1244.0,
+   "vah": 1294.1
+  },
+  "mid": {
+   "pct": 1.43,
+   "edge": 1.21,
+   "ok": true,
+   "last": 1260.3,
+   "mkt": 0.22,
+   "flow": {
+    "last": 1259.4,
+    "vwap": 1250.0,
+    "vwap_pct": 0.75,
+    "delta": 0.273,
+    "poc": 1238.16,
+    "val": 1227.3,
+    "vah": 1275.73,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ATHERENERG",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2155.1,
+  "entry_pct": 5.12,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 2175,
+  "year_low": 589,
+  "target": 2282.37,
+  "stop": 2067.63,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 82%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2042.79,
+   "val": 2005.58,
+   "vah": 2104.83
+  },
+  "mid": {
+   "pct": 3.22,
+   "edge": 3.0,
+   "ok": true,
+   "last": 2224.6,
+   "mkt": 0.22,
+   "flow": {
+    "last": 2227.5,
+    "vwap": 2182.07,
+    "vwap_pct": 2.08,
+    "delta": 0.226,
+    "poc": 2042.27,
+    "val": 2007.45,
+    "vah": 2146.71,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ZYDUSLIFE",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1333.4,
+  "entry_pct": 6.4,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 1357.1,
+  "year_low": 835.5,
+  "target": 1387.06,
+  "stop": 1279.94,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 62%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1257.57,
+   "val": 1238.3,
+   "vah": 1336.15
+  },
+  "mid": {
+   "pct": 0.67,
+   "edge": 0.45,
+   "ok": true,
+   "last": 1342.3,
+   "mkt": 0.22,
+   "flow": {
+    "last": 1342.7,
+    "vwap": 1333.8,
+    "vwap_pct": 0.67,
+    "delta": 0.11,
+    "poc": 1337.63,
+    "val": 1291.67,
+    "vah": 1356.9,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "POONAWALLA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 536,
+  "entry_pct": 2.95,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 539.35,
+  "year_low": 361.2,
+  "target": 560.18,
+  "stop": 512.12,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 75%",
+  "created": "09:00",
+  "levels": {
+   "poc": 531.27,
+   "val": 523.01,
+   "vah": 538.55
+  },
+  "mid": {
+   "pct": 0.25,
+   "edge": 0.03,
+   "ok": true,
+   "last": 537.35,
+   "mkt": 0.22,
+   "flow": {
+    "last": 537.4,
+    "vwap": 537.0,
+    "vwap_pct": 0.07,
+    "delta": -0.151,
+    "poc": 531.77,
+    "val": 524.49,
+    "vah": 538.36,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "VMM",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 83.3,
+  "entry_pct": 6.07,
+  "cap": "",
+  "sectors": "NIFTY MIDCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 139.5,
+  "year_low": 76.1,
+  "target": 78.29,
+  "stop": 88.31,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 82.15,
+   "val": 78.97,
+   "vah": 83.36
+  },
+  "mid": {
+   "pct": -0.74,
+   "edge": 0.96,
+   "ok": true,
+   "last": 82.68,
+   "mkt": 0.22,
+   "flow": {
+    "last": 82.69,
+    "vwap": 82.22,
+    "vwap_pct": 0.57,
+    "delta": -0.036,
+    "poc": 82.15,
+    "val": 78.97,
+    "vah": 83.36,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PATANJALI",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 313,
+  "entry_pct": -5.15,
+  "cap": "",
+  "sectors": "NIFTY FMCG",
+  "rs_vs_sector": 0,
+  "year_high": 582.35,
+  "year_low": 299.2,
+  "target": 284.06,
+  "stop": 341.94,
+  "ref_kind": "previous close",
+  "why": "Oversold bounce",
+  "created": "09:00",
+  "levels": {
+   "poc": 307.6,
+   "val": 304.1,
+   "vah": 339.09
+  },
+  "mid": {
+   "pct": -0.14,
+   "edge": 0.36,
+   "ok": true,
+   "last": 312.55,
+   "mkt": 0.22,
+   "flow": {
+    "last": 313.0,
+    "vwap": 312.97,
+    "vwap_pct": 0.01,
+    "delta": -0.253,
+    "poc": 313.57,
+    "val": 305.56,
+    "vah": 334.71,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ }
+]
