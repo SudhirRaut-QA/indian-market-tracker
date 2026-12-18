@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-18 18:00:09 IST",
+  "timestamp": "2026-12-18 21:00:13 IST",
   "fii_dii": {
-    "timestamp": "2026-12-18T18:00:12.245167",
-    "date": "17-Dec-2026",
+    "timestamp": "2026-12-18T21:00:17.181066",
+    "date": "18-Dec-2026",
     "fii": {
-      "buy": 14220.8,
-      "sell": 12748.14,
-      "net": 1472.66
+      "buy": 34773.36,
+      "sell": 30647.19,
+      "net": 4126.17
     },
     "dii": {
-      "buy": 15790.01,
-      "sell": 14439.52,
-      "net": 1350.49
+      "buy": 22763.41,
+      "sell": 22914.2,
+      "net": -150.79
     },
-    "total_net": 2823.15,
-    "signal": "Strong Bullish",
-    "interpretation": "Both FII & DII BUYING"
+    "total_net": 3975.38,
+    "signal": "FII Bullish",
+    "interpretation": "FII buying, DII selling — FII-led rally"
   },
   "indices": {
     "NIFTY 50": {
@@ -322,11 +322,11 @@
     }
   },
   "forex": {
-    "usdinr": 92.2605,
-    "usdeur": 0.9365,
-    "usdgbp": 0.7831,
-    "usdjpy": 162.1161,
-    "date": "2026-12-17"
+    "usdinr": 92.3044,
+    "usdeur": 0.9321,
+    "usdgbp": 0.7817,
+    "usdjpy": 161.096,
+    "date": "2026-12-18"
   },
   "commodities": {
     "TATAGOLD": {
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3677.2,
-      "pct": -0.34
+      "last": 3655.6,
+      "pct": -0.92
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.574,
-      "pct": -9.27
+      "last": 3.594,
+      "pct": -8.76
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 42.81,
-      "pct": 2.59
+      "last": 42.69,
+      "pct": 2.3
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 80.18,
-      "pct": 3.43
+      "last": 81.39,
+      "pct": 4.99
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7196.6,
-      "pct": 2.13
+      "last": 7255.66,
+      "pct": 2.68
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24420.18,
-      "pct": 4.65
+      "last": 24613.566,
+      "pct": 4.35
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 48973.79,
-      "pct": -0.36
+      "last": 49495.04,
+      "pct": 1.02
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 60482.35,
-      "pct": 3.07
+      "last": 59765.96,
+      "pct": 1.84
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10641.78,
-      "pct": -1.38
+      "last": 10667.84,
+      "pct": -1.14
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 31.2,
+      "score": 39.94,
       "rating": "fear",
       "previous_close": 32.0285714285714,
-      "timestamp": "2026-12-18T12:14:01+00:00"
+      "timestamp": "2026-12-18T15:28:44+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.135,
-        "pct": 0.2
+        "last": 106.344,
+        "pct": 0.4
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 87.21,
-        "pct": 2.87
+        "last": 88.47,
+        "pct": 4.35
       }
     }
   },
@@ -15288,6 +15288,30 @@
       "week52_low": 124.92
     },
     {
+      "symbol": "SAMBHV",
+      "company": "Sambhv Steel Tubes Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "23-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 183.91,
+      "pct": -0.89
+    },
+    {
+      "symbol": "SAMBHV",
+      "company": "Sambhv Steel Tubes Limited",
+      "subject": "Board Meeting - To consider Fund Raising",
+      "ex_date": "23-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 183.91,
+      "pct": -0.89
+    },
+    {
       "symbol": "SHUKRAMED",
       "company": "Shukra Medtech Limited",
       "subject": "Board Meeting - to consider and approve Bonus/Increase in authorised capital/Dividend.",
@@ -15588,6 +15612,121 @@
       "pct": 3.04
     },
     {
+      "symbol": "UNIVPHOTO",
+      "company": "Universus Photo Imagings Limited",
+      "subject": "Announcement - Universus Photo Imagings Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 630.0,
+      "pct": 2.09
+    },
+    {
+      "symbol": "NH",
+      "company": "Narayana Hrudayalaya Ltd.",
+      "subject": "Announcement - Narayana Hrudayalaya Ltd. has informed the Exchange regarding Outcome of the Board Meeting held on December 18, 2026   Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulati",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 2115.9,
+      "pct": 1.89
+    },
+    {
+      "symbol": "WIPRO",
+      "company": "Wipro Limited",
+      "subject": "Announcement - Wipro Limited has informed the Exchange that Wipro Business Solutions GmbH (step-down subsidiary) has merged with and into Wipro Technologies GmbH (step-down subsidiary) with effect from December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 186.8,
+      "pct": -0.48
+    },
+    {
+      "symbol": "KSOILS",
+      "company": "K S Oils Limited",
+      "subject": "Announcement - K S Oils Limited has submitted the Exchange a copy Srutinizers report of  Annual General Meeting held on December 18, 2026. Further, the company has informed the Exchange regarding voting results.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "SBIFUNDS",
+      "company": "SBI Funds Management Limited",
+      "subject": "Announcement - SBI Funds Management Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 548.9,
+      "pct": 3.11
+    },
+    {
+      "symbol": "GVT&D",
+      "company": "GE Vernova T&D India Limited",
+      "subject": "Announcement - GE Vernova T&D India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 4237.0,
+      "pct": -0.7
+    },
+    {
+      "symbol": "PRANAV",
+      "company": "Pranav Constructions Limited",
+      "subject": "Announcement - Pranav Constructions Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 81.34,
+      "pct": -0.62
+    },
+    {
+      "symbol": "SUPERSPIN",
+      "company": "Super Spinning Mills Limited",
+      "subject": "Announcement - Super Spinning Mills Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 6.0,
+      "pct": 0.33
+    },
+    {
+      "symbol": "SOLARA",
+      "company": "Solara Active Pharma Sciences Limited",
+      "subject": "Announcement - Solara Active Pharma Sciences Limited has submitted to the Exchange a copy of the Scrutinizer's Report dated December 18, 2026 along with the Voting Results for the Postal Ballot Notice dated November 17, 2026",
+      "ex_date": "18-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 796.55,
+      "pct": 4.64
+    },
+    {
       "symbol": "PIXTRANS",
       "company": "Pix Transmissions Limited",
       "subject": "Announcement - Pix Transmissions Limited has informed the Exchange regarding Outcome of Board Meeting held on December 18, 2026.",
@@ -15836,12 +15975,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 150.75,
       "pct": 1.93,
@@ -15966,6 +16105,22 @@
       "offer_price": 0.0,
       "ltp": 59100.0,
       "pct": 1.98
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 150.75,
+      "pct": 1.93,
+      "pe": 6.38,
+      "week52_high": 252,
+      "week52_low": 102.5
     }
   ],
   "corporate_sources": {},
