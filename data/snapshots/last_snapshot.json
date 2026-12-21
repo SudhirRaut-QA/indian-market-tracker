@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-21 18:00:00 IST",
+  "timestamp": "2026-12-21 21:00:06 IST",
   "fii_dii": {
-    "timestamp": "2026-12-21T18:00:02.800671",
-    "date": "18-Dec-2026",
+    "timestamp": "2026-12-21T21:00:10.028334",
+    "date": "21-Dec-2026",
     "fii": {
-      "buy": 34773.36,
-      "sell": 30647.19,
-      "net": 4126.17
+      "buy": 13769.35,
+      "sell": 23199.02,
+      "net": -9429.67
     },
     "dii": {
-      "buy": 22763.41,
-      "sell": 22914.2,
-      "net": -150.79
+      "buy": 21493.93,
+      "sell": 13839.29,
+      "net": 7654.64
     },
-    "total_net": 3975.38,
-    "signal": "FII Bullish",
-    "interpretation": "FII buying, DII selling — FII-led rally"
+    "total_net": -1775.0299999999997,
+    "signal": "DII Defensive",
+    "interpretation": "FII selling, DII buying — DII supporting"
   },
   "indices": {
     "NIFTY 50": {
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3657.2,
-      "pct": 0.51
+      "last": 3639.6,
+      "pct": 0.02
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.482,
-      "pct": -10.65
+      "last": 3.486,
+      "pct": -10.55
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 42.865,
-      "pct": 3.59
+      "last": 42.28,
+      "pct": 2.17
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 81.17,
-      "pct": 3.61
+      "last": 81.84,
+      "pct": 4.47
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7301.33,
-      "pct": 3.33
+      "last": 7341.36,
+      "pct": 5.11
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24888.18,
-      "pct": 5.51
+      "last": 24975.479,
+      "pct": 7.15
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 49574.63,
-      "pct": 1.19
+      "last": 49755.57,
+      "pct": 2.59
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 61438.76,
-      "pct": 5.57
+      "last": 60482.35,
+      "pct": 3.92
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10718.28,
-      "pct": -0.37
+      "last": 10711.8,
+      "pct": -0.43
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 38.57,
+      "score": 40.29,
       "rating": "fear",
       "previous_close": 38.5714285714286,
-      "timestamp": "2026-12-21T12:14:31+00:00"
+      "timestamp": "2026-12-21T15:29:19+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.146,
+        "last": 106.154,
         "pct": -0.44
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.19,
-        "pct": 2.33
+        "last": 88.76,
+        "pct": 2.99
       }
     }
   },
@@ -15167,22 +15167,6 @@
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Limited",
-      "subject": "Bonus 3:1",
-      "ex_date": "23-Dec-2026",
-      "record_date": "23-Dec-2026",
-      "bc_start": "-",
-      "bc_end": "-",
-      "source": "NSE",
-      "offer_price": 0.0,
-      "ltp": 56600,
-      "pct": -4.23,
-      "pe": 65.8,
-      "week52_high": 59350,
-      "week52_low": 28610
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "company": "Bosch Limited",
       "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
       "ex_date": "23-Dec-2026",
       "record_date": "23-Dec-2026",
@@ -15190,11 +15174,34 @@
       "bc_end": "-",
       "source": "NSE",
       "offer_price": 0.0,
-      "ltp": 56600,
-      "pct": -4.23,
-      "pe": 65.8,
-      "week52_high": 59350,
-      "week52_low": 28610
+      "ltp": 56600.0,
+      "pct": -4.23
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "company": "Bosch Limited",
+      "subject": "Bonus 3:1",
+      "ex_date": "23-Dec-2026",
+      "record_date": "23-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 56600.0,
+      "pct": -4.23
+    },
+    {
+      "symbol": "SBCL",
+      "company": "Shivalik Bimetal Controls Limited",
+      "subject": "Bonus 2:1",
+      "ex_date": "24-Dec-2026",
+      "record_date": "24-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 1134.0,
+      "pct": -9.99
     },
     {
       "symbol": "679GS2029",
@@ -15206,6 +15213,36 @@
       "bc_end": "-",
       "source": "NSE",
       "offer_price": 0.0
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 1451.7,
+      "pct": 0.39,
+      "pe": 21.41,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Board Meeting - To consider and approve the financial results for the period ended December 31, 2026 and dividend",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 1451.7,
+      "pct": 0.39,
+      "pe": 21.41,
+      "week52_high": 1780.1,
+      "week52_low": 1030
     },
     {
       "symbol": "PATANJALI",
@@ -15230,6 +15267,36 @@
       "source": "NSE-BM",
       "ltp": 306.0,
       "pct": -1.73
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Board Meeting - to consider Dividend.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 433.25,
+      "pct": -1.05,
+      "pe": 26.65,
+      "week52_high": 712.55,
+      "week52_low": 431.8
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Board Meeting - (I) Prior intimation of meeting of the Board of Directors scheduled to be held on Monday, December 28, 2026 for consideration of declaration of Interim Dividend",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 433.25,
+      "pct": -1.05,
+      "pe": 26.65,
+      "week52_high": 712.55,
+      "week52_low": 431.8
     },
     {
       "symbol": "BEDMUTHA",
@@ -15302,6 +15369,30 @@
       "pe": 42.11,
       "week52_high": 400.7,
       "week52_low": 177.86
+    },
+    {
+      "symbol": "SPANDANA",
+      "company": "Spandana Sphoorty Financial Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "24-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 156.29,
+      "pct": -3.73
+    },
+    {
+      "symbol": "SPANDANA",
+      "company": "Spandana Sphoorty Financial Limited",
+      "subject": "Board Meeting - to consider and approve, the issue and offer of Non-Convertible Debentures on private placement basis.",
+      "ex_date": "24-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 156.29,
+      "pct": -3.73
     },
     {
       "symbol": "SUDARSCHEM",
@@ -15600,6 +15691,18 @@
     {
       "symbol": "ARCOTECH",
       "company": "Arcotech Limited",
+      "subject": "Board Meeting - To consider Fund Raising and other business matters has been postponed",
+      "ex_date": "21-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 8.3,
+      "pct": -4.93
+    },
+    {
+      "symbol": "ARCOTECH",
+      "company": "Arcotech Limited",
       "subject": "Board Meeting - To consider Fund Raising and other business matters",
       "ex_date": "21-Dec-2026",
       "record_date": "",
@@ -15632,6 +15735,61 @@
       "source": "NSE-BM",
       "ltp": 1.9,
       "pct": -3.55
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Announcement - Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Interim Dividend for FY 2026-27  is 01-Jan-2027 for determining eligibility of shareholders for paymen",
+      "ex_date": "01-Jan-2027",
+      "record_date": "01-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 433.25,
+      "pct": -1.05,
+      "pe": 26.65,
+      "week52_high": 712.55,
+      "week52_low": 431.8
+    },
+    {
+      "symbol": "ATALREAL",
+      "company": "Atal Realtech Limited",
+      "subject": "Announcement - Atal Realtech Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026.",
+      "ex_date": "21-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 13.64,
+      "pct": -1.94
+    },
+    {
+      "symbol": "GANGAFORGE",
+      "company": "Ganga Forging Limited",
+      "subject": "Announcement - Ganga Forging Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026.",
+      "ex_date": "21-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1.09,
+      "pct": 3.81
+    },
+    {
+      "symbol": "PRITIKAUTO",
+      "company": "Pritika Auto Industries Limited",
+      "subject": "Announcement - Pritika Auto Industries Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026.",
+      "ex_date": "21-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 13.91,
+      "pct": -1.07
     },
     {
       "symbol": "DOLLEX",
@@ -15891,27 +16049,21 @@
       "bc_end": "",
       "source": "NSE-ANN",
       "offer_price": 0.0,
-      "ltp": 56600,
-      "pct": -4.23,
-      "pe": 65.8,
-      "week52_high": 59350,
-      "week52_low": 28610
+      "ltp": 56600.0,
+      "pct": -4.23
     },
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
-      "ltp": 146.66,
-      "pct": -2.53,
-      "pe": 6.49,
-      "week52_high": 252,
-      "week52_low": 102.5
+      "ltp": 146.62,
+      "pct": -2.56
     },
     {
       "symbol": "DREAMFOLKS",
@@ -15961,11 +16113,8 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "ltp": 56600,
-      "pct": -4.23,
-      "pe": 65.8,
-      "week52_high": 59350,
-      "week52_low": 28610
+      "ltp": 56600.0,
+      "pct": -4.23
     },
     {
       "symbol": "BOSCHLTD",
@@ -15977,11 +16126,8 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "ltp": 56600,
-      "pct": -4.23,
-      "pe": 65.8,
-      "week52_high": 59350,
-      "week52_low": 28610
+      "ltp": 56600.0,
+      "pct": -4.23
     },
     {
       "symbol": "DIGIFIBRE",
@@ -16028,6 +16174,22 @@
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 146.66,
+      "pct": -2.53,
+      "pe": 6.49,
+      "week52_high": 252,
+      "week52_low": 102.5
     }
   ],
   "corporate_sources": {},
