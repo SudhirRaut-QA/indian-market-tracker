@@ -1,0 +1,160 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": 15,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII buying ₹4,126Cr"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII buying ₹4,126Cr",
+        "Breadth 10:40 (bearish)",
+        "NIFTY -0.6% today",
+        "PCR 0.66 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "HAL",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 5930,
+        "entry": 5872.89,
+        "target": 5951.83,
+        "stop_loss": 5843.59,
+        "risk_reward": 2.69,
+        "direction_score": 40.0,
+        "confidence_score": 68,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +23%",
+          "Near 52W high",
+          "Outperforming sector by +4.1%"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "HAL",
+        "category": "Momentum",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 5930,
+        "entry": 5867.03,
+        "target": 6018.95,
+        "stop_loss": 5776.83,
+        "risk_reward": 1.68,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "Outperformer",
+        "factors": [
+          "Outperformer: +6.6% vs index -0.6%",
+          "High vol mover: +6.6% on ₹721Cr"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII buying ₹4,126Cr",
+        "Breadth 12:38 (bearish)",
+        "NIFTY -0.4% today",
+        "PCR 0.60 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "DATAPATTNS",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 5218,
+        "entry": 5218,
+        "target": 5397.33,
+        "stop_loss": 5188.22,
+        "risk_reward": 6.02,
+        "direction_score": 30.0,
+        "confidence_score": 75,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +24%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "PARAS",
+        "category": "Stock",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 1606,
+        "entry": 1585.36,
+        "target": 1618.6,
+        "stop_loss": 1577.45,
+        "risk_reward": 4.2,
+        "direction_score": 40.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +29%",
+          "Near 52W high",
+          "Outperforming sector by +6.0%"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "COFORGE",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "LONG",
+        "ltp": 2297.6,
+        "entry": 2297.6,
+        "target": 2344.73,
+        "stop_loss": 2288.44,
+        "risk_reward": 5.15,
+        "direction_score": 20.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +10%",
+          "Near 52W high",
+          "Underperforming sector by -1.9%"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "DATAPATTNS",
+        "category": "Momentum",
+        "sector": "Defence",
+        "direction": "LONG",
+        "ltp": 5218,
+        "entry": 5218,
+        "target": 5397.33,
+        "stop_loss": 5114.17,
+        "risk_reward": 1.73,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.4% to high)",
+        "factors": [
+          "52W high breakout zone (1.4% to high)"
+        ]
+      }
+    ]
+  }
+]

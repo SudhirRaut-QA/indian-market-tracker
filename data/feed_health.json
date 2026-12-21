@@ -1,9 +1,9 @@
 {
   "MCX_DRV": {
     "status": "ok",
-    "last_attempt": "2026-12-18T21:00:30.931790",
+    "last_attempt": "2026-12-21T11:00:19.011015",
     "last_count": 4,
-    "last_success": "2026-12-18T21:00:30.931790",
+    "last_success": "2026-12-21T11:00:19.011015",
     "message": ""
   },
   "NSE_CA": {
@@ -50,16 +50,16 @@
   },
   "NSE_ETF": {
     "status": "ok",
-    "last_attempt": "2026-12-18T21:00:30.727443",
+    "last_attempt": "2026-12-21T11:00:18.938052",
     "last_count": 4,
-    "last_success": "2026-12-18T21:00:30.727443",
+    "last_success": "2026-12-21T11:00:18.938052",
     "message": ""
   },
   "NSE_SECT": {
     "status": "ok",
-    "last_attempt": "2026-12-18T15:35:52.562547",
+    "last_attempt": "2026-12-21T11:00:49.985023",
     "last_count": 16,
-    "last_success": "2026-12-18T15:35:52.562547",
+    "last_success": "2026-12-21T11:00:49.985023",
     "message": ""
   }
 }

@@ -1,0 +1,370 @@
+[
+ {
+  "symbol": "BSE",
+  "entry_ltp": 4319,
+  "entry_pct": 9.26,
+  "entry_volume": 15176951,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY FINANCIAL SERVICES",
+  "year_high": 4446.8,
+  "year_low": 2377.4,
+  "rs_vs_sector": 8.68,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+9.3% in the last session, beating its sector, ₹6,394Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 4109.69,
+   "val": 4014.34,
+   "vah": 4285.35
+  },
+  "mid": {
+   "pct": -0.65,
+   "edge": -0.26,
+   "ok": false,
+   "last": 4291.1,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 4291.6,
+    "vwap": 4332.94,
+    "vwap_pct": -0.95,
+    "delta": -0.357,
+    "poc": 4252.89,
+    "val": 4085.56,
+    "vah": 4385.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "SUNPHARMA",
+  "entry_ltp": 2160.5,
+  "entry_pct": 4.12,
+  "entry_volume": 7536560,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY PHARMA",
+  "year_high": 2176,
+  "year_low": 1583.7,
+  "rs_vs_sector": 3.54,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.1% in the last session, beating its sector, ₹1,618Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 2161.94,
+   "val": 2019.52,
+   "vah": 2175.9
+  },
+  "mid": {
+   "pct": 0.41,
+   "edge": 0.8,
+   "ok": true,
+   "last": 2169.3,
+   "mkt": -0.39,
+   "flow": {
+    "last": 2167.6,
+    "vwap": 2168.83,
+    "vwap_pct": -0.06,
+    "delta": 0.046,
+    "poc": 2164.12,
+    "val": 2059.42,
+    "vah": 2182.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "SBIN",
+  "entry_ltp": 1107,
+  "entry_pct": 2.23,
+  "entry_volume": 11790753,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES, NIFTY PSU BANK",
+  "year_high": 1234.7,
+  "year_low": 933.9,
+  "rs_vs_sector": 1.65,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+2.2% in the last session, beating its sector, ₹1,291Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1123.8,
+   "val": 1086.7,
+   "vah": 1128.7
+  },
+  "mid": {
+   "pct": -0.89,
+   "edge": -0.5,
+   "ok": false,
+   "last": 1097.2,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1097.4,
+    "vwap": 1095.8,
+    "vwap_pct": 0.15,
+    "delta": -0.104,
+    "poc": 1096.24,
+    "val": 1078.08,
+    "vah": 1104.98,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "CIPLA",
+  "entry_ltp": 1584,
+  "entry_pct": 4.18,
+  "entry_volume": 4273844,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY PHARMA",
+  "year_high": 1594.9,
+  "year_low": 1165.7,
+  "rs_vs_sector": 3.6,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.2% in the last session, beating its sector, ₹671Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1583.14,
+   "val": 1517.96,
+   "vah": 1593.8
+  },
+  "mid": {
+   "pct": -1.83,
+   "edge": -1.44,
+   "ok": false,
+   "last": 1555.0,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1554.7,
+    "vwap": 1561.29,
+    "vwap_pct": -0.42,
+    "delta": 0.044,
+    "poc": 1583.14,
+    "val": 1522.7,
+    "vah": 1593.8,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "CENTUM",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 5280,
+  "entry_pct": 7.86,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "rs_vs_sector": 0,
+  "year_high": 5289.1,
+  "year_low": 2044.2,
+  "target": 5765.46,
+  "stop": 4763.54,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 33%",
+  "created": "09:00",
+  "levels": {
+   "poc": 4795.66,
+   "val": 4639.21,
+   "vah": 5240.96
+  },
+  "mid": {
+   "pct": -0.84,
+   "edge": -0.45,
+   "ok": false,
+   "last": 5235.6,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 5236.0,
+    "vwap": 5264.55,
+    "vwap_pct": -0.54,
+    "delta": -0.116,
+    "poc": 5232.48,
+    "val": 4751.75,
+    "vah": 5338.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "POONAWALLA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 541.15,
+  "entry_pct": 0.93,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 544.5,
+  "year_low": 361.2,
+  "target": 573.3,
+  "stop": 511.1,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 531.91,
+   "val": 524.19,
+   "vah": 539.62
+  },
+  "mid": {
+   "pct": -0.7,
+   "edge": -0.31,
+   "ok": false,
+   "last": 537.35,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 537.1,
+    "vwap": 538.32,
+    "vwap_pct": -0.23,
+    "delta": 0.086,
+    "poc": 530.1,
+    "val": 519.04,
+    "vah": 535.79,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "AEGISLOG",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1471,
+  "entry_pct": 5.35,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 1528.7,
+  "year_low": 576.1,
+  "target": 1590.29,
+  "stop": 1346.91,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1394.52,
+   "val": 1343.01,
+   "vah": 1410.5
+  },
+  "mid": {
+   "pct": -0.68,
+   "edge": -0.29,
+   "ok": false,
+   "last": 1461.0,
+   "mkt": -0.39,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1461.5,
+    "vwap": 1461.61,
+    "vwap_pct": -0.01,
+    "delta": -0.234,
+    "poc": 1462.95,
+    "val": 1378.31,
+    "vah": 1478.5,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "NLCINDIA",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 230.82,
+  "entry_pct": 6.89,
+  "cap": "",
+  "sectors": "NIFTY ENERGY",
+  "rs_vs_sector": 0,
+  "year_high": 387.8,
+  "year_low": 214.77,
+  "target": 215.94,
+  "stop": 243.62,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 229.83,
+   "val": 220.29,
+   "vah": 231.25
+  },
+  "mid": {
+   "pct": -3.04,
+   "edge": 2.65,
+   "ok": true,
+   "last": 223.8,
+   "mkt": -0.39,
+   "flow": {
+    "last": 223.86,
+    "vwap": 224.82,
+    "vwap_pct": -0.43,
+    "delta": -0.261,
+    "poc": 229.83,
+    "val": 219.88,
+    "vah": 231.25,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "WAAREEENER",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 2108,
+  "entry_pct": -8.75,
+  "cap": "",
+  "sectors": "NIFTY MIDCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 3557,
+  "year_low": 2085,
+  "target": 1963.4,
+  "stop": 2274.6,
+  "ref_kind": "previous close",
+  "why": "Oversold bounce",
+  "created": "09:00",
+  "levels": {
+   "poc": 2131.57,
+   "val": 2085.6,
+   "vah": 2194.25
+  },
+  "mid": {
+   "pct": -3.54,
+   "edge": 3.15,
+   "ok": true,
+   "last": 2033.3,
+   "mkt": -0.39,
+   "flow": {
+    "last": 2031.8,
+    "vwap": 2059.27,
+    "vwap_pct": -1.33,
+    "delta": -0.398,
+    "poc": 2100.34,
+    "val": 2065.93,
+    "vah": 2203.58,
+    "zone": "below value area"
+   },
+   "flow_ok": true
+  }
+ }
+]
