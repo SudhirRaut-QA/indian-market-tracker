@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-22 18:00:28 IST",
+  "timestamp": "2026-12-22 21:00:11 IST",
   "fii_dii": {
-    "timestamp": "2026-12-22T18:00:31.750323",
+    "timestamp": "2026-12-22T21:00:13.978092",
     "date": "22-Dec-2026",
     "fii": {
       "buy": 11542.58,
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3607.6,
-      "pct": -3.4
+      "last": 3625.4,
+      "pct": -2.92
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.612,
-      "pct": 0.14
+      "last": 3.578,
+      "pct": -0.8
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 41.24,
-      "pct": -4.81
+      "last": 41.655,
+      "pct": -3.85
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 82.99,
-      "pct": 1.82
+      "last": 84.18,
+      "pct": 3.28
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7349.16,
-      "pct": 5.22
+      "last": 7318.64,
+      "pct": 6.17
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 25017.28,
-      "pct": 7.33
+      "last": 24775.506,
+      "pct": 7.22
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 49799.83,
-      "pct": 2.68
+      "last": 49850.51,
+      "pct": 4.48
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 61013.6,
-      "pct": 5.14
+      "last": 61438.76,
+      "pct": 5.87
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10777.39,
-      "pct": 1.63
+      "last": 10817.0,
+      "pct": 2.0
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 41.8,
+      "score": 43.86,
       "rating": "fear",
       "previous_close": 40.1428571428571,
-      "timestamp": "2026-12-22T12:14:01+00:00"
+      "timestamp": "2026-12-22T15:27:21+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.116,
-        "pct": 0.06
+        "last": 106.061,
+        "pct": 0.01
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 90.01,
-        "pct": 0.39
+        "last": 90.98,
+        "pct": 1.47
       }
     }
   },
@@ -15127,17 +15127,6 @@
   "preopen": null,
   "corporate_actions": [
     {
-      "symbol": "923GS2043",
-      "company": "GOVERNMENT OF INDIA",
-      "subject": "Interest Payment",
-      "ex_date": "22-Dec-2026",
-      "record_date": "22-Dec-2026",
-      "bc_start": "-",
-      "bc_end": "-",
-      "source": "NSE",
-      "offer_price": 0.0
-    },
-    {
       "symbol": "GAIL",
       "company": "GAIL (India) Limited",
       "subject": "Interim Dividend - Rs 5 Per Share",
@@ -15152,6 +15141,17 @@
       "pe": 9.73,
       "week52_high": 203,
       "week52_low": 134.36
+    },
+    {
+      "symbol": "923GS2043",
+      "company": "GOVERNMENT OF INDIA",
+      "subject": "Interest Payment",
+      "ex_date": "22-Dec-2026",
+      "record_date": "22-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0
     },
     {
       "symbol": "BOSCHLTD",
@@ -15230,7 +15230,7 @@
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15726,6 +15726,90 @@
       "pct": -0.38
     },
     {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "subject": "Interim Dividend - Rs 8.50 per equity share",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL",
+      "offer_price": 0.0,
+      "ltp": 755.5,
+      "pct": -3.16,
+      "pe": 9.01,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "subject": "Announcement - Can Fin Homes Limited has informed the Exchange that Board of Directors at its meeting held on December 22, 2026, declared Interim Dividend of Rs. 8.50 per equity share.",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 8.5,
+      "ltp": 755.5,
+      "pct": -3.16,
+      "pe": 9.01,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "ASIANENE",
+      "company": "Asian Energy Services Limited",
+      "subject": "Announcement - Asian Energy Services Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026 pursuant to the Scheme of Merger.",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 290.2,
+      "pct": -0.57
+    },
+    {
+      "symbol": "TVSELECT",
+      "company": "TVS Electronics Limited",
+      "subject": "Announcement - TVS Electronics Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026.1. Approved the appointment of Mr. Rajat Kishore as Chief Executive Officer (KMP) of the Company with effect ",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 344.75,
+      "pct": -3.75
+    },
+    {
+      "symbol": "ELEVATE",
+      "company": "Elevate Campuses Limited",
+      "subject": "Announcement - Elevate Campuses Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026.",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 292.15,
+      "pct": -2.45
+    },
+    {
+      "symbol": "KRONOX",
+      "company": "Kronox Lab Sciences Limited",
+      "subject": "Announcement - Kronox Lab Sciences Limited has informed the Exchange regarding Outcome of Board Meeting held on December 22, 2026.",
+      "ex_date": "22-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 184.73,
+      "pct": 1.6
+    },
+    {
       "symbol": "FLUOROCHEM",
       "company": "Gujarat Fluorochemicals Limited",
       "subject": "Announcement - Gujarat Fluorochemicals Limited has submitted the Exchange a copy Srutinizers report of  Extraordinary General Meeting held on December 22, 2026. Further, the company has informed the Exchange regarding voting results.",
@@ -15994,12 +16078,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 142.57,
       "pct": -2.76
@@ -16181,6 +16265,34 @@
       "offer_price": 0.0,
       "ltp": 306.1,
       "pct": -0.81
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 1443.1,
+      "pct": -0.59,
+      "pe": 21.49,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 142.57,
+      "pct": -2.76
     }
   ],
   "corporate_sources": {},
