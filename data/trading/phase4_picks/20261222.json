@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2149.0,
+    "score": 55.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261222"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9633.0,
+    "score": 55.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261222"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8382.0,
+    "score": 55.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261222"
+  },
+  {
+    "symbol": "COFORGE",
+    "entry_price": 2311.0,
+    "score": 55.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261222"
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "entry_price": 2850.0,
+    "score": 55.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261222"
+  }
+]

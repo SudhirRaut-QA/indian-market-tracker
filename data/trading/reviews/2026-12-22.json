@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-22",
+  "nifty_pct": -0.45,
+  "day_bias": "BEARISH",
+  "bias_correct": true,
+  "slots_tracked": 3,
+  "overall": {
+    "total": 2,
+    "win": 0,
+    "loss": 2,
+    "neutral": 0,
+    "not_taken": 0,
+    "no_data": 0,
+    "win_rate": 0.0
+  },
+  "by_category": {
+    "Stock": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "ETF": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_direction": {
+    "SHORT": {
+      "total": 2,
+      "win": 0,
+      "loss": 2,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_sector": {
+    "Energy": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "COMMODITY": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "best_wins": [],
+  "worst_losses": [
+    {
+      "slot": "09:30",
+      "symbol": "RELIANCE",
+      "category": "Stock",
+      "sector": "Energy",
+      "direction": "SHORT",
+      "ltp": 1228.3,
+      "entry": 1228.95,
+      "target": 1220.3,
+      "stop_loss": 1233.36,
+      "risk_reward": 1.96,
+      "direction_score": -34.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -11%",
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 1237.5,
+      "day_low": 1219.2,
+      "day_close": 1234.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.36
+    },
+    {
+      "slot": "09:30",
+      "symbol": "TATSILV",
+      "category": "ETF",
+      "sector": "COMMODITY",
+      "direction": "SHORT",
+      "ltp": 14.14,
+      "entry": 14.14,
+      "target": 14.08,
+      "stop_loss": 14.19,
+      "risk_reward": 1.2,
+      "direction_score": -24.0,
+      "confidence_score": 24,
+      "trigger_type": "Standard",
+      "factors": [
+        "Underperforming sector by -1.8%",
+        "Trading below pivot"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 14.21,
+      "day_low": 13.96,
+      "day_close": 14.02,
+      "outcome": "LOSS",
+      "pnl_pct": -0.35
+    }
+  ],
+  "outcomes": [
+    {
+      "slot": "09:30",
+      "symbol": "RELIANCE",
+      "category": "Stock",
+      "sector": "Energy",
+      "direction": "SHORT",
+      "ltp": 1228.3,
+      "entry": 1228.95,
+      "target": 1220.3,
+      "stop_loss": 1233.36,
+      "risk_reward": 1.96,
+      "direction_score": -34.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -11%",
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 1237.5,
+      "day_low": 1219.2,
+      "day_close": 1234.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.36
+    },
+    {
+      "slot": "09:30",
+      "symbol": "TATSILV",
+      "category": "ETF",
+      "sector": "COMMODITY",
+      "direction": "SHORT",
+      "ltp": 14.14,
+      "entry": 14.14,
+      "target": 14.08,
+      "stop_loss": 14.19,
+      "risk_reward": 1.2,
+      "direction_score": -24.0,
+      "confidence_score": 24,
+      "trigger_type": "Standard",
+      "factors": [
+        "Underperforming sector by -1.8%",
+        "Trading below pivot"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 14.21,
+      "day_low": 13.96,
+      "day_close": 14.02,
+      "outcome": "LOSS",
+      "pnl_pct": -0.35
+    }
+  ]
+}
