@@ -1,0 +1,364 @@
+[
+ {
+  "symbol": "ADANIENT",
+  "entry_ltp": 2267.1,
+  "entry_pct": -4.98,
+  "entry_volume": 77891988,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY METAL",
+  "year_high": 3245,
+  "year_low": 1753,
+  "rs_vs_sector": -4.3,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-5.0% in the last session, trailing its sector, ₹17,272Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 2258.46,
+   "val": 2255.09,
+   "vah": 2268.58
+  },
+  "mid": {
+   "pct": 0.42,
+   "edge": 0.87,
+   "ok": true,
+   "last": 2276.7,
+   "mkt": -0.45,
+   "flow": {
+    "last": 2274.6,
+    "vwap": 2273.19,
+    "vwap_pct": 0.06,
+    "delta": -0.139,
+    "poc": 2256.67,
+    "val": 2253.44,
+    "vah": 2266.38,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "HAL",
+  "entry_ltp": 5763,
+  "entry_pct": 3.62,
+  "entry_volume": 4039361,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "year_high": 5965,
+  "year_low": 3479.1,
+  "rs_vs_sector": 2.21,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+3.6% in the last session, beating its sector, ₹2,355Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 5796.09,
+   "val": 5509.69,
+   "vah": 5965.0
+  },
+  "mid": {
+   "pct": -0.67,
+   "edge": -0.22,
+   "ok": false,
+   "last": 5724.5,
+   "mkt": -0.45,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 5725.5,
+    "vwap": 5744.38,
+    "vwap_pct": -0.33,
+    "delta": -0.125,
+    "poc": 5796.09,
+    "val": 5715.31,
+    "vah": 5935.62,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "BSE",
+  "entry_ltp": 4278,
+  "entry_pct": -0.91,
+  "entry_volume": 4269536,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY FINANCIAL SERVICES",
+  "year_high": 4446.8,
+  "year_low": 2377.4,
+  "rs_vs_sector": -0.23,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.9% in the last session, trailing its sector, ₹1,842Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 4252.89,
+   "val": 4085.56,
+   "vah": 4385.6
+  },
+  "mid": {
+   "pct": 0.35,
+   "edge": 0.8,
+   "ok": true,
+   "last": 4293.0,
+   "mkt": -0.45,
+   "flow": {
+    "last": 4295.1,
+    "vwap": 4296.23,
+    "vwap_pct": -0.03,
+    "delta": 0.124,
+    "poc": 4252.89,
+    "val": 4097.1,
+    "vah": 4385.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 872.15,
+  "entry_pct": -0.49,
+  "entry_volume": 15782490,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 0.19,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.5% in the last session, beating its sector, ₹1,378Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 878.49,
+   "val": 872.57,
+   "vah": 882.15
+  },
+  "mid": {
+   "pct": -0.5,
+   "edge": -0.05,
+   "ok": false,
+   "last": 867.8,
+   "mkt": -0.45,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 867.9,
+    "vwap": 865.13,
+    "vwap_pct": 0.32,
+    "delta": -0.133,
+    "poc": 873.71,
+    "val": 870.11,
+    "vah": 877.31,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "POONAWALLA",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 538,
+  "entry_pct": -0.77,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 544.5,
+  "year_low": 361.2,
+  "target": 557.75,
+  "stop": 526.65,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 100%",
+  "created": "09:00",
+  "levels": {
+   "poc": 530.1,
+   "val": 525.74,
+   "vah": 538.47
+  },
+  "mid": {
+   "pct": -0.64,
+   "edge": -0.19,
+   "ok": false,
+   "last": 534.55,
+   "mkt": -0.45,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 534.55,
+    "vwap": 533.64,
+    "vwap_pct": 0.17,
+    "delta": -0.111,
+    "poc": 534.04,
+    "val": 531.19,
+    "vah": 540.7,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PARAS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1610,
+  "entry_pct": 8.24,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "rs_vs_sector": 0,
+  "year_high": 1639,
+  "year_low": 580.5,
+  "target": 1691.31,
+  "stop": 1535.49,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 71%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1601.5,
+   "val": 1504.0,
+   "vah": 1639.0
+  },
+  "mid": {
+   "pct": 1.37,
+   "edge": 1.82,
+   "ok": true,
+   "last": 1632.0,
+   "mkt": -0.45,
+   "flow": {
+    "last": 1629.2,
+    "vwap": 1623.7,
+    "vwap_pct": 0.34,
+    "delta": -0.065,
+    "poc": 1603.5,
+    "val": 1520.13,
+    "vah": 1661.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "GLENMARK",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 3286,
+  "entry_pct": 1.22,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 3325,
+  "year_low": 1842,
+  "target": 3389.59,
+  "stop": 3190.41,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 57%",
+  "created": "09:00",
+  "levels": {
+   "poc": 3292.35,
+   "val": 3119.74,
+   "vah": 3325.0
+  },
+  "mid": {
+   "pct": 1.72,
+   "edge": 2.17,
+   "ok": true,
+   "last": 3342.6,
+   "mkt": -0.45,
+   "flow": {
+    "last": 3343.0,
+    "vwap": 3328.58,
+    "vwap_pct": 0.43,
+    "delta": 0.085,
+    "poc": 3291.23,
+    "val": 3227.46,
+    "vah": 3348.29,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "WAAREEENER",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 1995.1,
+  "entry_pct": -5.85,
+  "cap": "",
+  "sectors": "NIFTY MIDCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 3557,
+  "year_low": 1989.2,
+  "target": 1917.13,
+  "stop": 2082.87,
+  "ref_kind": "previous close",
+  "why": "Oversold bounce",
+  "created": "09:00",
+  "levels": {
+   "poc": 2092.56,
+   "val": 2022.8,
+   "vah": 2226.71
+  },
+  "mid": {
+   "pct": -2.81,
+   "edge": 2.36,
+   "ok": true,
+   "last": 1939.0,
+   "mkt": -0.45,
+   "flow": {
+    "last": 1938.8,
+    "vwap": 1962.78,
+    "vwap_pct": -1.22,
+    "delta": -0.282,
+    "poc": 2096.07,
+    "val": 1992.2,
+    "vah": 2175.5,
+    "zone": "below value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "JPPOWER",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 11.04,
+  "entry_pct": -5.56,
+  "cap": "",
+  "sectors": "NIFTY ENERGY",
+  "rs_vs_sector": 0,
+  "year_high": 24.5,
+  "year_low": 11.02,
+  "target": 10.7,
+  "stop": 11.46,
+  "ref_kind": "previous close",
+  "why": "Oversold bounce",
+  "created": "09:00",
+  "levels": {
+   "poc": 12.09,
+   "val": 11.6,
+   "vah": 12.37
+  },
+  "mid": {
+   "pct": -1.72,
+   "edge": 1.27,
+   "ok": true,
+   "last": 10.85,
+   "mkt": -0.45,
+   "flow": {
+    "last": 10.88,
+    "vwap": 10.88,
+    "vwap_pct": -0.04,
+    "delta": -0.282,
+    "poc": 11.76,
+    "val": 11.23,
+    "vah": 12.37,
+    "zone": "below value area"
+   },
+   "flow_ok": true
+  }
+ }
+]
