@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-23",
+  "nifty_pct": -0.02,
+  "day_bias": "NEUTRAL",
+  "bias_correct": false,
+  "slots_tracked": 2,
+  "overall": {
+    "total": 1,
+    "win": 0,
+    "loss": 1,
+    "neutral": 0,
+    "not_taken": 0,
+    "no_data": 0,
+    "win_rate": 0.0
+  },
+  "by_category": {
+    "Stock": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_direction": {
+    "LONG": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_sector": {
+    "Auto": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "best_wins": [],
+  "worst_losses": [
+    {
+      "slot": "11:00",
+      "symbol": "BOSCHLTD",
+      "category": "Stock",
+      "sector": "Auto",
+      "direction": "LONG",
+      "ltp": 2990,
+      "entry": 2925.84,
+      "target": 3011.84,
+      "stop_loss": 2911.24,
+      "risk_reward": 5.89,
+      "direction_score": 40.0,
+      "confidence_score": 65,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d +22%",
+        "Near 52W high",
+        "Outperforming sector by +9.2%"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 3275.0,
+      "day_low": 2765.0,
+      "day_close": 3270.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.5
+    }
+  ],
+  "outcomes": [
+    {
+      "slot": "11:00",
+      "symbol": "BOSCHLTD",
+      "category": "Stock",
+      "sector": "Auto",
+      "direction": "LONG",
+      "ltp": 2990,
+      "entry": 2925.84,
+      "target": 3011.84,
+      "stop_loss": 2911.24,
+      "risk_reward": 5.89,
+      "direction_score": 40.0,
+      "confidence_score": 65,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d +22%",
+        "Near 52W high",
+        "Outperforming sector by +9.2%"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 3275.0,
+      "day_low": 2765.0,
+      "day_close": 3270.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.5
+    }
+  ]
+}

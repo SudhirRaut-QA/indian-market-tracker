@@ -36,6 +36,24 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 0.82,
+   "edge": 0.84,
+   "ok": true,
+   "last": 2873.5,
+   "mkt": -0.02,
+   "flow": {
+    "last": 2872.6,
+    "vwap": 2864.79,
+    "vwap_pct": 0.27,
+    "delta": 0.122,
+    "poc": 2801.72,
+    "val": 2734.62,
+    "vah": 2898.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
   }
  },
  {
@@ -73,6 +91,26 @@
     "delta": -0.04,
     "poc": 873.32,
     "val": 865.31,
+    "vah": 882.85,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -0.28,
+   "edge": -0.26,
+   "ok": false,
+   "last": 862.75,
+   "mkt": -0.02,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 862.5,
+    "vwap": 859.65,
+    "vwap_pct": 0.33,
+    "delta": -0.015,
+    "poc": 873.32,
+    "val": 864.55,
     "vah": 882.85,
     "zone": "below value area"
    },
@@ -118,6 +156,24 @@
     "zone": "below value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": 0.92,
+   "edge": 0.94,
+   "ok": true,
+   "last": 1635.0,
+   "mkt": -0.02,
+   "flow": {
+    "last": 1634.9,
+    "vwap": 1628.79,
+    "vwap_pct": 0.37,
+    "delta": -0.128,
+    "poc": 1654.81,
+    "val": 1625.78,
+    "vah": 1661.6,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -159,6 +215,24 @@
     "zone": "inside value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": 0.28,
+   "edge": 0.3,
+   "ok": true,
+   "last": 1086.9,
+   "mkt": -0.02,
+   "flow": {
+    "last": 1086.9,
+    "vwap": 1084.55,
+    "vwap_pct": 0.22,
+    "delta": -0.049,
+    "poc": 1085.93,
+    "val": 1077.18,
+    "vah": 1098.19,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -199,6 +273,24 @@
     "zone": "above value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 1.46,
+   "edge": 1.48,
+   "ok": true,
+   "last": 4522.0,
+   "mkt": -0.02,
+   "flow": {
+    "last": 4524.0,
+    "vwap": 4523.44,
+    "vwap_pct": 0.01,
+    "delta": 0.082,
+    "poc": 4423.8,
+    "val": 4329.32,
+    "vah": 4558.06,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -241,6 +333,26 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": -1.37,
+   "edge": -1.35,
+   "ok": false,
+   "last": 1623.0,
+   "mkt": -0.02,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1623.0,
+    "vwap": 1617.16,
+    "vwap_pct": 0.36,
+    "delta": -0.056,
+    "poc": 1602.32,
+    "val": 1595.2,
+    "vah": 1656.86,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -277,6 +389,26 @@
     "delta": 0.077,
     "poc": 3295.65,
     "val": 3255.04,
+    "vah": 3348.75,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -0.63,
+   "edge": -0.61,
+   "ok": false,
+   "last": 3302.0,
+   "mkt": -0.02,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 3330.0,
+    "vwap": 3329.21,
+    "vwap_pct": 0.02,
+    "delta": 0.002,
+    "poc": 3326.89,
+    "val": 3261.29,
     "vah": 3348.75,
     "zone": "inside value area"
    },
@@ -323,6 +455,24 @@
     "zone": "inside value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": -0.25,
+   "edge": 0.23,
+   "ok": true,
+   "last": 1615.0,
+   "mkt": -0.02,
+   "flow": {
+    "last": 1615.0,
+    "vwap": 1618.48,
+    "vwap_pct": -0.22,
+    "delta": -0.079,
+    "poc": 1613.88,
+    "val": 1600.1,
+    "vah": 1688.91,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -359,6 +509,26 @@
     "vwap": 1950.35,
     "vwap_pct": -0.27,
     "delta": 0.024,
+    "poc": 1953.59,
+    "val": 1892.5,
+    "vah": 2114.65,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.49,
+   "edge": -0.51,
+   "ok": false,
+   "last": 1933.5,
+   "mkt": -0.02,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1937.5,
+    "vwap": 1948.12,
+    "vwap_pct": -0.55,
+    "delta": -0.008,
     "poc": 1953.59,
     "val": 1892.5,
     "vah": 2114.65,
