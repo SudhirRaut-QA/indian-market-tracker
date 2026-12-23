@@ -1,0 +1,49 @@
+[
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -5,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII selling ₹2,534Cr",
+        "DII buying ₹3,331Cr"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": -25,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII selling ₹2,534Cr",
+        "DII buying ₹3,331Cr",
+        "NIFTY -0.3% today",
+        "PCR 0.74 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "BOSCHLTD",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "LONG",
+        "ltp": 2990,
+        "entry": 2925.84,
+        "target": 3011.84,
+        "stop_loss": 2911.24,
+        "risk_reward": 5.89,
+        "direction_score": 40.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +22%",
+          "Near 52W high",
+          "Outperforming sector by +9.2%"
+        ]
+      }
+    ]
+  }
+]
