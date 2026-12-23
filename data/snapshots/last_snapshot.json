@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-23 18:00:00 IST",
+  "timestamp": "2026-12-23 21:00:12 IST",
   "fii_dii": {
-    "timestamp": "2026-12-23T18:00:03.057048",
+    "timestamp": "2026-12-23T21:00:15.295474",
     "date": "23-Dec-2026",
     "fii": {
       "buy": 10367.89,
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3617.2,
-      "pct": -1.65
+      "last": 3585.7,
+      "pct": -2.51
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 3.163,
-      "pct": -11.43
+      "last": 3.191,
+      "pct": -10.64
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 41.52,
-      "pct": -2.87
+      "last": 41.005,
+      "pct": -4.07
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 81.7,
-      "pct": 0.55
+      "last": 80.87,
+      "pct": -0.47
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7349.16,
-      "pct": 6.61
+      "last": 7325.98,
+      "pct": 5.05
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 25017.28,
-      "pct": 8.27
+      "last": 24807.066,
+      "pct": 5.79
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 49799.83,
-      "pct": 4.37
+      "last": 49872.94,
+      "pct": 4.08
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 60196.63,
-      "pct": 0.72
+      "last": 61438.76,
+      "pct": 2.8
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -424,27 +424,27 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10897.4,
-      "pct": 3.82
+      "last": 10941.39,
+      "pct": 4.24
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 44.03,
-      "rating": "fear",
+      "score": 51.09,
+      "rating": "neutral",
       "previous_close": 44.1142857142857,
-      "timestamp": "2026-12-23T12:14:01+00:00"
+      "timestamp": "2026-12-23T15:28:17+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.324,
-        "pct": 0.03
+        "last": 106.443,
+        "pct": 0.14
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.65,
-        "pct": -1.52
+        "last": 87.95,
+        "pct": -2.3
       }
     }
   },
@@ -15129,7 +15129,7 @@
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Limited",
-      "subject": "Bonus 3:1",
+      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
       "ex_date": "23-Dec-2026",
       "record_date": "23-Dec-2026",
       "bc_start": "-",
@@ -15142,7 +15142,7 @@
     {
       "symbol": "BOSCHLTD",
       "company": "Bosch Limited",
-      "subject": "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share",
+      "subject": "Bonus 3:1",
       "ex_date": "23-Dec-2026",
       "record_date": "23-Dec-2026",
       "bc_start": "-",
@@ -15175,6 +15175,38 @@
       "offer_price": 0.0,
       "ltp": 1165.4,
       "pct": 3.25
+    },
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "subject": "Interim Dividend - Rs 8.50 Per Share",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 747,
+      "pct": -1.03,
+      "pe": 8.72,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "IOC",
+      "company": "Indian Oil Corporation Limited",
+      "subject": "Interim Dividend - Rs 3 Per Share",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "BSE+NSE",
+      "offer_price": 0.0,
+      "ltp": 146.14,
+      "pct": 0.72,
+      "pe": 4.09,
+      "week52_high": 188.96,
+      "week52_low": 124.92
     },
     {
       "symbol": "83GS2042",
@@ -15214,7 +15246,7 @@
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15244,7 +15276,7 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15270,6 +15302,30 @@
       "pe": 17.67,
       "week52_high": 3350,
       "week52_low": 1976.8
+    },
+    {
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
+      "ex_date": "11-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 27.35,
+      "pct": 1.82
+    },
+    {
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "subject": "Board Meeting - To consider Fund Raising and other business matters",
+      "ex_date": "11-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 27.35,
+      "pct": 1.82
     },
     {
       "symbol": "PATANJALI",
@@ -15660,6 +15716,45 @@
       "source": "NSE-BM",
       "ltp": 35.95,
       "pct": -6.5
+    },
+    {
+      "symbol": "CMPDI",
+      "company": "Central Mine Planning & Design Institute Limited",
+      "subject": "Announcement - Central Mine Planning & Design Institute Limited has informed the Exchange regarding other Outcome of Board Meeting held on December 23, 2026.",
+      "ex_date": "23-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 215.33,
+      "pct": -0.74
+    },
+    {
+      "symbol": "THOMASCOTT",
+      "company": "Thomas Scott (India) Limited",
+      "subject": "Announcement - Thomas Scott (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026.",
+      "ex_date": "23-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 336.55,
+      "pct": -0.81
+    },
+    {
+      "symbol": "CROWN",
+      "company": "Crown Lifters Limited",
+      "subject": "Announcement - Crown Lifters Limited has informed the Exchange regarding Outcome of Board Meeting held on December 23, 2026.",
+      "ex_date": "23-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 89.83,
+      "pct": 1.82
     },
     {
       "symbol": "SHUKRAMED",
@@ -16081,12 +16176,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 143.5,
       "pct": 0.65
@@ -16229,22 +16324,6 @@
       "offer_price": 0.0
     },
     {
-      "symbol": "IOC",
-      "company": "Indian Oil Corporation Ltd",
-      "subject": "Interim Dividend - Rs 3 Per Share",
-      "ex_date": "30-Dec-2026",
-      "record_date": "30-Dec-2026",
-      "bc_start": "",
-      "bc_end": "",
-      "source": "BSE",
-      "offer_price": 3.0,
-      "ltp": 146.14,
-      "pct": 0.72,
-      "pe": 4.09,
-      "week52_high": 188.96,
-      "week52_low": 124.92
-    },
-    {
       "symbol": "IRCTC",
       "company": "Indian Railway Catering and Tourism Corporation Ltd",
       "subject": "Interim Dividend",
@@ -16303,6 +16382,49 @@
       "pe": 0.0,
       "week52_high": 112.45,
       "week52_low": 40.06
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 1425,
+      "pct": -1.25,
+      "pe": 21.36,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 2500,
+      "pct": -1.3,
+      "pe": 17.67,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 143.5,
+      "pct": 0.65
     }
   ],
   "corporate_sources": {},
