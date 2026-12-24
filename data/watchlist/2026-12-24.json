@@ -1,0 +1,370 @@
+[
+ {
+  "symbol": "BOSCHLTD",
+  "entry_ltp": 3270,
+  "entry_pct": 19.56,
+  "entry_volume": 6289502,
+  "cap": "",
+  "sectors": "NIFTY AUTO",
+  "year_high": 3275,
+  "year_low": 1430.5,
+  "rs_vs_sector": 18.97,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+19.6% in the last session, beating its sector, ₹1,912Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 3109.19,
+   "val": 2770.0,
+   "vah": 3222.25
+  },
+  "mid": {
+   "pct": -10.4,
+   "edge": -9.47,
+   "ok": false,
+   "last": 2930.0,
+   "mkt": -0.93,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 2910.0,
+    "vwap": 3014.71,
+    "vwap_pct": -3.47,
+    "delta": -0.239,
+    "poc": 3109.19,
+    "val": 2770.0,
+    "vah": 3222.25,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "MAHABANK",
+  "entry_ltp": 89.7,
+  "entry_pct": 6.32,
+  "entry_volume": 64639001,
+  "cap": "",
+  "sectors": "NIFTY PSU BANK",
+  "year_high": 107.56,
+  "year_low": 56.89,
+  "rs_vs_sector": 5.79,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+6.3% in the last session, beating its sector, ₹571Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 88.25,
+   "val": 84.58,
+   "vah": 91.1
+  },
+  "mid": {
+   "pct": -1.9,
+   "edge": -0.97,
+   "ok": false,
+   "last": 88.0,
+   "mkt": -0.93,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 88.1,
+    "vwap": 88.53,
+    "vwap_pct": -0.48,
+    "delta": -0.157,
+    "poc": 88.31,
+    "val": 85.6,
+    "vah": 91.02,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "IIFL",
+  "entry_ltp": 468,
+  "entry_pct": 5.38,
+  "entry_volume": 13540021,
+  "cap": "🟠S",
+  "sectors": "NIFTY SMALLCAP 50",
+  "year_high": 705,
+  "year_low": 409.1,
+  "rs_vs_sector": 4.18,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.4% in the last session, beating its sector, ₹621Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 457.96,
+   "val": 433.62,
+   "vah": 473.71
+  },
+  "mid": {
+   "pct": 1.07,
+   "edge": 2.0,
+   "ok": true,
+   "last": 473.0,
+   "mkt": -0.93,
+   "flow": {
+    "last": 473.0,
+    "vwap": 472.06,
+    "vwap_pct": 0.2,
+    "delta": 0.239,
+    "poc": 456.64,
+    "val": 441.43,
+    "vah": 482.92,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ETERNAL",
+  "entry_ltp": 410.05,
+  "entry_pct": 3.04,
+  "entry_volume": 20254256,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50",
+  "year_high": 414,
+  "year_low": 212.6,
+  "rs_vs_sector": 3.06,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+3.0% in the last session, beating its sector, ₹822Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 401.53,
+   "val": 400.8,
+   "vah": 413.41
+  },
+  "mid": {
+   "pct": -1.5,
+   "edge": -0.57,
+   "ok": false,
+   "last": 403.9,
+   "mkt": -0.93,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 403.95,
+    "vwap": 405.98,
+    "vwap_pct": -0.5,
+    "delta": -0.314,
+    "poc": 401.53,
+    "val": 399.83,
+    "vah": 413.9,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "AEGISLOG",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1570,
+  "entry_pct": 5.95,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 1580,
+  "year_low": 576.1,
+  "target": 1763.34,
+  "stop": 1384.86,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 33%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1468.85,
+   "val": 1431.8,
+   "vah": 1562.9
+  },
+  "mid": {
+   "pct": 0.55,
+   "edge": 1.48,
+   "ok": true,
+   "last": 1578.6,
+   "mkt": -0.93,
+   "flow": {
+    "last": 1580.1,
+    "vwap": 1574.94,
+    "vwap_pct": 0.33,
+    "delta": 0.167,
+    "poc": 1468.93,
+    "val": 1429.55,
+    "vah": 1566.05,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ACUTAAS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 4522,
+  "entry_pct": 1.77,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 4568,
+  "year_low": 1570,
+  "target": 4948.67,
+  "stop": 4101.33,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 27%",
+  "created": "09:00",
+  "levels": {
+   "poc": 4423.8,
+   "val": 4329.32,
+   "vah": 4558.06
+  },
+  "mid": {
+   "pct": -0.79,
+   "edge": 0.14,
+   "ok": false,
+   "last": 4486.1,
+   "mkt": -0.93,
+   "why": "market moved against it (Nifty -0.9%)",
+   "code": "market",
+   "flow": {
+    "last": 4489.4,
+    "vwap": 4491.46,
+    "vwap_pct": -0.05,
+    "delta": 0.032,
+    "poc": 4423.8,
+    "val": 4349.21,
+    "vah": 4558.06,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "LAURUSLABS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2873.5,
+  "entry_pct": 0.47,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2898,
+  "year_low": 917.95,
+  "target": 3144.96,
+  "stop": 2617.64,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2801.72,
+   "val": 2734.62,
+   "vah": 2898.0
+  },
+  "mid": {
+   "pct": 1.65,
+   "edge": 2.58,
+   "ok": true,
+   "last": 2921.0,
+   "mkt": -0.93,
+   "flow": {
+    "last": 2921.5,
+    "vwap": 2900.33,
+    "vwap_pct": 0.73,
+    "delta": 0.216,
+    "poc": 2806.72,
+    "val": 2776.97,
+    "vah": 2895.95,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "MANAPPURAM",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 257,
+  "entry_pct": 7.53,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 381.55,
+  "year_low": 236.35,
+  "target": 226.05,
+  "stop": 289.25,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern)",
+  "created": "09:00",
+  "levels": {
+   "poc": 257.15,
+   "val": 247.23,
+   "vah": 257.95
+  },
+  "mid": {
+   "pct": 3.23,
+   "edge": -4.16,
+   "ok": false,
+   "last": 265.3,
+   "mkt": -0.93,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 265.35,
+    "vwap": 263.32,
+    "vwap_pct": 0.77,
+    "delta": 0.436,
+    "poc": 256.78,
+    "val": 247.56,
+    "vah": 266.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "LLOYDSME",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 1591.8,
+  "entry_pct": 4.95,
+  "cap": "",
+  "sectors": "NIFTY METAL",
+  "rs_vs_sector": 0,
+  "year_high": 2125,
+  "year_low": 1042.9,
+  "target": 1432.43,
+  "stop": 1747.77,
+  "ref_kind": "previous close",
+  "why": "Death cross (50d under 200d)",
+  "created": "09:00",
+  "levels": {
+   "poc": 1558.37,
+   "val": 1553.15,
+   "vah": 1588.0
+  },
+  "mid": {
+   "pct": -0.68,
+   "edge": -0.25,
+   "ok": false,
+   "last": 1581.0,
+   "mkt": -0.93,
+   "why": "moved the right way but lagged the Nifty",
+   "code": "lagged",
+   "flow": {
+    "last": 1580.0,
+    "vwap": 1586.49,
+    "vwap_pct": -0.41,
+    "delta": -0.069,
+    "poc": 1558.37,
+    "val": 1504.36,
+    "vah": 1567.09,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ }
+]

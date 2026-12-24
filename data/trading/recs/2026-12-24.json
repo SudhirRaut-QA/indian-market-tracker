@@ -1,0 +1,38 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": -20,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "Breadth 13:32 (bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -5,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "Low VIX 13.0 (calm)",
+        "Breadth 19:31 (bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": -40,
+      "direction": "BEARISH",
+      "reasons": [
+        "Breadth 7:42 (bearish)",
+        "NIFTY -0.9% today",
+        "PCR 0.67 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  }
+]
