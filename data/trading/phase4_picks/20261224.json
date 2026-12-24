@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 407.0,
+    "score": 65.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261224"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2140.9,
+    "score": 65.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261224"
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "entry_price": 2923.0,
+    "score": 65.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261224"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "entry_price": 12950.0,
+    "score": 65.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261224"
+  },
+  {
+    "symbol": "SAILIFE",
+    "entry_price": 2249.0,
+    "score": 65.0,
+    "five_day_return": 0.0,
+    "entry_date": "20261224"
+  }
+]
