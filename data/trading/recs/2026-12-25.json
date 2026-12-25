@@ -1,0 +1,518 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": -30,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Low VIX 12.7 (calm)",
+        "Breadth 8:42 (bearish)",
+        "NIFTY -1.0% today",
+        "PCR 0.64 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:15",
+        "symbol": "RELIANCE",
+        "category": "Stock",
+        "sector": "Energy",
+        "direction": "SHORT",
+        "ltp": 1228.8,
+        "entry": 1228.74,
+        "target": 1216.53,
+        "stop_loss": 1231.59,
+        "risk_reward": 4.28,
+        "direction_score": -21.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -11%",
+          "Trading below pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "INFY",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 1083.5,
+        "entry": 1085.29,
+        "target": 1060.17,
+        "stop_loss": 1092.85,
+        "risk_reward": 3.32,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "TCS",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 2474.9,
+        "entry": 2476.29,
+        "target": 2427.77,
+        "stop_loss": 2485.43,
+        "risk_reward": 5.31,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "M&M",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 3442,
+        "entry": 3447.03,
+        "target": 3385.8,
+        "stop_loss": 3469.02,
+        "risk_reward": 2.78,
+        "direction_score": -16.0,
+        "confidence_score": 63,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "MARUTI",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 13231,
+        "entry": 13249.17,
+        "target": 13003.67,
+        "stop_loss": 13330.28,
+        "risk_reward": 3.03,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -7%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "ATGL",
+        "category": "Stock",
+        "sector": "Oil & Gas",
+        "direction": "SHORT",
+        "ltp": 490,
+        "entry": 492.8,
+        "target": 461.8,
+        "stop_loss": 502.2,
+        "risk_reward": 3.3,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -10%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 296.5,
+        "entry": 297.06,
+        "target": 289.9,
+        "stop_loss": 299.35,
+        "risk_reward": 3.13,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:15",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 2125,
+        "entry": 2128.8,
+        "target": 2075.8,
+        "stop_loss": 2144.48,
+        "risk_reward": 3.38,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -30,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Low VIX 12.7 (calm)",
+        "Breadth 8:42 (bearish)",
+        "NIFTY -1.0% today",
+        "PCR 0.64 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "RELIANCE",
+        "category": "Stock",
+        "sector": "Energy",
+        "direction": "SHORT",
+        "ltp": 1228.8,
+        "entry": 1228.74,
+        "target": 1216.53,
+        "stop_loss": 1231.59,
+        "risk_reward": 4.28,
+        "direction_score": -21.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -11%",
+          "Trading below pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "INFY",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 1083.5,
+        "entry": 1085.29,
+        "target": 1060.17,
+        "stop_loss": 1092.85,
+        "risk_reward": 3.32,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "TCS",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 2474.9,
+        "entry": 2476.29,
+        "target": 2427.77,
+        "stop_loss": 2485.43,
+        "risk_reward": 5.31,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "M&M",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 3442,
+        "entry": 3447.03,
+        "target": 3385.8,
+        "stop_loss": 3469.02,
+        "risk_reward": 2.78,
+        "direction_score": -16.0,
+        "confidence_score": 63,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "MARUTI",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 13231,
+        "entry": 13249.17,
+        "target": 13003.67,
+        "stop_loss": 13330.28,
+        "risk_reward": 3.03,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -7%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "ATGL",
+        "category": "Stock",
+        "sector": "Oil & Gas",
+        "direction": "SHORT",
+        "ltp": 490,
+        "entry": 492.8,
+        "target": 461.8,
+        "stop_loss": 502.2,
+        "risk_reward": 3.3,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -10%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 296.5,
+        "entry": 297.06,
+        "target": 289.9,
+        "stop_loss": 299.35,
+        "risk_reward": 3.13,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 2125,
+        "entry": 2128.8,
+        "target": 2075.8,
+        "stop_loss": 2144.48,
+        "risk_reward": 3.38,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": -30,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Low VIX 12.7 (calm)",
+        "Breadth 8:42 (bearish)",
+        "NIFTY -1.0% today",
+        "PCR 0.64 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "RELIANCE",
+        "category": "Stock",
+        "sector": "Energy",
+        "direction": "SHORT",
+        "ltp": 1228.8,
+        "entry": 1228.74,
+        "target": 1216.53,
+        "stop_loss": 1231.59,
+        "risk_reward": 4.28,
+        "direction_score": -21.0,
+        "confidence_score": 70,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -11%",
+          "Trading below pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "INFY",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 1083.5,
+        "entry": 1085.29,
+        "target": 1060.17,
+        "stop_loss": 1092.85,
+        "risk_reward": 3.32,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "TCS",
+        "category": "Stock",
+        "sector": "IT",
+        "direction": "SHORT",
+        "ltp": 2474.9,
+        "entry": 2476.29,
+        "target": 2427.77,
+        "stop_loss": 2485.43,
+        "risk_reward": 5.31,
+        "direction_score": -16.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "M&M",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 3442,
+        "entry": 3447.03,
+        "target": 3385.8,
+        "stop_loss": 3469.02,
+        "risk_reward": 2.78,
+        "direction_score": -16.0,
+        "confidence_score": 63,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "MARUTI",
+        "category": "Stock",
+        "sector": "Auto",
+        "direction": "SHORT",
+        "ltp": 13231,
+        "entry": 13249.17,
+        "target": 13003.67,
+        "stop_loss": 13330.28,
+        "risk_reward": 3.03,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -7%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "ATGL",
+        "category": "Stock",
+        "sector": "Oil & Gas",
+        "direction": "SHORT",
+        "ltp": 490,
+        "entry": 492.8,
+        "target": 461.8,
+        "stop_loss": 502.2,
+        "risk_reward": 3.3,
+        "direction_score": -31.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d -10%",
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "ITC",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 296.5,
+        "entry": 297.06,
+        "target": 289.9,
+        "stop_loss": 299.35,
+        "risk_reward": 3.13,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "HINDUNILVR",
+        "category": "Stock",
+        "sector": "FMCG",
+        "direction": "SHORT",
+        "ltp": 2125,
+        "entry": 2128.8,
+        "target": 2075.8,
+        "stop_loss": 2144.48,
+        "risk_reward": 3.38,
+        "direction_score": -16.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading below pivot",
+          "Below VWAP"
+        ]
+      }
+    ]
+  }
+]

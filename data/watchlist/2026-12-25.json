@@ -1,0 +1,182 @@
+[
+ {
+  "symbol": "YESBANK",
+  "entry_ltp": 19.66,
+  "entry_pct": 6.44,
+  "entry_volume": 489565256,
+  "cap": "🟡M",
+  "sectors": "NIFTY BANK, NIFTY MIDCAP 50",
+  "year_high": 25.78,
+  "year_low": 15.1,
+  "rs_vs_sector": 6.56,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+6.4% in the last session, beating its sector, ₹961Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 19.95,
+   "val": 18.38,
+   "vah": 20.23
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "ICICIBANK",
+  "entry_ltp": 1630,
+  "entry_pct": -0.13,
+  "entry_volume": 7846893,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1685.1,
+  "year_low": 1187.6,
+  "rs_vs_sector": 0.9,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.1% in the last session, beating its sector, ₹1,280Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1629.95,
+   "val": 1614.49,
+   "vah": 1631.66
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 857.4,
+  "entry_pct": -0.88,
+  "entry_volume": 15045694,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 0.15,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.9% in the last session, beating its sector, ₹1,293Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 860.36,
+   "val": 853.11,
+   "vah": 872.94
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "RELIANCE",
+  "entry_ltp": 1227.9,
+  "entry_pct": -0.57,
+  "entry_volume": 8594466,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY COMMODITIES, NIFTY ENERGY, NIFTY OIL & GAS",
+  "year_high": 1611.8,
+  "year_low": 1152.2,
+  "rs_vs_sector": 0.46,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.6% in the last session, beating its sector, ₹1,055Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1227.12,
+   "val": 1221.39,
+   "vah": 1238.07
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "ACUTAAS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 4539,
+  "entry_pct": 0.31,
+  "cap": "",
+  "sectors": "NIFTY SMALLCAP 50",
+  "rs_vs_sector": 0,
+  "year_high": 4568,
+  "year_low": 1570,
+  "target": 4948.67,
+  "stop": 4101.33,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 27%",
+  "created": "09:00",
+  "levels": {
+   "poc": 4423.8,
+   "val": 4359.16,
+   "vah": 4558.06
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "LAURUSLABS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2923,
+  "entry_pct": 1.45,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2931.3,
+  "year_low": 917.95,
+  "target": 3173.66,
+  "stop": 2658.34,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2807.79,
+   "val": 2777.82,
+   "vah": 2917.68
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "SAILIFE",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2249,
+  "entry_pct": 1.4,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2258,
+  "year_low": 783.85,
+  "target": 2441.79,
+  "stop": 1994.01,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, Overbought (cool-off), past success 20%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2116.93,
+   "val": 2104.55,
+   "vah": 2198.6
+  },
+  "holiday": true
+ },
+ {
+  "symbol": "OFSS",
+  "direction": "DOWN",
+  "source": "history",
+  "entry_ltp": 9342,
+  "entry_pct": -3.76,
+  "cap": "",
+  "sectors": "NIFTY IT",
+  "rs_vs_sector": 0,
+  "year_high": 12540,
+  "year_low": 6234.5,
+  "target": 8571.03,
+  "stop": 10128.97,
+  "ref_kind": "previous close",
+  "why": "Death cross (50d under 200d)",
+  "created": "09:00",
+  "levels": {
+   "poc": 9449.3,
+   "val": 9313.6,
+   "vah": 9537.8
+  },
+  "holiday": true
+ }
+]
