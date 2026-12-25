@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-25",
+  "nifty_pct": -0.96,
+  "day_bias": "BEARISH",
+  "bias_correct": true,
+  "slots_tracked": 3,
+  "overall": {
+    "total": 8,
+    "win": 0,
+    "loss": 8,
+    "neutral": 0,
+    "not_taken": 0,
+    "no_data": 0,
+    "win_rate": 0.0
+  },
+  "by_category": {
+    "Stock": {
+      "total": 8,
+      "win": 0,
+      "loss": 8,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_direction": {
+    "SHORT": {
+      "total": 8,
+      "win": 0,
+      "loss": 8,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "by_sector": {
+    "IT": {
+      "total": 2,
+      "win": 0,
+      "loss": 2,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "Auto": {
+      "total": 2,
+      "win": 0,
+      "loss": 2,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "FMCG": {
+      "total": 2,
+      "win": 0,
+      "loss": 2,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "Energy": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    },
+    "Oil & Gas": {
+      "total": 1,
+      "win": 0,
+      "loss": 1,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 0,
+      "win_rate": 0.0
+    }
+  },
+  "best_wins": [],
+  "worst_losses": [
+    {
+      "slot": "09:15",
+      "symbol": "ATGL",
+      "category": "Stock",
+      "sector": "Oil & Gas",
+      "direction": "SHORT",
+      "ltp": 490,
+      "entry": 492.8,
+      "target": 461.8,
+      "stop_loss": 502.2,
+      "risk_reward": 3.3,
+      "direction_score": -31.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -10%",
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 526.5,
+      "day_low": 487.1,
+      "day_close": 490.0,
+      "outcome": "LOSS",
+      "pnl_pct": -1.91
+    },
+    {
+      "slot": "09:15",
+      "symbol": "ITC",
+      "category": "Stock",
+      "sector": "FMCG",
+      "direction": "SHORT",
+      "ltp": 296.5,
+      "entry": 297.06,
+      "target": 289.9,
+      "stop_loss": 299.35,
+      "risk_reward": 3.13,
+      "direction_score": -16.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 304.3,
+      "day_low": 295.45,
+      "day_close": 296.5,
+      "outcome": "LOSS",
+      "pnl_pct": -0.77
+    },
+    {
+      "slot": "09:15",
+      "symbol": "HINDUNILVR",
+      "category": "Stock",
+      "sector": "FMCG",
+      "direction": "SHORT",
+      "ltp": 2125,
+      "entry": 2128.8,
+      "target": 2075.8,
+      "stop_loss": 2144.48,
+      "risk_reward": 3.38,
+      "direction_score": -16.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 2180.0,
+      "day_low": 2115.6,
+      "day_close": 2125.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.74
+    }
+  ],
+  "outcomes": [
+    {
+      "slot": "09:15",
+      "symbol": "RELIANCE",
+      "category": "Stock",
+      "sector": "Energy",
+      "direction": "SHORT",
+      "ltp": 1228.8,
+      "entry": 1228.74,
+      "target": 1216.53,
+      "stop_loss": 1231.59,
+      "risk_reward": 4.28,
+      "direction_score": -21.0,
+      "confidence_score": 70,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -11%",
+        "Trading below pivot",
+        "Above VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 1235.6,
+      "day_low": 1223.0,
+      "day_close": 1228.8,
+      "outcome": "LOSS",
+      "pnl_pct": -0.23
+    },
+    {
+      "slot": "09:15",
+      "symbol": "INFY",
+      "category": "Stock",
+      "sector": "IT",
+      "direction": "SHORT",
+      "ltp": 1083.5,
+      "entry": 1085.29,
+      "target": 1060.17,
+      "stop_loss": 1092.85,
+      "risk_reward": 3.32,
+      "direction_score": -16.0,
+      "confidence_score": 65,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 1109.5,
+      "day_low": 1079.0,
+      "day_close": 1083.5,
+      "outcome": "LOSS",
+      "pnl_pct": -0.7
+    },
+    {
+      "slot": "09:15",
+      "symbol": "TCS",
+      "category": "Stock",
+      "sector": "IT",
+      "direction": "SHORT",
+      "ltp": 2474.9,
+      "entry": 2476.29,
+      "target": 2427.77,
+      "stop_loss": 2485.43,
+      "risk_reward": 5.31,
+      "direction_score": -16.0,
+      "confidence_score": 65,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 2509.6,
+      "day_low": 2456.9,
+      "day_close": 2474.9,
+      "outcome": "LOSS",
+      "pnl_pct": -0.37
+    },
+    {
+      "slot": "09:15",
+      "symbol": "M&M",
+      "category": "Stock",
+      "sector": "Auto",
+      "direction": "SHORT",
+      "ltp": 3442,
+      "entry": 3447.03,
+      "target": 3385.8,
+      "stop_loss": 3469.02,
+      "risk_reward": 2.78,
+      "direction_score": -16.0,
+      "confidence_score": 63,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 3510.3,
+      "day_low": 3434.0,
+      "day_close": 3442.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.64
+    },
+    {
+      "slot": "09:15",
+      "symbol": "MARUTI",
+      "category": "Stock",
+      "sector": "Auto",
+      "direction": "SHORT",
+      "ltp": 13231,
+      "entry": 13249.17,
+      "target": 13003.67,
+      "stop_loss": 13330.28,
+      "risk_reward": 3.03,
+      "direction_score": -31.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -7%",
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 13490.0,
+      "day_low": 13190.0,
+      "day_close": 13231.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.61
+    },
+    {
+      "slot": "09:15",
+      "symbol": "ATGL",
+      "category": "Stock",
+      "sector": "Oil & Gas",
+      "direction": "SHORT",
+      "ltp": 490,
+      "entry": 492.8,
+      "target": 461.8,
+      "stop_loss": 502.2,
+      "risk_reward": 3.3,
+      "direction_score": -31.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "30d -10%",
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 526.5,
+      "day_low": 487.1,
+      "day_close": 490.0,
+      "outcome": "LOSS",
+      "pnl_pct": -1.91
+    },
+    {
+      "slot": "09:15",
+      "symbol": "ITC",
+      "category": "Stock",
+      "sector": "FMCG",
+      "direction": "SHORT",
+      "ltp": 296.5,
+      "entry": 297.06,
+      "target": 289.9,
+      "stop_loss": 299.35,
+      "risk_reward": 3.13,
+      "direction_score": -16.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 304.3,
+      "day_low": 295.45,
+      "day_close": 296.5,
+      "outcome": "LOSS",
+      "pnl_pct": -0.77
+    },
+    {
+      "slot": "09:15",
+      "symbol": "HINDUNILVR",
+      "category": "Stock",
+      "sector": "FMCG",
+      "direction": "SHORT",
+      "ltp": 2125,
+      "entry": 2128.8,
+      "target": 2075.8,
+      "stop_loss": 2144.48,
+      "risk_reward": 3.38,
+      "direction_score": -16.0,
+      "confidence_score": 60,
+      "trigger_type": "Standard",
+      "factors": [
+        "Trading below pivot",
+        "Below VWAP"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 2180.0,
+      "day_low": 2115.6,
+      "day_close": 2125.0,
+      "outcome": "LOSS",
+      "pnl_pct": -0.74
+    }
+  ]
+}

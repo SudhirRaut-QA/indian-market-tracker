@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "last_updated": "2026-12-23",
-  "days_analyzed": 7,
+  "last_updated": "2026-12-25",
+  "days_analyzed": 8,
   "params": {
     "direction_score_threshold": 15,
     "momentum_rs_min_pct": 1.5,
@@ -10,6 +10,8 @@
     "sl_buffer_pct": 0.015,
     "confidence_floor": 60,
     "sector_blacklist": [
+      "IT",
+      "Auto",
       "Defence",
       "Midcap 50",
       "Nifty 50",
@@ -32,13 +34,15 @@
       "SHORT": 0.0
     },
     "top_sectors": {
+      "IT": 0.0,
+      "Auto": 0.0,
       "Defence": 0.0,
       "Midcap 50": 0.0,
-      "Nifty 50": 0.0,
-      "Pharma": 0.0,
-      "Smallcap 50": 0.0
+      "Nifty 50": 0.0
     },
     "sector_blacklist": [
+      "IT",
+      "Auto",
       "Defence",
       "Midcap 50",
       "Nifty 50",
@@ -49,23 +53,25 @@
       "Standard": 0.0
     },
     "slot_win_rates": {
-      "11:00": 0.0,
+      "09:15": 0.0,
       "09:30": 0.0,
-      "09:15": 0.0
+      "11:00": 0.0
     },
-    "total_evaluated": 49
+    "total_evaluated": 57
   },
   "tuning_notes": [
     "Threshold kept at 15 (no improvement at higher tiers)",
     "Momentum RS kept at 1.5%",
-    "Bias weight→0.20 (accuracy 29%)",
+    "Bias weight→0.20 (accuracy 38%)",
     "Confidence floor→60 (win rate 0% — tightening filter)",
+    "Blacklisted sector: IT (0% win, 5 calls)",
+    "Blacklisted sector: Auto (0% win, 5 calls)",
     "Blacklisted sector: Defence (0% win, 9 calls)",
     "Blacklisted sector: Midcap 50 (0% win, 5 calls)",
     "Blacklisted sector: Nifty 50 (0% win, 5 calls)",
     "Blacklisted sector: Pharma (0% win, 8 calls)",
     "Blacklisted sector: Smallcap 50 (0% win, 8 calls)",
     "Best trigger: 'Standard' (0.0% win)",
-    "Best time slot: 11:00 (0.0% win)"
+    "Best time slot: 09:15 (0.0% win)"
   ]
 }

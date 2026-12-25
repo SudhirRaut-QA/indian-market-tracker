@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 407.15,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261225"
+  },
+  {
+    "symbol": "LAURUSLABS",
+    "entry_price": 2916.0,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261225"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "entry_price": 12929.0,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261225"
+  },
+  {
+    "symbol": "SAILIFE",
+    "entry_price": 2249.0,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261225"
+  },
+  {
+    "symbol": "GLENMARK",
+    "entry_price": 3292.8,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261225"
+  }
+]
