@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-25 18:00:05 IST",
+  "timestamp": "2026-12-25 21:00:11 IST",
   "fii_dii": {
-    "timestamp": "2026-12-25T18:00:07.674033",
+    "timestamp": "2026-12-25T21:00:14.564275",
     "date": "24-Dec-2026",
     "fii": {
       "buy": 7177.25,
@@ -414,8 +414,8 @@
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 60245.04,
-      "pct": -1.94
+      "last": 60615.39,
+      "pct": -1.34
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -15205,7 +15205,7 @@
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15235,7 +15235,7 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15668,12 +15668,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 145.53,
       "pct": 1.41
@@ -15850,20 +15850,61 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Ltd",
-      "subject": "Interim Dividend",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
       "ex_date": "15-Jan-2027",
       "record_date": "16-Jan-2027",
       "bc_start": "",
       "bc_end": "",
       "source": "BSE",
       "offer_price": 0.0,
-      "est_div": 12.0,
-      "est_basis": "last interim Rs 12 (Oct 2026)",
       "ltp": 2474.9,
       "pct": -1,
       "pe": 17.27,
       "week52_high": 3350,
       "week52_low": 1976.8
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 1394,
+      "pct": -2.18,
+      "pe": 20.64,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 2474.9,
+      "pct": -1,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 145.53,
+      "pct": 1.41
     }
   ],
   "corporate_sources": {},
