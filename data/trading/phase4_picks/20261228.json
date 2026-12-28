@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 411.25,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261228"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2148.7,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261228"
+  },
+  {
+    "symbol": "SONACOMS",
+    "entry_price": 997.8,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261228"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "entry_price": 12862.0,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261228"
+  },
+  {
+    "symbol": "MANKIND",
+    "entry_price": 2843.8,
+    "score": 58.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261228"
+  }
+]

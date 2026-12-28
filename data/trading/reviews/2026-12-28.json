@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "nifty_pct": -0.82,
+  "day_bias": "NEUTRAL",
+  "bias_correct": false,
+  "slots_tracked": 3,
+  "overall": {
+    "total": 1,
+    "win": 0,
+    "loss": 0,
+    "neutral": 0,
+    "not_taken": 0,
+    "no_data": 1,
+    "win_rate": 0.0
+  },
+  "by_category": {
+    "ETF": {
+      "total": 1,
+      "win": 0,
+      "loss": 0,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 1,
+      "win_rate": 0.0
+    }
+  },
+  "by_direction": {
+    "SHORT": {
+      "total": 1,
+      "win": 0,
+      "loss": 0,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 1,
+      "win_rate": 0.0
+    }
+  },
+  "by_sector": {
+    "COMMODITY": {
+      "total": 1,
+      "win": 0,
+      "loss": 0,
+      "neutral": 0,
+      "not_taken": 0,
+      "no_data": 1,
+      "win_rate": 0.0
+    }
+  },
+  "best_wins": [],
+  "worst_losses": [],
+  "outcomes": [
+    {
+      "slot": "09:30",
+      "symbol": "TATSILV",
+      "category": "ETF",
+      "sector": "COMMODITY",
+      "direction": "SHORT",
+      "ltp": 14.17,
+      "entry": 14.18,
+      "target": 14.09,
+      "stop_loss": 14.22,
+      "risk_reward": 2.25,
+      "direction_score": -24.0,
+      "confidence_score": 30,
+      "trigger_type": "Standard",
+      "factors": [
+        "Underperforming sector by -1.7%",
+        "Trading below pivot"
+      ],
+      "day_bias": "BEARISH",
+      "day_high": 0.0,
+      "day_low": 0.0,
+      "day_close": 14.26,
+      "outcome": "NO_DATA",
+      "pnl_pct": 0.0
+    }
+  ]
+}

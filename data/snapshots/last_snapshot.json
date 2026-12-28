@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-28T11:00:02.292761",
+  "timestamp": "2026-12-28 18:00:09 IST",
   "fii_dii": {
-    "timestamp": "2026-12-28T11:00:05.264789",
+    "timestamp": "2026-12-28T18:00:12.093543",
     "date": "24-Dec-2026",
     "fii": {
       "buy": 7177.25,
@@ -19,69 +19,69 @@
   },
   "indices": {
     "NIFTY 50": {
-      "last": 25351.6,
-      "change": 71.2,
-      "pct": 0.28,
+      "last": 25390.65,
+      "change": 110.25,
+      "pct": 0.44,
       "open": 25280.8,
-      "high": 25366,
+      "high": 25390.65,
       "low": 25163.55,
       "prev_close": 25280.4,
-      "advances": "32",
-      "declines": "18",
-      "unchanged": "0"
+      "advances": "37",
+      "declines": "11",
+      "unchanged": "2"
     },
     "NIFTY NEXT 50": {
-      "last": 71500.45,
-      "change": -115.65,
-      "pct": -0.16,
+      "last": 71752.3,
+      "change": 136.2,
+      "pct": 0.19,
       "open": 71502.05,
-      "high": 71558.45,
+      "high": 71752.3,
       "low": 71030.4,
       "prev_close": 71616.1,
-      "advances": "22",
-      "declines": "27",
-      "unchanged": "1"
+      "advances": "33",
+      "declines": "17",
+      "unchanged": "0"
     },
     "NIFTY BANK": {
-      "last": 63156.45,
-      "change": 179.35,
-      "pct": 0.28,
+      "last": 63391.75,
+      "change": 414.65,
+      "pct": 0.66,
       "open": 62871.75,
-      "high": 63180,
+      "high": 63404.55,
       "low": 62438.3,
       "prev_close": 62977.1,
-      "advances": "9",
-      "declines": "5",
+      "advances": "12",
+      "declines": "2",
       "unchanged": "0"
     },
     "NIFTY FINANCIAL SERVICES": {
-      "last": 28333.2,
-      "change": 59.85,
-      "pct": 0.21,
+      "last": 28386.05,
+      "change": 112.7,
+      "pct": 0.4,
       "open": 28252.7,
-      "high": 28337.05,
+      "high": 28395.05,
       "low": 28063.65,
       "prev_close": 28273.35,
-      "advances": "11",
-      "declines": "9",
+      "advances": "12",
+      "declines": "8",
       "unchanged": "0"
     },
     "NIFTY MIDCAP 50": {
-      "last": 17723.55,
-      "change": 14.4,
-      "pct": 0.08,
+      "last": 17780.7,
+      "change": 71.55,
+      "pct": 0.4,
       "open": 17690.15,
-      "high": 17727.5,
+      "high": 17780.7,
       "low": 17588.05,
       "prev_close": 17709.15,
-      "advances": "30",
-      "declines": "20",
+      "advances": "36",
+      "declines": "14",
       "unchanged": "0"
     },
     "INDIA VIX": {
-      "last": 13.13,
-      "change": 0.47,
-      "pct": 3.77,
+      "last": 12.95,
+      "change": 0.29,
+      "pct": 2.29,
       "open": 12.66,
       "high": 13.74,
       "low": 12.66,
@@ -91,197 +91,197 @@
       "unchanged": 0
     },
     "NIFTY SMALLCAP 50": {
-      "last": 10079.8,
-      "change": -28.1,
-      "pct": -0.28,
+      "last": 10098.05,
+      "change": -9.85,
+      "pct": -0.1,
       "open": 10099.6,
       "high": 10104.1,
       "low": 10004.2,
       "prev_close": 10107.9,
-      "advances": "15",
-      "declines": "34",
-      "unchanged": "1"
+      "advances": "20",
+      "declines": "30",
+      "unchanged": "0"
     },
     "NIFTY AUTO": {
-      "last": 27989.95,
-      "change": 68.8,
-      "pct": 0.25,
+      "last": 27983.05,
+      "change": 61.9,
+      "pct": 0.22,
       "open": 27965.6,
-      "high": 28006.95,
+      "high": 28063.2,
       "low": 27778.15,
       "prev_close": 27921.15,
-      "advances": "10",
-      "declines": "5",
+      "advances": "9",
+      "declines": "6",
       "unchanged": "0"
     },
     "NIFTY FMCG": {
-      "last": 47596.25,
-      "change": 21.6,
-      "pct": 0.05,
+      "last": 47714,
+      "change": 139.35,
+      "pct": 0.29,
       "open": 47533.35,
-      "high": 47670.65,
+      "high": 47715.65,
       "low": 47284.2,
       "prev_close": 47574.65,
-      "advances": "8",
-      "declines": "7",
-      "unchanged": "0"
-    },
-    "NIFTY IT": {
-      "last": 31639.5,
-      "change": 57,
-      "pct": 0.18,
-      "open": 31638.75,
-      "high": 31869.25,
-      "low": 31397,
-      "prev_close": 31582.5,
-      "advances": "7",
-      "declines": "3",
-      "unchanged": "0"
-    },
-    "NIFTY METAL": {
-      "last": 11353.5,
-      "change": -57.45,
-      "pct": -0.5,
-      "open": 11396.1,
-      "high": 11403.6,
-      "low": 11276.9,
-      "prev_close": 11410.95,
-      "advances": "3",
-      "declines": "12",
-      "unchanged": "0"
-    },
-    "NIFTY PHARMA": {
-      "last": 31410.55,
-      "change": -66.15,
-      "pct": -0.21,
-      "open": 31433.15,
-      "high": 31498.85,
-      "low": 31211.2,
-      "prev_close": 31476.7,
-      "advances": "8",
-      "declines": "11",
-      "unchanged": "1"
-    },
-    "NIFTY PSU BANK": {
-      "last": 9226.85,
-      "change": -1,
-      "pct": -0.01,
-      "open": 9162.45,
-      "high": 9237.75,
-      "low": 9072.1,
-      "prev_close": 9227.85,
-      "advances": "5",
-      "declines": "7",
-      "unchanged": "0"
-    },
-    "NIFTY REALTY": {
-      "last": 918.05,
-      "change": 2.3,
-      "pct": 0.25,
-      "open": 915.8,
-      "high": 919.75,
-      "low": 908.35,
-      "prev_close": 915.75,
-      "advances": "5",
-      "declines": "5",
-      "unchanged": "0"
-    },
-    "NIFTY OIL & GAS": {
-      "last": 10949.55,
-      "change": -3.3,
-      "pct": -0.03,
-      "open": 10942.95,
-      "high": 10968.5,
-      "low": 10862.9,
-      "prev_close": 10952.85,
       "advances": "7",
       "declines": "8",
       "unchanged": "0"
     },
-    "NIFTY100 LOW VOLATILITY 30": {
-      "last": 20475.2,
-      "change": 49.8,
-      "pct": 0.24,
-      "open": 20410.9,
-      "high": 20489.8,
-      "low": 20337.35,
-      "prev_close": 20425.4,
-      "advances": "21",
-      "declines": "9",
+    "NIFTY IT": {
+      "last": 31871.55,
+      "change": 289.05,
+      "pct": 0.92,
+      "open": 31638.75,
+      "high": 31871.55,
+      "low": 31397,
+      "prev_close": 31582.5,
+      "advances": "8",
+      "declines": "2",
       "unchanged": "0"
     },
+    "NIFTY METAL": {
+      "last": 11385.4,
+      "change": -25.55,
+      "pct": -0.22,
+      "open": 11396.1,
+      "high": 11403.6,
+      "low": 11276.9,
+      "prev_close": 11410.95,
+      "advances": "7",
+      "declines": "8",
+      "unchanged": "0"
+    },
+    "NIFTY PHARMA": {
+      "last": 31530.6,
+      "change": 53.9,
+      "pct": 0.17,
+      "open": 31433.15,
+      "high": 31570.05,
+      "low": 31211.2,
+      "prev_close": 31476.7,
+      "advances": "10",
+      "declines": "10",
+      "unchanged": "0"
+    },
+    "NIFTY PSU BANK": {
+      "last": 9262,
+      "change": 34.15,
+      "pct": 0.37,
+      "open": 9162.45,
+      "high": 9262.05,
+      "low": 9072.1,
+      "prev_close": 9227.85,
+      "advances": "8",
+      "declines": "4",
+      "unchanged": "0"
+    },
+    "NIFTY REALTY": {
+      "last": 924.05,
+      "change": 8.3,
+      "pct": 0.91,
+      "open": 915.8,
+      "high": 924.05,
+      "low": 908.35,
+      "prev_close": 915.75,
+      "advances": "6",
+      "declines": "4",
+      "unchanged": "0"
+    },
+    "NIFTY OIL & GAS": {
+      "last": 10972.9,
+      "change": 20.05,
+      "pct": 0.18,
+      "open": 10942.95,
+      "high": 10972.9,
+      "low": 10862.9,
+      "prev_close": 10952.85,
+      "advances": "12",
+      "declines": "3",
+      "unchanged": "0"
+    },
+    "NIFTY100 LOW VOLATILITY 30": {
+      "last": 20525.05,
+      "change": 99.65,
+      "pct": 0.49,
+      "open": 20410.9,
+      "high": 20525.05,
+      "low": 20337.35,
+      "prev_close": 20425.4,
+      "advances": "24",
+      "declines": "5",
+      "unchanged": "1"
+    },
     "NIFTY200 MOMENTUM 30": {
-      "last": 29958.15,
-      "change": -184.15,
-      "pct": -0.61,
+      "last": 30074.3,
+      "change": -68,
+      "pct": -0.23,
       "open": 30090.9,
       "high": 30101.85,
       "low": 29769.75,
       "prev_close": 30142.3,
-      "advances": "12",
-      "declines": "17",
-      "unchanged": "1"
+      "advances": "17",
+      "declines": "13",
+      "unchanged": "0"
     },
     "NIFTY HIGH BETA 50": {
-      "last": 4187.85,
-      "change": 3.5,
-      "pct": 0.08,
+      "last": 4189.15,
+      "change": 4.8,
+      "pct": 0.11,
       "open": 4181.3,
-      "high": 4188.4,
+      "high": 4190.3,
       "low": 4148.3,
       "prev_close": 4184.35,
-      "advances": "25",
-      "declines": "24",
+      "advances": "26",
+      "declines": "23",
       "unchanged": "1"
     },
     "NIFTY COMMODITIES": {
-      "last": 8994.8,
-      "change": -15.05,
-      "pct": -0.17,
+      "last": 9029.5,
+      "change": 19.65,
+      "pct": 0.22,
       "open": 9000.2,
-      "high": 9004.6,
+      "high": 9029.5,
       "low": 8937.5,
       "prev_close": 9009.85,
-      "advances": "12",
-      "declines": "18",
+      "advances": "24",
+      "declines": "6",
       "unchanged": "0"
     },
     "NIFTY ENERGY": {
-      "last": 36088.3,
-      "change": 31,
-      "pct": 0.09,
+      "last": 36210.45,
+      "change": 153.15,
+      "pct": 0.42,
       "open": 36032.65,
-      "high": 36103.85,
+      "high": 36210.45,
       "low": 35715.85,
       "prev_close": 36057.3,
-      "advances": "19",
-      "declines": "21",
+      "advances": "28",
+      "declines": "12",
       "unchanged": "0"
     },
     "NIFTY INDIA DEFENCE": {
-      "last": 9751.6,
-      "change": -27.9,
-      "pct": -0.29,
+      "last": 9767.35,
+      "change": -12.15,
+      "pct": -0.12,
       "open": 9800.7,
       "high": 9800.7,
       "low": 9671.8,
       "prev_close": 9779.5,
-      "advances": "6",
-      "declines": "16",
+      "advances": "5",
+      "declines": "17",
       "unchanged": "0"
     }
   },
   "market_status": {
     "Capital Market": {
-      "status": "Open",
-      "trade_date": "28-Dec-2026 10:58",
+      "status": "Closed",
+      "trade_date": "28-Dec-2026 15:40",
       "index": "NIFTY 50",
-      "last": 25346.3,
-      "variation": 65.89999999999782,
-      "pct": 0.26
+      "last": 25390.65,
+      "variation": 110.25,
+      "pct": 0.44
     },
     "Currency": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "28-Dec-2026",
       "index": "",
       "last": "",
@@ -297,7 +297,7 @@
       "pct": ""
     },
     "Debt": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "28-Dec-2026",
       "index": "",
       "last": "",
@@ -308,15 +308,15 @@
       "status": "",
       "trade_date": "",
       "index": "NIFTY50 USD",
-      "last": 9422,
+      "last": 9394.65,
       "variation": 0,
-      "pct": -0.03
+      "pct": -0.32
     },
     "currencyfuture": {
-      "status": "Open",
+      "status": "Closed",
       "trade_date": "28-Dec-2026",
       "index": "",
-      "last": "93.1875",
+      "last": "93.5600",
       "variation": "",
       "pct": ""
     }
@@ -330,9 +330,9 @@
   },
   "commodities": {
     "TATAGOLD": {
-      "last": 12.05,
-      "change": -0.08,
-      "pct": -0.66,
+      "last": 12.06,
+      "change": -0.07,
+      "pct": -0.58,
       "open": 12.03,
       "high": 12.08,
       "low": 11.96,
@@ -352,9 +352,9 @@
       "week52_low": 13.93
     },
     "GOLDBEES": {
-      "last": 102.1,
-      "change": -0.71,
-      "pct": -0.69,
+      "last": 102.19,
+      "change": -0.62,
+      "pct": -0.6,
       "open": 101.8,
       "high": 102.43,
       "low": 101.33,
@@ -377,23 +377,23 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3620.5,
-      "pct": 0.37
+      "last": 3606.0,
+      "pct": -0.04
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 2.957,
-      "pct": -17.38
+      "last": 2.915,
+      "pct": -18.55
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 42.205,
-      "pct": 3.0
+      "last": 41.865,
+      "pct": 2.17
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 81.03,
-      "pct": -3.92
+      "last": 81.05,
+      "pct": -3.9
     }
   },
   "global_indices": {
@@ -414,13 +414,13 @@
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 59887.62,
-      "pct": -1.85
+      "last": 59947.27,
+      "pct": -1.75
     },
     "HANG SENG": {
       "symbol": "^HSI",
-      "last": 22471.04,
-      "pct": 2.11
+      "last": 22383.55,
+      "pct": 1.71
     },
     "FTSE": {
       "symbol": "^FTSE",
@@ -432,120 +432,23 @@
     "fear_greed": {
       "score": 54.29,
       "rating": "neutral",
-      "previous_close": 48.7428571428571,
-      "timestamp": "2026-12-24T23:59:55+00:00"
+      "previous_close": 54.2857142857143,
+      "timestamp": "2026-12-28T12:14:31+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.301,
-        "pct": 0.18
+        "last": 106.453,
+        "pct": 0.32
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.23,
-        "pct": -6.04
+        "last": 88.4,
+        "pct": -5.86
       }
     }
   },
-  "quality_lookup": {
-    "YESBANK": {
-      "pe": 14.74,
-      "delivery_pct": 35.59
-    },
-    "DRREDDY": {
-      "pe": 40.24,
-      "delivery_pct": 47.44
-    },
-    "RELIANCE": {
-      "pe": 17.39,
-      "delivery_pct": 59.65
-    },
-    "BSE": {
-      "pe": 56.44,
-      "delivery_pct": 47.52
-    },
-    "BOSCHLTD": {
-      "pe": 64.58,
-      "delivery_pct": 43.23
-    },
-    "INOXWIND": {
-      "pe": 25.02,
-      "delivery_pct": 33.61
-    },
-    "HDFCBANK": {
-      "pe": 16.57,
-      "delivery_pct": 53.01
-    },
-    "SWIGGY": {
-      "pe": 0.0,
-      "delivery_pct": 41.44
-    },
-    "SBIN": {
-      "pe": 11.15,
-      "delivery_pct": 57.67
-    },
-    "DATAPATTNS": {
-      "pe": 121.61,
-      "delivery_pct": 39.62
-    },
-    "LAURUSLABS": {
-      "pe": 118.26,
-      "delivery_pct": 44.6
-    },
-    "MCX": {
-      "pe": 0.0,
-      "delivery_pct": 44.17
-    },
-    "PAYTM": {
-      "pe": 121.36,
-      "delivery_pct": 55.19
-    },
-    "ADANIPORTS": {
-      "pe": 30.26,
-      "delivery_pct": 59.13
-    },
-    "ICICIBANK": {
-      "pe": 19.84,
-      "delivery_pct": 62.28
-    },
-    "SUZLON": {
-      "pe": 18.86,
-      "delivery_pct": 43.03
-    },
-    "ETERNAL": {
-      "pe": 796.99,
-      "delivery_pct": 55.81
-    },
-    "ADANIENT": {
-      "pe": 58.19,
-      "delivery_pct": 57.65
-    },
-    "BHARTIARTL": {
-      "pe": 31.47,
-      "delivery_pct": 61.44
-    },
-    "INFY": {
-      "pe": 14.28,
-      "delivery_pct": 36.97
-    },
-    "CANBK": {
-      "pe": 5.5,
-      "delivery_pct": 52.47
-    },
-    "SAIL": {
-      "pe": 11.3,
-      "delivery_pct": 59.73
-    },
-    "DIXON": {
-      "pe": 43.38,
-      "delivery_pct": 44.91
-    },
-    "ADANIENSOL": {
-      "pe": 39.48,
-      "delivery_pct": 55.26
-    }
-  },
+  "quality_lookup": {},
   "sectors": {
     "NIFTY 50": {
       "sector": "NIFTY 50",
@@ -14996,144 +14899,1052 @@
       ]
     }
   },
-  "option_chain": {
-    "NIFTY": {
-      "symbol": "NIFTY",
-      "pcr_oi": 1.0573,
-      "pcr_vol": 0.9177,
-      "signal": "Bullish",
-      "max_pain": 25300,
-      "ce_oi_total": 4050953.538461538,
-      "pe_oi_total": 4282935.076923078,
-      "top_ce": [
-        {
-          "strike": 25500,
-          "oi": 321343,
-          "chg_oi": 65769
-        },
-        {
-          "strike": 25400,
-          "oi": 291864,
-          "chg_oi": 53202
-        },
-        {
-          "strike": 26000,
-          "oi": 288898.46153846156,
-          "chg_oi": -14848.692307692309
-        },
-        {
-          "strike": 25300,
-          "oi": 191970,
-          "chg_oi": 74948
-        },
-        {
-          "strike": 25600,
-          "oi": 187860,
-          "chg_oi": 38301
-        }
-      ],
-      "top_pe": [
-        {
-          "strike": 25200,
-          "oi": 374578,
-          "chg_oi": 286706
-        },
-        {
-          "strike": 25300,
-          "oi": 367740,
-          "chg_oi": 278168
-        },
-        {
-          "strike": 25000,
-          "oi": 278428.23076923075,
-          "chg_oi": 112921.07692307692
-        },
-        {
-          "strike": 25250,
-          "oi": 229673,
-          "chg_oi": 182286
-        },
-        {
-          "strike": 25400,
-          "oi": 186532,
-          "chg_oi": 82058
-        }
-      ]
-    },
-    "BANKNIFTY": {
-      "symbol": "BANKNIFTY",
-      "pcr_oi": 1.0301,
-      "pcr_vol": 0.9207,
-      "signal": "Bullish",
-      "max_pain": 63000,
-      "ce_oi_total": 665683,
-      "pe_oi_total": 685736,
-      "top_ce": [
-        {
-          "strike": 65000,
-          "oi": 46036,
-          "chg_oi": -964
-        },
-        {
-          "strike": 64000,
-          "oi": 45859,
-          "chg_oi": 7875
-        },
-        {
-          "strike": 63000,
-          "oi": 37109,
-          "chg_oi": 6417
-        },
-        {
-          "strike": 63500,
-          "oi": 35043,
-          "chg_oi": 6968
-        },
-        {
-          "strike": 64500,
-          "oi": 32801,
-          "chg_oi": 5352
-        }
-      ],
-      "top_pe": [
-        {
-          "strike": 62000,
-          "oi": 45659,
-          "chg_oi": 17020
-        },
-        {
-          "strike": 63000,
-          "oi": 43863,
-          "chg_oi": 12834
-        },
-        {
-          "strike": 62500,
-          "oi": 40805,
-          "chg_oi": 22376
-        },
-        {
-          "strike": 60000,
-          "oi": 38110,
-          "chg_oi": 8401
-        },
-        {
-          "strike": 61000,
-          "oi": 28413,
-          "chg_oi": 5479
-        }
-      ]
-    }
-  },
+  "option_chain": {},
   "preopen": null,
-  "corporate_actions": null,
+  "corporate_actions": [
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "subject": "Interim Dividend - Rs 8.50 Per Share",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 775.05,
+      "pct": 2.54,
+      "pe": 8.73,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "VAML",
+      "company": "Vedanta Aluminium Metal Limited",
+      "subject": "Buy Back",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 348.2,
+      "pct": -0.47
+    },
+    {
+      "symbol": "83GS2042",
+      "company": "GOVERNMENT OF INDIA",
+      "subject": "Interest Payment",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "IOC",
+      "company": "Indian Oil Corporation Limited",
+      "subject": "Interim Dividend - Rs 3 Per Share",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "BSE+NSE",
+      "offer_price": 0.0,
+      "ltp": 146.98,
+      "pct": 0.2,
+      "pe": 4.14,
+      "week52_high": 188.96,
+      "week52_low": 124.92
+    },
+    {
+      "symbol": "IRCON",
+      "company": "Ircon International Limited",
+      "subject": "Interim Dividend - Rs 2 Per Share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "31-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "BSE+NSE",
+      "offer_price": 0.0,
+      "ltp": 105.16,
+      "pct": -0.94,
+      "pe": 20.64,
+      "week52_high": 186.44,
+      "week52_low": 95.76
+    },
+    {
+      "symbol": "RVNL",
+      "company": "Rail Vikas Nigam Limited",
+      "subject": "Interim Dividend - Re 1 Per Share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "31-Dec-2026",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 182.75,
+      "pct": -0.41,
+      "pe": 41.63,
+      "week52_high": 400.7,
+      "week52_low": 176.8
+    },
+    {
+      "symbol": "STYLAMIND",
+      "company": "Stylam Industries Limited",
+      "subject": "Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share",
+      "ex_date": "08-Jan-2027",
+      "record_date": "08-Jan-2027",
+      "bc_start": "-",
+      "bc_end": "-",
+      "source": "NSE",
+      "offer_price": 0.0,
+      "ltp": 3248.7,
+      "pct": 0.79
+    },
+    {
+      "symbol": "CAMS",
+      "company": "Computer Age Management Services Limited",
+      "subject": "Interim Dividend - Rs 3.25 per equity share",
+      "ex_date": "25-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 709.55,
+      "pct": -1.52,
+      "pe": 35.28,
+      "week52_high": 844.9,
+      "week52_low": 611.4
+    },
+    {
+      "symbol": "CAMS",
+      "company": "Computer Age Management Services Limited",
+      "subject": "Board Meeting - To consider and approve the financial results for the quarter ended December 31, 2026 and dividend",
+      "ex_date": "25-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 709.55,
+      "pct": -1.52,
+      "pe": 35.28,
+      "week52_high": 844.9,
+      "week52_low": 611.4
+    },
+    {
+      "symbol": "MANOMAY",
+      "company": "Manomay Tex India Limited",
+      "subject": "Board Meeting - to consider and approve Bonus/Other business.",
+      "ex_date": "18-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 289.7,
+      "pct": -0.96
+    },
+    {
+      "symbol": "MANOMAY",
+      "company": "Manomay Tex India Limited",
+      "subject": "Board Meeting - To consider bonus and other business matters  a proposal for issue of Bonus shares and any other business as Board deem fit to discuss, with the permission of t",
+      "ex_date": "18-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 289.7,
+      "pct": -0.96
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 1410,
+      "pct": 1.15,
+      "pe": 20.64,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Board Meeting - To consider and approve the financial results for the period ended December 31, 2026 and dividend",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 1410,
+      "pct": 1.15,
+      "pe": 20.64,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 2492.4,
+      "pct": 0.71,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Board Meeting - To consider and approve the audited financial results of the Company for the period ended December 31, 2026 and consideration of declaration of interim dividend",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 2492.4,
+      "pct": 0.71,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "subject": "Board Meeting - to consider and approve Fund raising/Other business.",
+      "ex_date": "11-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 26.14,
+      "pct": -4.18
+    },
+    {
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "subject": "Board Meeting - To consider Fund Raising and other business matters",
+      "ex_date": "11-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 26.14,
+      "pct": -4.18
+    },
+    {
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "subject": "Board Meeting - to consider Buyback.",
+      "ex_date": "04-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 294.95,
+      "pct": -0.81
+    },
+    {
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "subject": "Board Meeting - To consider buyback for equity shares",
+      "ex_date": "04-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 294.95,
+      "pct": -0.81
+    },
+    {
+      "symbol": "HDBFS",
+      "company": "HDB Financial Services Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 493.9,
+      "pct": -0.34
+    },
+    {
+      "symbol": "GOODLUCK",
+      "company": "Goodluck India Limited",
+      "subject": "Board Meeting - to consider Amalgamation.",
+      "ex_date": "30-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 494.8,
+      "pct": -5.9
+    },
+    {
+      "symbol": "GOODLUCK",
+      "company": "Goodluck India Limited",
+      "subject": "Board Meeting - to consider other business matters:1. Scheme of Amalgamation of Goodluck Defence and Aerospace Limited and Goodluck Green Energy Limited with Goodluck India Lim",
+      "ex_date": "30-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 494.8,
+      "pct": -5.9
+    },
+    {
+      "symbol": "MONEYBOXX",
+      "company": "Moneyboxx Finance Limited",
+      "subject": "Board Meeting - to consider Amalgamation.",
+      "ex_date": "30-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 34.81,
+      "pct": -3.12
+    },
+    {
+      "symbol": "YESBANK",
+      "company": "Yes Bank Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "30-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 21.2,
+      "pct": 7.67
+    },
+    {
+      "symbol": "YESBANK",
+      "company": "Yes Bank Limited",
+      "subject": "Board Meeting - Prior intimation under Regulation 29(1)(d) of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as",
+      "ex_date": "30-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 21.2,
+      "pct": 7.67
+    },
+    {
+      "symbol": "HIMATSEIDE",
+      "company": "Himatsingka Seide Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 62.36,
+      "pct": -0.46
+    },
+    {
+      "symbol": "HIMATSEIDE",
+      "company": "Himatsingka Seide Limited",
+      "subject": "Board Meeting - To consider and approve the raising of funds by way of issuance of any eligible securities through one or more permissible modes.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 62.36,
+      "pct": -0.46
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Board Meeting - to consider Dividend.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Board Meeting - (I) Prior intimation of meeting of the Board of Directors scheduled to be held on Monday, December 28, 2026 for consideration of declaration of Interim Dividend",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "SARVESHWAR",
+      "company": "Sarveshwar Foods Limited",
+      "subject": "Announcement - Sarveshwar Foods Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 3.0,
+      "pct": -1.96
+    },
+    {
+      "symbol": "SCPL",
+      "company": "Sheetal Cool Products Limited",
+      "subject": "Announcement - Sheetal Cool Products Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 07-Jan-2027.",
+      "ex_date": "07-Jan-2027",
+      "record_date": "07-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 816.25,
+      "pct": 0.41
+    },
+    {
+      "symbol": "AQYLON",
+      "company": "Aqylon Nexus Limited",
+      "subject": "Announcement - Aqylon Nexus Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 11.97,
+      "pct": 4.91
+    },
+    {
+      "symbol": "SKFINDUS",
+      "company": "SKF India (Industrial) Limited",
+      "subject": "Announcement - This is to inform that the Company conducted the Postal Ballot through remote e-voting process, seeking approval of the Members for the resolutions as set out in the Notice of Postal Ballot ( Notice ) dated Monday, 23rd ",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 2730.6,
+      "pct": -0.05
+    },
+    {
+      "symbol": "XPROINDIA",
+      "company": "Xpro India Limited",
+      "subject": "Announcement - Xpro India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1331.8,
+      "pct": -2.1
+    },
+    {
+      "symbol": "INDIAMART",
+      "company": "Indiamart Intermesh Limited",
+      "subject": "Announcement - The Board of Directors of IndiaMART InterMESH Limited (\"the Company\"), in its meeting held today i.e. December 28, 2026, has, inter alia, considered and approved the acquisition of the entire shareholding held by Tradeze",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1432.9,
+      "pct": -0.91
+    },
+    {
+      "symbol": "SILGO",
+      "company": "Silgo Retail Limited",
+      "subject": "Announcement - Silgo Retail Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 69.53,
+      "pct": 3.84
+    },
+    {
+      "symbol": "TRIDENT",
+      "company": "Trident Limited",
+      "subject": "Announcement - Trident Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 24.33,
+      "pct": -0.53
+    },
+    {
+      "symbol": "ATLANTAELE",
+      "company": "Atlanta Electricals Limited",
+      "subject": "Announcement - Atlanta Electricals Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1375.4,
+      "pct": 1.41
+    },
+    {
+      "symbol": "ORIENTTECH",
+      "company": "Orient Technologies Limited",
+      "subject": "Announcement - Orient Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026, have inter alia considered and approved: The proposed further acquisition of additional 29% equity stake",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 183.98,
+      "pct": -1.87
+    },
+    {
+      "symbol": "MODISONLTD",
+      "company": "MODISON LIMITED",
+      "subject": "Announcement - MODISON LIMITED has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 267.65,
+      "pct": -1.67
+    },
+    {
+      "symbol": "MAHLOG",
+      "company": "Mahindra Logistics Limited",
+      "subject": "Announcement - In compliance with Regulation 30(6) read with Schedule III and other applicable provisions of the SEBI Listing Regulations, we hereby inform you that an earnings conference call for the unaudited Standalone and Consolida",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 333.95,
+      "pct": 0.13
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Announcement - Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Dividend  is 01-Jan-2027.",
+      "ex_date": "01-Jan-2027",
+      "record_date": "01-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Announcement - Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Board of Directors at its meeting held on December 28, 2026, declared Interim Dividend of Rs. 6 per equity share.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 6.0,
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "GREENPLY",
+      "company": "Greenply Industries Limited",
+      "subject": "Announcement - Greenply Industries Limited has informed the Exchange about General Updates refer to our earlier intimation dated July 24, 2026, the Accounting and Corporate Regulatory Authority (ACRA), Singapore, has issued the Certifi",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 253.45,
+      "pct": 0.28
+    },
+    {
+      "symbol": "SBCL",
+      "company": "Shivalik Bimetal Controls Limited",
+      "subject": "Announcement - Shivalik Bimetal Controls Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 392.7,
+      "pct": 1.89
+    },
+    {
+      "symbol": "ASMS",
+      "company": "Avio Smart Market Stack Limited",
+      "subject": "Announcement - Avio Smart Market Stack Limited has informed the Exchange that Record date for the purpose of Rights  is 30-Dec-2026.",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 4.89,
+      "pct": 1.03
+    },
+    {
+      "symbol": "SHUKRAMED",
+      "company": "Shukra Medtech Limited",
+      "subject": "Announcement - Shukra Medtech Limited has informed the Exchange that Record date for the purpose of Dividend  is 11-Jan-2027.",
+      "ex_date": "11-Jan-2027",
+      "record_date": "11-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 102.57,
+      "pct": -0.25
+    },
+    {
+      "symbol": "RVNL",
+      "company": "Rail Vikas Nigam Limited",
+      "subject": "Announcement - Rail Vikas Nigam Limited has informed the Exchange that Record date for the purpose of Dividend  is 31-Dec-2026.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "31-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 182.75,
+      "pct": -0.41,
+      "pe": 41.63,
+      "week52_high": 400.7,
+      "week52_low": 176.8
+    },
+    {
+      "symbol": "FRACTAL",
+      "company": "Fractal Analytics Limited",
+      "subject": "Announcement - Intimation of conference call on financial results for the quarter and nine months ending December 31, 2026",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 802.15,
+      "pct": -2.35
+    },
+    {
+      "symbol": "IRCON",
+      "company": "Ircon International Limited",
+      "subject": "Announcement - Ircon International Limited has informed the Exchange that Record date for the purpose of Dividend  is 31-Dec-2026.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "31-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 105.16,
+      "pct": -0.94,
+      "pe": 20.64,
+      "week52_high": 186.44,
+      "week52_low": 95.76
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Announcement - Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend  is 16-Jan-2027.",
+      "ex_date": "16-Jan-2027",
+      "record_date": "16-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 2492.4,
+      "pct": 0.71,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "IOC",
+      "company": "Indian Oil Corporation Limited",
+      "subject": "Announcement - Indian Oil Corporation Limited has informed the Exchange that Record date for the purpose of Dividend  is 30-Dec-2026.",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 146.98,
+      "pct": 0.2,
+      "pe": 4.14,
+      "week52_high": 188.96,
+      "week52_low": 124.92
+    },
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "subject": "Announcement - Can Fin Homes Limited has informed the Exchange that Record date for the purpose of Dividend  is 29-Dec-2026.",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 775.05,
+      "pct": 2.54,
+      "pe": 8.73,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "VAML",
+      "company": "Vedanta Aluminium Metal Limited",
+      "subject": "Announcement - Vedanta Aluminium Metal Limited has informed the Exchange that Record date for the purpose of Buyback  is 29-Dec-2026.",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 348.2,
+      "pct": -0.47
+    },
+    {
+      "symbol": "TVSSCS",
+      "company": "TVS Supply Chain Solutions Limited",
+      "subject": "Announcement - TVS Supply Chain Solutions Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation is 04th January 2027.",
+      "ex_date": "04-Jan-2027",
+      "record_date": "04-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 104.67,
+      "pct": -2.52
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "subject": "Announcement - Indian Railway Catering And Tourism Corporation Limited has informed the Exchange that Record date for the purpose of Interim Dividend for FY 2026-27  is 01-Jan-2027 for determining eligibility of shareholders for paymen",
+      "ex_date": "01-Jan-2027",
+      "record_date": "01-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "DOLLEX",
+      "company": "Dollex Agrotech Limited",
+      "subject": "Announcement - Outcome of the Board Meeting   Approval of Corrigendum to the Notice of Extra-Ordinary General Meeting scheduled on Thursday, December 31, 2026.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 46.66,
+      "pct": -1.64
+    },
+    {
+      "symbol": "STYLAMIND",
+      "company": "Stylam Industries Limited",
+      "subject": "Announcement - Stylam Industries Limited has informed the Exchange that Revised Record date for the purpose of Split/Subdivision  is 08-Jan-2027.",
+      "ex_date": "08-Jan-2027",
+      "record_date": "08-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 3248.7,
+      "pct": 0.79
+    },
+    {
+      "symbol": "JYOTISTRUC",
+      "company": "Jyoti Structures Limited",
+      "subject": "Announcement - Jyoti Structures Limited has informed the Exchange regarding Outcome of Board Meeting held on December 21, 2026 for Notice for convening the Extra-Ordinary General Meeting of the Company on Thursday, January 14, 2027, at",
+      "ex_date": "14-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 8.9,
+      "pct": -1.44
+    },
+    {
+      "symbol": "STYLAMIND",
+      "company": "Stylam Industries Limited",
+      "subject": "Announcement - Stylam Industries Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 28-Dec-2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "28-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 3248.7,
+      "pct": 0.79
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "company": "JSW Steel Limited",
+      "subject": "Announcement - JSW Steel Limited has informed the Exchange that Record date for the purpose of scheme of amalgamation  is 29-Dec-2026.",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1309.9,
+      "pct": 0.04
+    },
+    {
+      "symbol": "MONARCH",
+      "company": "Monarch Networth Capital Limited",
+      "subject": "Announcement - Monarch Networth Capital Limited has informed the Exchange that Record date for the purpose of Split/Subdivision  is 11-Jan-2027.",
+      "ex_date": "11-Jan-2027",
+      "record_date": "11-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 313.35,
+      "pct": -0.62
+    },
+    {
+      "symbol": "VESUVIUS",
+      "company": "Vesuvius India Limited",
+      "subject": "Announcement - Vesuvius India Limited has informed the Exchange regarding Outcome of Board Meeting held on December 04, 2026. regarding resignation of Mr. Mohinder Rajput (DIN 10608199) from the position of Managing Director and Direct",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 354.05,
+      "pct": -0.2
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL",
+      "offer_price": 0.0,
+      "ltp": 144.63,
+      "pct": -0.62
+    },
+    {
+      "symbol": "DREAMFOLKS",
+      "company": "Dreamfolks Services Limited",
+      "subject": "Announcement - Dreamfolks Services Limited has informed the Exchange regarding appointment of Ms. Meena Lall (DIN: 05133322) as an Additional Director of the Company and designated her as Independent Director of Company, w.e.f. January",
+      "ex_date": "01-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 53.07,
+      "pct": -2.27
+    },
+    {
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Ltd",
+      "subject": "Interim Dividend - Rs 8.5 Per Share",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 8.5,
+      "ltp": 775.05,
+      "pct": 2.54,
+      "pe": 8.73,
+      "week52_high": 971.5,
+      "week52_low": 693
+    },
+    {
+      "symbol": "VAML",
+      "company": "Vedanta Aluminium Metal Ltd",
+      "subject": "Buy Back of Shares",
+      "ex_date": "29-Dec-2026",
+      "record_date": "29-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 348.2,
+      "pct": -0.47
+    },
+    {
+      "symbol": "ASMS",
+      "company": "Avio Smart Market Stack Ltd",
+      "subject": "Right Issue of Equity Shares",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 4.89,
+      "pct": 1.03
+    },
+    {
+      "symbol": "HYPERSOFT",
+      "company": "Hypersoft Technologies Ltd",
+      "subject": "Stock Split From Rs.10/- to Rs.2/-",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "VIRGOGLOB",
+      "company": "Virgo Global Ltd",
+      "subject": "Reduction of Capital",
+      "ex_date": "30-Dec-2026",
+      "record_date": "30-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "RVNL",
+      "company": "Rail Vikas Nigam Ltd",
+      "subject": "Interim Dividend - Rs 1 Per Share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "31-Dec-2026",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 1.0,
+      "ltp": 182.75,
+      "pct": -0.41,
+      "pe": 41.63,
+      "week52_high": 400.7,
+      "week52_low": 176.8
+    },
+    {
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering and Tourism Corporation Ltd",
+      "subject": "Interim Dividend - Rs 6 Per Share",
+      "ex_date": "01-Jan-2027",
+      "record_date": "01-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 6.0,
+      "ltp": 422.6,
+      "pct": -0.65,
+      "pe": 25.89,
+      "week52_high": 712.55,
+      "week52_low": 420
+    },
+    {
+      "symbol": "STYLAMIND",
+      "company": "Stylam Industries Ltd",
+      "subject": "Stock Split From Rs.5/- to Rs.1/-",
+      "ex_date": "08-Jan-2027",
+      "record_date": "08-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 3248.7,
+      "pct": 0.79
+    },
+    {
+      "symbol": "MONARCH",
+      "company": "Monarch Networth Capital Ltd",
+      "subject": "Stock Split From Rs.10/- to Rs.2/-",
+      "ex_date": "11-Jan-2027",
+      "record_date": "11-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "ltp": 313.35,
+      "pct": -0.62
+    },
+    {
+      "symbol": "SHUKRAMED",
+      "company": "Shukra Medtech Ltd",
+      "subject": "Interim Dividend - Rs 0.5 Per Share",
+      "ex_date": "11-Jan-2027",
+      "record_date": "11-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.5,
+      "ltp": 102.57,
+      "pct": -0.25
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Ltd",
+      "subject": "Interim Dividend",
+      "ex_date": "15-Jan-2027",
+      "record_date": "16-Jan-2027",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "BSE",
+      "offer_price": 0.0,
+      "est_div": 12.0,
+      "est_basis": "last interim Rs 12 (Oct 2026)",
+      "ltp": 2492.4,
+      "pct": 0.71,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    }
+  ],
   "corporate_sources": {},
   "earnings_calendar": [],
   "feed_health": {
     "MCX_DRV": {
       "status": "ok",
-      "last_attempt": "2026-12-28T11:00:16.341640",
+      "last_attempt": "2026-12-28T15:36:27.352081",
       "last_count": 4,
-      "last_success": "2026-12-28T11:00:16.341640",
+      "last_success": "2026-12-28T15:36:27.352081",
       "message": ""
     },
     "NSE_CA": {
@@ -15180,23 +15991,29 @@
     },
     "NSE_ETF": {
       "status": "ok",
-      "last_attempt": "2026-12-28T11:00:16.284567",
+      "last_attempt": "2026-12-28T15:36:27.288130",
       "last_count": 4,
-      "last_success": "2026-12-28T11:00:16.284567",
+      "last_success": "2026-12-28T15:36:27.288130",
       "message": ""
     },
     "NSE_SECT": {
-      "status": "ok",
-      "last_attempt": "2026-12-28T11:00:47.864285",
-      "last_count": 16,
+      "status": "error",
+      "last_attempt": "2026-12-28T15:37:01.506492",
+      "last_count": 0,
       "last_success": "2026-12-28T11:00:47.864285",
-      "message": ""
+      "message": "session init failed (homepage not reachable)"
     }
   },
   "insider_trading": null,
   "bulk_deals": null,
   "block_deals": null,
-  "errors": [],
+  "errors": [
+    "FII/DII unavailable",
+    "Sector NIFTY 50: no data (session init failed (homepage not reachable))",
+    "Sector NIFTY BANK: no data (session init failed (homepage not reachable))",
+    "Sector NIFTY IT: no data (session init failed (homepage not reachable))",
+    "Sectors aborted: NSE equity-stockIndices unreachable (session init failed (homepage not reachable))"
+  ],
   "stale": {},
   "data_quality": []
 }
