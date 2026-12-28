@@ -1,58 +1,58 @@
 {
   "MCX_DRV": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:23.091707",
+    "last_attempt": "2026-12-28T21:00:26.989088",
     "last_count": 4,
-    "last_success": "2026-12-28T18:00:23.091707",
+    "last_success": "2026-12-28T21:00:26.989088",
     "message": ""
   },
   "NSE_CA": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:24.493044",
+    "last_attempt": "2026-12-28T21:00:28.370074",
     "last_count": 7,
-    "last_success": "2026-12-28T18:00:24.493044",
+    "last_success": "2026-12-28T21:00:28.370074",
     "message": ""
   },
   "NSE_BM": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:24.972089",
-    "last_count": 23,
-    "last_success": "2026-12-28T18:00:24.972089",
+    "last_attempt": "2026-12-28T21:00:28.788810",
+    "last_count": 25,
+    "last_success": "2026-12-28T21:00:28.788810",
     "message": ""
   },
   "NSE_ANN": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:34.386386",
-    "last_count": 37,
-    "last_success": "2026-12-28T18:00:34.386386",
+    "last_attempt": "2026-12-28T21:00:41.020495",
+    "last_count": 46,
+    "last_success": "2026-12-28T21:00:41.020495",
     "message": ""
   },
   "NSE_ER": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:36.147374",
-    "last_count": 24,
-    "last_success": "2026-12-28T18:00:36.147374",
+    "last_attempt": "2026-12-28T21:00:42.962591",
+    "last_count": 26,
+    "last_success": "2026-12-28T21:00:42.962591",
     "message": ""
   },
   "BSE_CA": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:38.363685",
+    "last_attempt": "2026-12-28T21:00:46.445365",
     "last_count": 13,
-    "last_success": "2026-12-28T18:00:38.363685",
+    "last_success": "2026-12-28T21:00:46.445365",
     "message": ""
   },
   "DIV_CSV": {
     "status": "no-data",
-    "last_attempt": "2026-12-28T18:00:38.364331",
+    "last_attempt": "2026-12-28T21:00:46.446036",
     "last_count": 0,
     "last_success": "",
     "message": ""
   },
   "NSE_ETF": {
     "status": "ok",
-    "last_attempt": "2026-12-28T18:00:23.026777",
+    "last_attempt": "2026-12-28T21:00:26.892779",
     "last_count": 4,
-    "last_success": "2026-12-28T18:00:23.026777",
+    "last_success": "2026-12-28T21:00:26.892779",
     "message": ""
   },
   "NSE_SECT": {

@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-28 18:00:09 IST",
+  "timestamp": "2026-12-28 21:00:11 IST",
   "fii_dii": {
-    "timestamp": "2026-12-28T18:00:12.093543",
-    "date": "24-Dec-2026",
+    "timestamp": "2026-12-28T21:00:15.111689",
+    "date": "28-Dec-2026",
     "fii": {
-      "buy": 7177.25,
-      "sell": 9032.4,
-      "net": -1855.15
+      "buy": 7639.89,
+      "sell": 6341.95,
+      "net": 1297.94
     },
     "dii": {
-      "buy": 14492.91,
-      "sell": 12281.71,
-      "net": 2211.2
+      "buy": 10670.94,
+      "sell": 11112.79,
+      "net": -441.85
     },
-    "total_net": 356.0499999999997,
-    "signal": "DII Defensive",
-    "interpretation": "FII selling, DII buying — DII supporting"
+    "total_net": 856.09,
+    "signal": "FII Bullish",
+    "interpretation": "FII buying, DII selling — FII-led rally"
   },
   "indices": {
     "NIFTY 50": {
@@ -377,45 +377,45 @@
   "mcx_drivers": {
     "GC=F": {
       "name": "Gold Futures",
-      "last": 3606.0,
-      "pct": -0.04
+      "last": 3606.1,
+      "pct": -0.03
     },
     "NG=F": {
       "name": "Natural Gas Futures",
-      "last": 2.915,
-      "pct": -18.55
+      "last": 2.771,
+      "pct": -22.58
     },
     "SI=F": {
       "name": "Silver Futures",
-      "last": 41.865,
-      "pct": 2.17
+      "last": 42.015,
+      "pct": 2.53
     },
     "CL=F": {
       "name": "Crude Oil Futures",
-      "last": 81.05,
-      "pct": -3.9
+      "last": 79.8,
+      "pct": -5.38
     }
   },
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7430.93,
-      "pct": 3.26
+      "last": 7404.72,
+      "pct": 1.42
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 25187.15,
-      "pct": 3.14
+      "last": 25023.79,
+      "pct": 0.54
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 50539.15,
-      "pct": 3.2
+      "last": 50475.37,
+      "pct": 1.82
     },
     "NIKKEI": {
       "symbol": "^N225",
-      "last": 59947.27,
-      "pct": -1.75
+      "last": 60245.04,
+      "pct": -1.26
     },
     "HANG SENG": {
       "symbol": "^HSI",
@@ -430,21 +430,21 @@
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 54.29,
+      "score": 51.34,
       "rating": "neutral",
       "previous_close": 54.2857142857143,
-      "timestamp": "2026-12-28T12:14:31+00:00"
+      "timestamp": "2026-12-28T15:28:03+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 106.453,
-        "pct": 0.32
+        "last": 106.412,
+        "pct": 0.28
       },
       "BRENT": {
         "symbol": "BZ=F",
-        "last": 88.4,
-        "pct": -5.86
+        "last": 87.67,
+        "pct": -6.63
       }
     }
   },
@@ -15006,7 +15006,7 @@
     {
       "symbol": "CAMS",
       "company": "Computer Age Management Services Limited",
-      "subject": "Interim Dividend - Rs 3.25 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "25-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15060,7 +15060,7 @@
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15090,7 +15090,7 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15140,6 +15140,30 @@
       "source": "NSE-BM",
       "ltp": 26.14,
       "pct": -4.18
+    },
+    {
+      "symbol": "SAGCEM",
+      "company": "Sagar Cements Limited",
+      "subject": "Board Meeting - to consider Fund raising.",
+      "ex_date": "08-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 130.17,
+      "pct": -1.65
+    },
+    {
+      "symbol": "SAGCEM",
+      "company": "Sagar Cements Limited",
+      "subject": "Board Meeting - to consider a proposal for raising of funds by way of issuance of equity shares on rights basis under applicable laws or issue of any other permissible securiti",
+      "ex_date": "08-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 130.17,
+      "pct": -1.65
     },
     {
       "symbol": "PATANJALI",
@@ -15290,6 +15314,120 @@
       "pe": 25.89,
       "week52_high": 712.55,
       "week52_low": 420
+    },
+    {
+      "symbol": "HIMATSEIDE",
+      "company": "Himatsingka Seide Limited",
+      "subject": "Announcement - Himatsingka Seide Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026 for Rights Issue of Rs. 200 crores.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 62.36,
+      "pct": -0.46
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "company": "Karur Vysya Bank Limited",
+      "subject": "Announcement - Karur Vysya Bank Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 313.8,
+      "pct": 1.75
+    },
+    {
+      "symbol": "HIMATSEIDE",
+      "company": "Himatsingka Seide Limited",
+      "subject": "Announcement - Himatsingka Seide Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 62.36,
+      "pct": -0.46
+    },
+    {
+      "symbol": "DPSCLTD",
+      "company": "DPSC Limited",
+      "subject": "Announcement - DPSC Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on December 28, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 6.78,
+      "pct": -2.45
+    },
+    {
+      "symbol": "INOXGREEN",
+      "company": "Inox Green Energy Services Limited",
+      "subject": "Announcement - Inox Green Energy Services Limited has submitted the Exchange voting results. and Consolidated Srutinizers report of  27th Extraordinary General Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 124.13,
+      "pct": 1.9
+    },
+    {
+      "symbol": "LEEL",
+      "company": "LEEL Electricals Limited",
+      "subject": "Announcement - LEEL Electricals Limited has submitted the Exchange a copy Srutinizers report of  Annual General Meeting held on December 28, 2026. Further, the company has informed the Exchange regarding voting results.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0
+    },
+    {
+      "symbol": "VIVIMEDLAB",
+      "company": "Vivimed Labs Limited",
+      "subject": "Announcement - Vivimed Labs Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 6.37,
+      "pct": -1.85
+    },
+    {
+      "symbol": "ADVAIT",
+      "company": "Advait Energy Transitions Limited",
+      "subject": "Announcement - Advait Energy Transitions Limited has informed the Exchange regarding Outcome of Board Meeting held on December 28, 2026.",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 1643.1,
+      "pct": -1.81
+    },
+    {
+      "symbol": "CMICABLES",
+      "company": "CMI Limited",
+      "subject": "Announcement - CMI Limited has informed the Exchange regarding voting results of  Annual General Meeting held on December 28, 2026",
+      "ex_date": "28-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 2.01
     },
     {
       "symbol": "SARVESHWAR",
@@ -15579,12 +15717,12 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Announcement - Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend  is 16-Jan-2027.",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
       "ex_date": "16-Jan-2027",
       "record_date": "16-Jan-2027",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN",
+      "source": "NSE-ANN-BACKFILL",
       "offer_price": 0.0,
       "ltp": 2492.4,
       "pct": 0.71,
@@ -15760,12 +15898,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 144.63,
       "pct": -0.62
@@ -15935,6 +16073,64 @@
       "pe": 17.27,
       "week52_high": 3350,
       "week52_low": 1976.8
+    },
+    {
+      "symbol": "CAMS",
+      "company": "Computer Age Management Services Limited",
+      "subject": "Interim Dividend - Rs 3.25 per equity share",
+      "ex_date": "25-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 709.55,
+      "pct": -1.52,
+      "pe": 35.28,
+      "week52_high": 844.9,
+      "week52_low": 611.4
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 1410,
+      "pct": 1.15,
+      "pe": 20.64,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 2492.4,
+      "pct": 0.71,
+      "pe": 17.27,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 144.63,
+      "pct": -0.62
     }
   ],
   "corporate_sources": {},
