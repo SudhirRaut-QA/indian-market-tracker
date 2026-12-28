@@ -1,0 +1,64 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": 0,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Low VIX 12.7 (calm)",
+        "PCR 0.64 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -45,
+      "direction": "BEARISH",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Breadth 8:42 (bearish)",
+        "NIFTY -0.4% today",
+        "PCR 0.77 (calls heavy → bearish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "TATSILV",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "SHORT",
+        "ltp": 14.17,
+        "entry": 14.18,
+        "target": 14.09,
+        "stop_loss": 14.22,
+        "risk_reward": 2.25,
+        "direction_score": -24.0,
+        "confidence_score": 30,
+        "trigger_type": "Standard",
+        "factors": [
+          "Underperforming sector by -1.7%",
+          "Trading below pivot"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": 15,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "FII selling ₹1,855Cr",
+        "DII buying ₹2,211Cr",
+        "Breadth 32:18 (bullish)"
+      ]
+    },
+    "recs": []
+  }
+]

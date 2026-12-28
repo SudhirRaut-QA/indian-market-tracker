@@ -1,0 +1,286 @@
+[
+ {
+  "symbol": "YESBANK",
+  "entry_ltp": 19.69,
+  "entry_pct": 6.61,
+  "entry_volume": 490437002,
+  "cap": "🟡M",
+  "sectors": "NIFTY BANK, NIFTY MIDCAP 50",
+  "year_high": 25.78,
+  "year_low": 15.1,
+  "rs_vs_sector": 6.63,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+6.6% in the last session, beating its sector, ₹962Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 19.95,
+   "val": 18.38,
+   "vah": 20.23
+  },
+  "mid": {
+   "pct": 4.82,
+   "edge": 4.54,
+   "ok": true,
+   "last": 20.64,
+   "mkt": 0.28,
+   "flow": {
+    "last": 20.62,
+    "vwap": 20.34,
+    "vwap_pct": 1.37,
+    "delta": 0.138,
+    "poc": 20.29,
+    "val": 18.71,
+    "vah": 20.69,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ICICIBANK",
+  "entry_ltp": 1630,
+  "entry_pct": -0.13,
+  "entry_volume": 8030941,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1685.1,
+  "year_low": 1187.6,
+  "rs_vs_sector": 0.83,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.1% in the last session, beating its sector, ₹1,310Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1629.95,
+   "val": 1614.49,
+   "vah": 1631.66
+  },
+  "mid": {
+   "pct": 0.85,
+   "edge": 0.57,
+   "ok": true,
+   "last": 1643.9,
+   "mkt": 0.28,
+   "flow": {
+    "last": 1643.7,
+    "vwap": 1633.88,
+    "vwap_pct": 0.6,
+    "delta": 0.3,
+    "poc": 1629.72,
+    "val": 1619.53,
+    "vah": 1630.95,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "HDFCBANK",
+  "entry_ltp": 859.8,
+  "entry_pct": -0.6,
+  "entry_volume": 15537659,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY BANK, NIFTY FINANCIAL SERVICES",
+  "year_high": 1006.4,
+  "year_low": 669.2,
+  "rs_vs_sector": 0.36,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.6% in the last session, beating its sector, ₹1,335Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 860.36,
+   "val": 853.11,
+   "vah": 872.94
+  },
+  "mid": {
+   "pct": 0.01,
+   "edge": -0.27,
+   "ok": false,
+   "last": 859.85,
+   "mkt": 0.28,
+   "why": "moved the right way but lagged the Nifty",
+   "code": "lagged",
+   "flow": {
+    "last": 861.2,
+    "vwap": 856.67,
+    "vwap_pct": 0.53,
+    "delta": 0.107,
+    "poc": 860.69,
+    "val": 855.22,
+    "vah": 866.15,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "RELIANCE",
+  "entry_ltp": 1228.8,
+  "entry_pct": -0.5,
+  "entry_volume": 8846107,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY COMMODITIES, NIFTY ENERGY, NIFTY OIL & GAS",
+  "year_high": 1611.8,
+  "year_low": 1152.2,
+  "rs_vs_sector": 0.46,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "-0.5% in the last session, beating its sector, ₹1,086Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 1227.12,
+   "val": 1221.39,
+   "vah": 1238.07
+  },
+  "mid": {
+   "pct": 0.5,
+   "edge": 0.22,
+   "ok": true,
+   "last": 1234.9,
+   "mkt": 0.28,
+   "flow": {
+    "last": 1236.1,
+    "vwap": 1231.94,
+    "vwap_pct": 0.34,
+    "delta": 0.144,
+    "poc": 1227.67,
+    "val": 1223.62,
+    "vah": 1232.26,
+    "zone": "above value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "ASTRAMICRO",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1895,
+  "entry_pct": 5.13,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "rs_vs_sector": 0,
+  "year_high": 1960,
+  "year_low": 851,
+  "target": 2099.4,
+  "stop": 1685.6,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 17%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1775.08,
+   "val": 1735.2,
+   "vah": 1840.14
+  },
+  "mid": {
+   "pct": -0.88,
+   "edge": -1.16,
+   "ok": false,
+   "last": 1878.3,
+   "mkt": 0.28,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1877.0,
+    "vwap": 1858.45,
+    "vwap_pct": 1.0,
+    "delta": -0.189,
+    "poc": 1772.26,
+    "val": 1735.2,
+    "vah": 1852.92,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "LAURUSLABS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2916,
+  "entry_pct": 1.2,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2931.3,
+  "year_low": 917.95,
+  "target": 3173.66,
+  "stop": 2658.34,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 50%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2807.79,
+   "val": 2777.82,
+   "vah": 2917.68
+  },
+  "mid": {
+   "pct": -3.17,
+   "edge": -3.45,
+   "ok": false,
+   "last": 2823.7,
+   "mkt": 0.28,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 2825.5,
+    "vwap": 2828.98,
+    "vwap_pct": -0.12,
+    "delta": -0.296,
+    "poc": 2807.79,
+    "val": 2784.48,
+    "vah": 2884.38,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "AEGISLOG",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1570.1,
+  "entry_pct": -0.25,
+  "cap": "",
+  "sectors": "NIFTY ENERGY",
+  "rs_vs_sector": 0,
+  "year_high": 1593.5,
+  "year_low": 576.1,
+  "target": 1761.41,
+  "stop": 1391.79,
+  "ref_kind": "previous close",
+  "why": "Plain trend (no special pattern), past success 33%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1573.93,
+   "val": 1466.3,
+   "vah": 1592.3
+  },
+  "mid": {
+   "pct": -1.25,
+   "edge": -1.53,
+   "ok": false,
+   "last": 1550.5,
+   "mkt": 0.28,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1551.1,
+    "vwap": 1531.11,
+    "vwap_pct": 1.31,
+    "delta": -0.063,
+    "poc": 1573.08,
+    "val": 1497.94,
+    "vah": 1592.3,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ }
+]
