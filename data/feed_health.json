@@ -1,9 +1,9 @@
 {
   "MCX_DRV": {
     "status": "ok",
-    "last_attempt": "2026-12-28T21:00:26.989088",
+    "last_attempt": "2026-12-29T11:00:26.809926",
     "last_count": 4,
-    "last_success": "2026-12-28T21:00:26.989088",
+    "last_success": "2026-12-29T11:00:26.809926",
     "message": ""
   },
   "NSE_CA": {
@@ -50,16 +50,16 @@
   },
   "NSE_ETF": {
     "status": "ok",
-    "last_attempt": "2026-12-28T21:00:26.892779",
+    "last_attempt": "2026-12-29T11:00:26.678542",
     "last_count": 4,
-    "last_success": "2026-12-28T21:00:26.892779",
+    "last_success": "2026-12-29T11:00:26.678542",
     "message": ""
   },
   "NSE_SECT": {
-    "status": "error",
-    "last_attempt": "2026-12-28T15:37:01.506492",
-    "last_count": 0,
-    "last_success": "2026-12-28T11:00:47.864285",
-    "message": "session init failed (homepage not reachable)"
+    "status": "ok",
+    "last_attempt": "2026-12-29T11:00:58.678283",
+    "last_count": 16,
+    "last_success": "2026-12-29T11:00:58.678283",
+    "message": ""
   }
 }

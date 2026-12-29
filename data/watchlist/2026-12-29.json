@@ -1,0 +1,204 @@
+[
+ {
+  "symbol": "YESBANK",
+  "entry_ltp": 20.63,
+  "entry_pct": 4.77,
+  "entry_volume": 431898513,
+  "cap": "🟡M",
+  "sectors": "NIFTY BANK, NIFTY MIDCAP 50",
+  "year_high": 25.78,
+  "year_low": 15.1,
+  "rs_vs_sector": 4.65,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.8% in the last session, beating its sector, ₹877Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 21.08,
+   "val": 19.62,
+   "vah": 21.3
+  },
+  "mid": {
+   "pct": 2.18,
+   "edge": 2.47,
+   "ok": true,
+   "last": 21.08,
+   "mkt": -0.29,
+   "flow": {
+    "last": 21.09,
+    "vwap": 21.01,
+    "vwap_pct": 0.38,
+    "delta": 0.005,
+    "poc": 21.08,
+    "val": 19.8,
+    "vah": 21.3,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "INOXWIND",
+  "entry_ltp": 55.9,
+  "entry_pct": 5.81,
+  "entry_volume": 69022188,
+  "cap": "🟠S",
+  "sectors": "NIFTY ENERGY, NIFTY SMALLCAP 50",
+  "year_high": 130.9,
+  "year_low": 47.67,
+  "rs_vs_sector": 5.71,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.8% in the last session, beating its sector, ₹381Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 54.84,
+   "val": 51.95,
+   "vah": 56.23
+  },
+  "mid": {
+   "pct": -8.44,
+   "edge": -8.15,
+   "ok": false,
+   "last": 51.18,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 51.16,
+    "vwap": 51.64,
+    "vwap_pct": -0.92,
+    "delta": -0.255,
+    "poc": 54.84,
+    "val": 51.74,
+    "vah": 56.23,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "SUZLON",
+  "entry_ltp": 32.82,
+  "entry_pct": 5.87,
+  "entry_volume": 60173309,
+  "cap": "🟡M",
+  "sectors": "NIFTY ENERGY, NIFTY MIDCAP 50",
+  "year_high": 60.45,
+  "year_low": 30.53,
+  "rs_vs_sector": 5.77,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+5.9% in the last session, beating its sector, ₹192Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 31.34,
+   "val": 30.53,
+   "vah": 32.28
+  },
+  "mid": {
+   "pct": -3.47,
+   "edge": -3.18,
+   "ok": false,
+   "last": 31.68,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 31.67,
+    "vwap": 31.77,
+    "vwap_pct": -0.32,
+    "delta": -0.152,
+    "poc": 31.36,
+    "val": 30.53,
+    "vah": 32.13,
+    "zone": "inside value area"
+   },
+   "flow_ok": false
+  }
+ },
+ {
+  "symbol": "SWIGGY",
+  "entry_ltp": 209.55,
+  "entry_pct": 1.76,
+  "entry_volume": 17598059,
+  "cap": "🟡M",
+  "sectors": "NIFTY MIDCAP 50",
+  "year_high": 406.6,
+  "year_low": 169,
+  "rs_vs_sector": 1.64,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+1.8% in the last session, beating its sector, ₹366Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 206.08,
+   "val": 205.07,
+   "vah": 210.29
+  },
+  "mid": {
+   "pct": 0.02,
+   "edge": 0.31,
+   "ok": true,
+   "last": 209.6,
+   "mkt": -0.29,
+   "flow": {
+    "last": 209.61,
+    "vwap": 210.32,
+    "vwap_pct": -0.34,
+    "delta": -0.073,
+    "poc": 206.01,
+    "val": 205.15,
+    "vah": 208.59,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "PARAS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1530.4,
+  "entry_pct": -2.95,
+  "cap": "",
+  "sectors": "NIFTY INDIA DEFENCE",
+  "rs_vs_sector": 0,
+  "year_high": 1662,
+  "year_low": 580.5,
+  "target": 1748.24,
+  "stop": 1290.62,
+  "ref_kind": "previous close",
+  "why": "Buy the dip in an uptrend, past success 57%",
+  "created": "09:00",
+  "levels": {
+   "poc": 1608.75,
+   "val": 1595.04,
+   "vah": 1653.77
+  },
+  "mid": {
+   "pct": -2.52,
+   "edge": -2.23,
+   "ok": false,
+   "last": 1491.8,
+   "mkt": -0.29,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 1491.6,
+    "vwap": 1489.28,
+    "vwap_pct": 0.16,
+    "delta": -0.081,
+    "poc": 1645.42,
+    "val": 1596.88,
+    "vah": 1656.98,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  }
+ }
+]
