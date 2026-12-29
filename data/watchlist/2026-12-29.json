@@ -36,6 +36,24 @@
     "zone": "inside value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 2.57,
+   "edge": 3.23,
+   "ok": true,
+   "last": 21.16,
+   "mkt": -0.66,
+   "flow": {
+    "last": 21.15,
+    "vwap": 21.07,
+    "vwap_pct": 0.36,
+    "delta": 0.034,
+    "poc": 21.05,
+    "val": 19.93,
+    "vah": 21.37,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -73,6 +91,26 @@
     "delta": -0.255,
     "poc": 54.84,
     "val": 51.74,
+    "vah": 56.23,
+    "zone": "below value area"
+   },
+   "flow_ok": false
+  },
+  "close": {
+   "pct": -10.93,
+   "edge": -10.27,
+   "ok": false,
+   "last": 49.79,
+   "mkt": -0.66,
+   "why": "market moved against it (Nifty -0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 49.6,
+    "vwap": 50.67,
+    "vwap_pct": -2.11,
+    "delta": -0.222,
+    "poc": 54.84,
+    "val": 50.89,
     "vah": 56.23,
     "zone": "below value area"
    },
@@ -118,6 +156,26 @@
     "zone": "inside value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": -3.26,
+   "edge": -2.6,
+   "ok": false,
+   "last": 31.75,
+   "mkt": -0.66,
+   "why": "market moved against it (Nifty -0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 31.76,
+    "vwap": 31.66,
+    "vwap_pct": 0.33,
+    "delta": 0.005,
+    "poc": 31.36,
+    "val": 30.53,
+    "vah": 32.13,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -155,6 +213,26 @@
     "val": 205.15,
     "vah": 208.59,
     "zone": "above value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -0.93,
+   "edge": -0.27,
+   "ok": false,
+   "last": 207.6,
+   "mkt": -0.66,
+   "why": "market moved against it (Nifty -0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 207.6,
+    "vwap": 209.44,
+    "vwap_pct": -0.88,
+    "delta": -0.063,
+    "poc": 206.01,
+    "val": 205.15,
+    "vah": 208.97,
+    "zone": "inside value area"
    },
    "flow_ok": null
   }
@@ -195,6 +273,26 @@
     "delta": -0.081,
     "poc": 1645.42,
     "val": 1596.88,
+    "vah": 1656.98,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": -1.2,
+   "edge": -0.54,
+   "ok": false,
+   "last": 1512.0,
+   "mkt": -0.66,
+   "why": "market moved against it (Nifty -0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 1512.0,
+    "vwap": 1500.36,
+    "vwap_pct": 0.78,
+    "delta": -0.04,
+    "poc": 1645.42,
+    "val": 1587.64,
     "vah": 1656.98,
     "zone": "below value area"
    },

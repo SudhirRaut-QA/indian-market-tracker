@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 410.9,
+    "score": 69.3,
+    "five_day_return": 0.0,
+    "entry_date": "20261229"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "entry_price": 2167.0,
+    "score": 69.3,
+    "five_day_return": 0.0,
+    "entry_date": "20261229"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8400.0,
+    "score": 69.3,
+    "five_day_return": 0.0,
+    "entry_date": "20261229"
+  },
+  {
+    "symbol": "SONACOMS",
+    "entry_price": 1010.0,
+    "score": 69.3,
+    "five_day_return": 0.0,
+    "entry_date": "20261229"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "entry_price": 13220.0,
+    "score": 69.3,
+    "five_day_return": 0.0,
+    "entry_date": "20261229"
+  }
+]
