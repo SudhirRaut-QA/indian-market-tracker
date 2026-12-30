@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "days_analyzed": 8,
   "params": {
     "direction_score_threshold": 15,
@@ -17,14 +17,15 @@
     ]
   },
   "performance": {
-    "overall_win_rate_pct": 0.0,
+    "overall_win_rate_pct": 3.1,
     "by_category": {
+      "Index": 0.0,
       "Stock": 0.0,
-      "ETF": 0.0,
+      "ETF": 25.0,
       "Momentum": 0.0
     },
     "by_direction": {
-      "LONG": 0.0,
+      "LONG": 4.5,
       "SHORT": 0.0
     },
     "top_sectors": {
@@ -34,22 +35,21 @@
       "Defence"
     ],
     "trigger_win_rates": {
-      "Standard": 0.0
+      "Standard": 3.4
     },
     "slot_win_rates": {
+      "09:30": 4.8,
       "11:00": 0.0,
-      "09:15": 0.0,
-      "09:30": 0.0
+      "09:15": 0.0
     },
-    "total_evaluated": 35
+    "total_evaluated": 32
   },
   "tuning_notes": [
     "Threshold kept at 15 (no improvement at higher tiers)",
-    "Momentum RS kept at 1.5%",
-    "Bias weight→0.20 (accuracy 38%)",
-    "Confidence floor→60 (win rate 0% — tightening filter)",
-    "Blacklisted sector: Defence (0% win, 9 calls)",
-    "Best trigger: 'Standard' (0.0% win)",
-    "Best time slot: 11:00 (0.0% win)"
+    "Bias weight→0.20 (accuracy 25%)",
+    "Confidence floor→60 (win rate 3% — tightening filter)",
+    "Blacklisted sector: Defence (0% win, 6 calls)",
+    "Best trigger: 'Standard' (3.4% win)",
+    "Best time slot: 09:30 (4.8% win)"
   ]
 }
