@@ -1,0 +1,250 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": 25,
+      "direction": "BULLISH",
+      "reasons": [
+        "FII buying ₹4,731Cr",
+        "Breadth 24:16 (bullish)",
+        "PCR 0.71 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": 60,
+      "direction": "BULLISH",
+      "reasons": [
+        "FII buying ₹4,731Cr",
+        "Low VIX 12.6 (calm)",
+        "Breadth 47:3 (bullish)",
+        "NIFTY +0.7% today"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "09:30",
+        "symbol": "NIFTY 50",
+        "category": "Index",
+        "sector": "INDEX",
+        "direction": "LONG",
+        "ltp": 25455.55,
+        "entry": 25455.55,
+        "target": 25586.52,
+        "stop_loss": 25326.71,
+        "risk_reward": 1.02,
+        "direction_score": 17.0,
+        "confidence_score": 37,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "NIFTY BANK",
+        "category": "Index",
+        "sector": "INDEX",
+        "direction": "LONG",
+        "ltp": 63318.35,
+        "entry": 63318.35,
+        "target": 63681.55,
+        "stop_loss": 62995.1,
+        "risk_reward": 1.12,
+        "direction_score": 17.0,
+        "confidence_score": 37,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "ETERNAL",
+        "category": "Stock",
+        "sector": "Nifty 50",
+        "direction": "LONG",
+        "ltp": 413.2,
+        "entry": 413.66,
+        "target": 417.7,
+        "stop_loss": 412.38,
+        "risk_reward": 3.16,
+        "direction_score": 27.0,
+        "confidence_score": 65,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Near 52W high",
+          "Trading below pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 13230,
+        "entry": 13230,
+        "target": 13364.67,
+        "stop_loss": 13189.98,
+        "risk_reward": 3.37,
+        "direction_score": 37.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +9%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "ICICIBANK",
+        "category": "Stock",
+        "sector": "Bank",
+        "direction": "LONG",
+        "ltp": 1654.8,
+        "entry": 1654.8,
+        "target": 1668.27,
+        "stop_loss": 1647.31,
+        "risk_reward": 1.8,
+        "direction_score": 32.0,
+        "confidence_score": 60,
+        "trigger_type": "Standard",
+        "factors": [
+          "Near 52W high",
+          "Trading above pivot",
+          "Above VWAP"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "TATAGOLD",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "LONG",
+        "ltp": 11.95,
+        "entry": 11.95,
+        "target": 11.98,
+        "stop_loss": 11.9,
+        "risk_reward": 0.6,
+        "direction_score": 17.0,
+        "confidence_score": 25,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "GOLDBEES",
+        "category": "ETF",
+        "sector": "COMMODITY",
+        "direction": "LONG",
+        "ltp": 101.27,
+        "entry": 101.27,
+        "target": 101.46,
+        "stop_loss": 100.88,
+        "risk_reward": 0.49,
+        "direction_score": 17.0,
+        "confidence_score": 25,
+        "trigger_type": "Standard",
+        "factors": [
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "AEGISLOG",
+        "category": "Momentum",
+        "sector": "Energy",
+        "direction": "LONG",
+        "ltp": 1588.8,
+        "entry": 1588.8,
+        "target": 1628.52,
+        "stop_loss": 1564.97,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (0.7% to high)",
+        "factors": [
+          "52W high breakout zone (0.7% to high)"
+        ]
+      },
+      {
+        "slot": "09:30",
+        "symbol": "SONACOMS",
+        "category": "Momentum",
+        "sector": "Auto",
+        "direction": "LONG",
+        "ltp": 1011.2,
+        "entry": 1011.2,
+        "target": 1036.48,
+        "stop_loss": 996.03,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (0.5% to high)",
+        "factors": [
+          "52W high breakout zone (0.5% to high)"
+        ]
+      }
+    ]
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": 50,
+      "direction": "BULLISH",
+      "reasons": [
+        "FII buying ₹4,731Cr",
+        "Low VIX 12.7 (calm)",
+        "Breadth 33:17 (bullish)"
+      ]
+    },
+    "recs": [
+      {
+        "slot": "11:00",
+        "symbol": "DIVISLAB",
+        "category": "Stock",
+        "sector": "Pharma",
+        "direction": "LONG",
+        "ltp": 13170,
+        "entry": 13170,
+        "target": 13510.0,
+        "stop_loss": 13087.62,
+        "risk_reward": 4.13,
+        "direction_score": 45.0,
+        "confidence_score": 75,
+        "trigger_type": "Standard",
+        "factors": [
+          "30d +8%",
+          "Near 52W high",
+          "Trading above pivot"
+        ]
+      },
+      {
+        "slot": "11:00",
+        "symbol": "SONACOMS",
+        "category": "Momentum",
+        "sector": "Auto",
+        "direction": "LONG",
+        "ltp": 1014.7,
+        "entry": 1014.7,
+        "target": 1040.07,
+        "stop_loss": 999.48,
+        "risk_reward": 1.67,
+        "direction_score": 0,
+        "confidence_score": 60,
+        "trigger_type": "52W high breakout zone (1.2% to high)",
+        "factors": [
+          "52W high breakout zone (1.2% to high)"
+        ]
+      }
+    ]
+  }
+]
