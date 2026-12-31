@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 416.15,
+    "score": 63.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261231"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8505.0,
+    "score": 63.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261231"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9600.0,
+    "score": 63.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261231"
+  },
+  {
+    "symbol": "SONACOMS",
+    "entry_price": 1026.5,
+    "score": 63.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261231"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "entry_price": 13058.0,
+    "score": 63.8,
+    "five_day_return": 0.0,
+    "entry_date": "20261231"
+  }
+]

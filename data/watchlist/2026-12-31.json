@@ -38,6 +38,26 @@
     "zone": "below value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": -1.71,
+   "edge": -2.43,
+   "ok": false,
+   "last": 13058.0,
+   "mkt": 0.72,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 13058.0,
+    "vwap": 12992.35,
+    "vwap_pct": 0.51,
+    "delta": 0.009,
+    "poc": 13197.5,
+    "val": 13030.0,
+    "vah": 13298.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -73,6 +93,26 @@
     "vwap": 1221.09,
     "vwap_pct": 0.24,
     "delta": 0.086,
+    "poc": 1217.06,
+    "val": 1214.76,
+    "vah": 1228.52,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.17,
+   "edge": -0.55,
+   "ok": false,
+   "last": 1227.0,
+   "mkt": 0.72,
+   "why": "moved the right way but lagged the Nifty",
+   "code": "lagged",
+   "flow": {
+    "last": 1226.0,
+    "vwap": 1221.54,
+    "vwap_pct": 0.36,
+    "delta": -0.096,
     "poc": 1217.06,
     "val": 1214.76,
     "vah": 1228.52,
@@ -118,6 +158,24 @@
     "zone": "inside value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 1.78,
+   "edge": 1.06,
+   "ok": true,
+   "last": 11650.0,
+   "mkt": 0.72,
+   "flow": {
+    "last": 11646.0,
+    "vwap": 11566.98,
+    "vwap_pct": 0.68,
+    "delta": 0.052,
+    "poc": 11582.1,
+    "val": 11367.0,
+    "vah": 12514.2,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -157,6 +215,24 @@
     "zone": "below value area"
    },
    "flow_ok": true
+  },
+  "close": {
+   "pct": 1.23,
+   "edge": 0.51,
+   "ok": true,
+   "last": 846.2,
+   "mkt": 0.72,
+   "flow": {
+    "last": 846.25,
+    "vwap": 842.57,
+    "vwap_pct": 0.44,
+    "delta": -0.109,
+    "poc": 847.27,
+    "val": 831.0,
+    "vah": 857.19,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -199,6 +275,24 @@
     "zone": "above value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 2.85,
+   "edge": 2.13,
+   "ok": true,
+   "last": 1660.0,
+   "mkt": 0.72,
+   "flow": {
+    "last": 1661.0,
+    "vwap": 1641.14,
+    "vwap_pct": 1.21,
+    "delta": 0.333,
+    "poc": 1576.42,
+    "val": 1558.11,
+    "vah": 1627.3,
+    "zone": "above value area"
+   },
+   "flow_ok": true
   }
  },
  {
@@ -241,6 +335,26 @@
     "zone": "inside value area"
    },
    "flow_ok": false
+  },
+  "close": {
+   "pct": 0.24,
+   "edge": -0.48,
+   "ok": false,
+   "last": 1026.5,
+   "mkt": 0.72,
+   "why": "moved the right way but lagged the Nifty",
+   "code": "lagged",
+   "flow": {
+    "last": 1025.4,
+    "vwap": 1015.92,
+    "vwap_pct": 0.93,
+    "delta": 0.065,
+    "poc": 999.45,
+    "val": 995.69,
+    "vah": 1024.29,
+    "zone": "above value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -283,6 +397,26 @@
     "zone": "below value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": -1.23,
+   "edge": -1.95,
+   "ok": false,
+   "last": 2139.3,
+   "mkt": 0.72,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 2140.0,
+    "vwap": 2131.41,
+    "vwap_pct": 0.4,
+    "delta": 0.129,
+    "poc": 2164.25,
+    "val": 2139.6,
+    "vah": 2166.8,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
   }
  },
  {
@@ -325,6 +459,26 @@
     "zone": "below value area"
    },
    "flow_ok": null
+  },
+  "close": {
+   "pct": 2.0,
+   "edge": -1.28,
+   "ok": false,
+   "last": 455.95,
+   "mkt": 0.72,
+   "why": "market moved against it (Nifty +0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 455.95,
+    "vwap": 450.88,
+    "vwap_pct": 1.13,
+    "delta": 0.002,
+    "poc": 492.95,
+    "val": 451.92,
+    "vah": 525.1,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
   }
  },
  {
@@ -359,6 +513,26 @@
     "vwap": 46.08,
     "vwap_pct": 0.41,
     "delta": -0.064,
+    "poc": 54.98,
+    "val": 50.39,
+    "vah": 56.23,
+    "zone": "below value area"
+   },
+   "flow_ok": null
+  },
+  "close": {
+   "pct": 0.65,
+   "edge": 0.07,
+   "ok": false,
+   "last": 46.64,
+   "mkt": 0.72,
+   "why": "market moved against it (Nifty +0.7%)",
+   "code": "market",
+   "flow": {
+    "last": 46.6,
+    "vwap": 46.25,
+    "vwap_pct": 0.75,
+    "delta": -0.058,
     "poc": 54.98,
     "val": 50.39,
     "vah": 56.23,
