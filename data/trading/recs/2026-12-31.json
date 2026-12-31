@@ -1,0 +1,39 @@
+[
+  {
+    "slot": "09:15",
+    "bias": {
+      "score": 0,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹2,479Cr",
+        "PCR 0.53 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "09:30",
+    "bias": {
+      "score": -20,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹2,479Cr",
+        "Breadth 20:30 (bearish)",
+        "PCR 0.59 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  },
+  {
+    "slot": "11:00",
+    "bias": {
+      "score": 0,
+      "direction": "NEUTRAL",
+      "reasons": [
+        "DII buying ₹2,479Cr",
+        "PCR 0.66 (calls heavy → bearish)"
+      ]
+    },
+    "recs": []
+  }
+]
