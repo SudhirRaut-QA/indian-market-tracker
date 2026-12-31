@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-31 18:00:28 IST",
+  "timestamp": "2026-12-31 21:00:10 IST",
   "fii_dii": {
-    "timestamp": "2026-12-31T18:00:30.767675",
-    "date": "30-Dec-2026",
+    "timestamp": "2026-12-31T21:00:13.085644",
+    "date": "31-Dec-2026",
     "fii": {
-      "buy": 13379.39,
-      "sell": 13748.47,
-      "net": -369.08
+      "buy": 8812.41,
+      "sell": 7319.79,
+      "net": 1492.62
     },
     "dii": {
-      "buy": 43576.54,
-      "sell": 41097.16,
-      "net": 2479.38
+      "buy": 14878.33,
+      "sell": 13595.83,
+      "net": 1282.5
     },
-    "total_net": 2110.3,
-    "signal": "DII Defensive",
-    "interpretation": "FII selling, DII buying — DII supporting"
+    "total_net": 2775.12,
+    "signal": "Strong Bullish",
+    "interpretation": "Both FII & DII BUYING"
   },
   "indices": {
     "NIFTY 50": {
@@ -399,18 +399,18 @@
   "global_indices": {
     "S&P 500": {
       "symbol": "^GSPC",
-      "last": 7331.44,
-      "pct": 0.18
+      "last": 7283.3,
+      "pct": -1.29
     },
     "NASDAQ": {
       "symbol": "^IXIC",
-      "last": 24729.82,
-      "pct": -0.07
+      "last": 24525.418,
+      "pct": -2.01
     },
     "DOW": {
       "symbol": "^DJI",
-      "last": 49962.51,
-      "pct": 0.36
+      "last": 49636.96,
+      "pct": -0.94
     },
     "NIKKEI": {
       "symbol": "^N225",
@@ -424,22 +424,22 @@
     },
     "FTSE": {
       "symbol": "^FTSE",
-      "last": 10964.36,
-      "pct": 1.5
+      "last": 10954.15,
+      "pct": 1.41
     }
   },
   "global_sentiment": {
     "fear_greed": {
-      "score": 44.43,
+      "score": 42.71,
       "rating": "fear",
       "previous_close": 44.4285714285714,
-      "timestamp": "2026-12-31T12:14:16+00:00"
+      "timestamp": "2026-12-31T15:29:14+00:00"
     },
     "macro": {
       "DXY": {
         "symbol": "DX-Y.NYB",
-        "last": 107.053,
-        "pct": 0.61
+        "last": 107.185,
+        "pct": 0.74
       }
     }
   },
@@ -15210,7 +15210,7 @@
     {
       "symbol": "CAMS",
       "company": "Computer Age Management Services Limited",
-      "subject": "Interim Dividend - Rs 3.25 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "25-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15264,7 +15264,7 @@
     {
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Unaudited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15294,7 +15294,7 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "subject": "Board Meeting - to consider and approve the Quarterly Audited Financial results of the Company for the period ended December 2026 and Dividend.",
       "ex_date": "12-Jan-2027",
       "record_date": "",
       "bc_start": "",
@@ -15368,6 +15368,18 @@
       "source": "NSE-BM",
       "ltp": 133.32,
       "pct": 3.4
+    },
+    {
+      "symbol": "VIPIND",
+      "company": "VIP Industries Limited",
+      "subject": "Board Meeting - to consider, discuss and decide various matters in connection with the Rights Issue, including but not limited to the specific terms of the Rights Issue, such a",
+      "ex_date": "05-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM",
+      "ltp": 215.32,
+      "pct": 1.62
     },
     {
       "symbol": "PATANJALI",
@@ -15476,6 +15488,19 @@
       "source": "NSE-BM",
       "ltp": 476.15,
       "pct": -0.82
+    },
+    {
+      "symbol": "VINEETLAB",
+      "company": "Vineet Laboratories Limited",
+      "subject": "Announcement - Vineet Laboratories Limited has informed the Exchange regarding Outcome of Board Meeting held on December 31, 2026.",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN",
+      "offer_price": 0.0,
+      "ltp": 37.26,
+      "pct": 0.27
     },
     {
       "symbol": "SVLL",
@@ -15687,12 +15712,12 @@
     {
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
-      "subject": "Announcement - Tata Consultancy Services Limited has informed the Exchange that Record date for the purpose of third interim Dividend  is 16-Jan-2027.",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
       "ex_date": "16-Jan-2027",
       "record_date": "16-Jan-2027",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN",
+      "source": "NSE-ANN-BACKFILL",
       "offer_price": 0.0,
       "ltp": 2518.9,
       "pct": 3.56,
@@ -15797,12 +15822,12 @@
     {
       "symbol": "RAIN",
       "company": "Rain Industries Limited",
-      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "subject": "Announcement - Rain Industries Limited has informed the Exchange about Date of Payment of second interim dividend for the financial year ending December 31, 2026.",
       "ex_date": "31-Dec-2026",
       "record_date": "",
       "bc_start": "",
       "bc_end": "",
-      "source": "NSE-ANN-BACKFILL",
+      "source": "NSE-ANN",
       "offer_price": 0.0,
       "ltp": 139.91,
       "pct": 2.03,
@@ -15953,6 +15978,67 @@
       "pe": 16.97,
       "week52_high": 3350,
       "week52_low": 1976.8
+    },
+    {
+      "symbol": "CAMS",
+      "company": "Computer Age Management Services Limited",
+      "subject": "Interim Dividend - Rs 3.25 per equity share",
+      "ex_date": "25-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 699.1,
+      "pct": 2.28,
+      "pe": 33.47,
+      "week52_high": 844.9,
+      "week52_low": 611.4
+    },
+    {
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 1434.5,
+      "pct": 2.68,
+      "pe": 20.68,
+      "week52_high": 1780.1,
+      "week52_low": 1030
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "subject": "Interim Dividend - Rs 12.00 per equity share",
+      "ex_date": "12-Jan-2027",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-BM+CACHE",
+      "ltp": 2518.9,
+      "pct": 3.56,
+      "pe": 16.97,
+      "week52_high": 3350,
+      "week52_low": 1976.8
+    },
+    {
+      "symbol": "RAIN",
+      "company": "Rain Industries Limited",
+      "subject": "Interim Dividend - Rs 0.50 per equity share",
+      "ex_date": "31-Dec-2026",
+      "record_date": "",
+      "bc_start": "",
+      "bc_end": "",
+      "source": "NSE-ANN-BACKFILL+CACHE",
+      "offer_price": 0.0,
+      "ltp": 139.91,
+      "pct": 2.03,
+      "pe": 5.91,
+      "week52_high": 252,
+      "week52_low": 102.5
     }
   ],
   "corporate_sources": {},
