@@ -1,0 +1,37 @@
+[
+  {
+    "symbol": "EICHERMOT",
+    "entry_price": 8885.0,
+    "score": 70.0,
+    "five_day_return": 0.0,
+    "entry_date": "20270101"
+  },
+  {
+    "symbol": "ETERNAL",
+    "entry_price": 417.0,
+    "score": 70.0,
+    "five_day_return": 0.0,
+    "entry_date": "20270101"
+  },
+  {
+    "symbol": "TRENT",
+    "entry_price": 3428.0,
+    "score": 70.0,
+    "five_day_return": 0.0,
+    "entry_date": "20270101"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "entry_price": 9619.5,
+    "score": 70.0,
+    "five_day_return": 0.0,
+    "entry_date": "20270101"
+  },
+  {
+    "symbol": "SONACOMS",
+    "entry_price": 1024.5,
+    "score": 70.0,
+    "five_day_return": 0.0,
+    "entry_date": "20270101"
+  }
+]
