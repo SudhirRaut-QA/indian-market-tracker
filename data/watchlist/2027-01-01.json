@@ -1,0 +1,286 @@
+[
+ {
+  "symbol": "HINDCOPPER",
+  "entry_ltp": 372.6,
+  "entry_pct": 7.05,
+  "entry_volume": 63949967,
+  "cap": "",
+  "sectors": "NIFTY METAL",
+  "year_high": 760.05,
+  "year_low": 345.25,
+  "rs_vs_sector": 5.13,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+7.0% in the last session, beating its sector, ₹2,412Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 372.48,
+   "val": 369.85,
+   "vah": 382.45
+  },
+  "mid": {
+   "pct": -0.89,
+   "edge": -0.8,
+   "ok": false,
+   "last": 369.3,
+   "mkt": -0.09,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 370.4,
+    "vwap": 368.02,
+    "vwap_pct": 0.65,
+    "delta": 0.14,
+    "poc": 372.48,
+    "val": 363.55,
+    "vah": 381.4,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "PATANJALI",
+  "entry_ltp": 254.5,
+  "entry_pct": 11.4,
+  "entry_volume": 44269276,
+  "cap": "",
+  "sectors": "NIFTY FMCG",
+  "year_high": 582.35,
+  "year_low": 219.1,
+  "rs_vs_sector": 10.37,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+11.4% in the last session, beating its sector, ₹1,067Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 220.73,
+   "val": 219.7,
+   "vah": 252.54
+  },
+  "mid": {
+   "pct": 3.42,
+   "edge": 3.51,
+   "ok": true,
+   "last": 263.2,
+   "mkt": -0.09,
+   "flow": {
+    "last": 263.25,
+    "vwap": 251.73,
+    "vwap_pct": 4.57,
+    "delta": 0.082,
+    "poc": 247.27,
+    "val": 221.74,
+    "vah": 264.63,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "BSE",
+  "entry_ltp": 4135,
+  "entry_pct": 4.26,
+  "entry_volume": 2782541,
+  "cap": "🔵L",
+  "sectors": "NIFTY 50, NIFTY FINANCIAL SERVICES",
+  "year_high": 4446.8,
+  "year_low": 2377.4,
+  "rs_vs_sector": 3.54,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.3% in the last session, beating its sector, ₹1,139Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 4213.07,
+   "val": 4049.79,
+   "vah": 4264.85
+  },
+  "mid": {
+   "pct": 1.5,
+   "edge": 1.59,
+   "ok": true,
+   "last": 4197.0,
+   "mkt": -0.09,
+   "flow": {
+    "last": 4196.8,
+    "vwap": 4183.7,
+    "vwap_pct": 0.31,
+    "delta": 0.283,
+    "poc": 4214.11,
+    "val": 4079.68,
+    "vah": 4241.0,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ },
+ {
+  "symbol": "VEDL",
+  "entry_ltp": 227.63,
+  "entry_pct": 4.71,
+  "entry_volume": 26923719,
+  "cap": "",
+  "sectors": "NIFTY COMMODITIES, NIFTY METAL",
+  "year_high": 795,
+  "year_low": 216.39,
+  "rs_vs_sector": 2.79,
+  "direction": "UP",
+  "source": "momentum",
+  "ref_kind": "previous close",
+  "why": "+4.7% in the last session, beating its sector, ₹614Cr traded",
+  "created": "09:00",
+  "levels": {
+   "poc": 227.73,
+   "val": 222.36,
+   "vah": 231.25
+  },
+  "mid": {
+   "pct": -0.91,
+   "edge": -0.82,
+   "ok": false,
+   "last": 225.56,
+   "mkt": -0.09,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 225.59,
+    "vwap": 224.92,
+    "vwap_pct": 0.3,
+    "delta": 0.05,
+    "poc": 227.73,
+    "val": 222.73,
+    "vah": 231.25,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "SONACOMS",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 1026.5,
+  "entry_pct": -0.73,
+  "cap": "",
+  "sectors": "NIFTY AUTO",
+  "rs_vs_sector": 0,
+  "year_high": 1034,
+  "year_low": 437.7,
+  "target": 1111.9,
+  "stop": 956.1,
+  "ref_kind": "previous close",
+  "why": "Breakout with big volume, past success 29%",
+  "created": "09:00",
+  "levels": {
+   "poc": 999.45,
+   "val": 995.69,
+   "vah": 1024.29
+  },
+  "mid": {
+   "pct": 0.19,
+   "edge": 0.28,
+   "ok": true,
+   "last": 1028.5,
+   "mkt": -0.09,
+   "flow": {
+    "last": 1028.4,
+    "vwap": 1024.06,
+    "vwap_pct": 0.42,
+    "delta": 0.077,
+    "poc": 1025.73,
+    "val": 1002.37,
+    "vah": 1029.07,
+    "zone": "inside value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "ETERNAL",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 416.15,
+  "entry_pct": 0.64,
+  "cap": "",
+  "sectors": "NIFTY 50",
+  "rs_vs_sector": 0,
+  "year_high": 416.45,
+  "year_low": 212.6,
+  "target": 444.77,
+  "stop": 389.23,
+  "ref_kind": "previous close",
+  "why": "Breakout (normal volume), past success 29%",
+  "created": "09:00",
+  "levels": {
+   "poc": 412.73,
+   "val": 408.79,
+   "vah": 414.15
+  },
+  "mid": {
+   "pct": -0.02,
+   "edge": 0.07,
+   "ok": false,
+   "last": 416.05,
+   "mkt": -0.09,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 416.05,
+    "vwap": 415.73,
+    "vwap_pct": 0.08,
+    "delta": 0.086,
+    "poc": 412.86,
+    "val": 409.2,
+    "vah": 414.18,
+    "zone": "above value area"
+   },
+   "flow_ok": null
+  }
+ },
+ {
+  "symbol": "MANKIND",
+  "direction": "UP",
+  "source": "history",
+  "entry_ltp": 2849.8,
+  "entry_pct": 2.7,
+  "cap": "",
+  "sectors": "NIFTY PHARMA",
+  "rs_vs_sector": 0,
+  "year_high": 2864.7,
+  "year_low": 1909.7,
+  "target": 2948.26,
+  "stop": 2680.16,
+  "ref_kind": "previous close",
+  "why": "Buy the dip in an uptrend, past success 0%",
+  "created": "09:00",
+  "levels": {
+   "poc": 2831.14,
+   "val": 2816.58,
+   "vah": 2847.94
+  },
+  "mid": {
+   "pct": -0.33,
+   "edge": -0.24,
+   "ok": false,
+   "last": 2840.5,
+   "mkt": -0.09,
+   "why": "stock-specific move against the call",
+   "code": "specific",
+   "flow": {
+    "last": 2840.4,
+    "vwap": 2834.7,
+    "vwap_pct": 0.2,
+    "delta": 0.356,
+    "poc": 2831.14,
+    "val": 2816.58,
+    "vah": 2847.94,
+    "zone": "inside value area"
+   },
+   "flow_ok": true
+  }
+ }
+]
